@@ -2,7 +2,7 @@
 
 **Temporal Sandbox — 加速、隔离、异常唤醒的 Agent 研究世界**
 
-> 研究目标 v0.1 · 2026-12-26 · 状态：开放问题；PILOT-001–049 的局部机械/统计/端到端smoke已做并保留正负结果，整体仍未验证。下一会话先读 [NEXT-SESSION.md](NEXT-SESSION.md)；**先看五维总门禁 [FIVE-DIM-GATE.md](FIVE-DIM-GATE.md)**，当前经验账本见 [LAB.md](LAB.md)。  
+> 研究目标 v0.1 · 2026-12-26 · 状态：开放问题；PILOT-001–052 的局部机械/统计/端到端smoke已做并保留正负结果，整体仍未验证。下一会话先读 [NEXT-SESSION.md](NEXT-SESSION.md)；**先看五维总门禁 [FIVE-DIM-GATE.md](FIVE-DIM-GATE.md)**，当前经验账本见 [LAB.md](LAB.md)。  
 > 这是一个待证伪的研究纲领，不是可行性声明。
 
 ## 当前进展（2026-12-26）
@@ -58,7 +58,10 @@
 - [PILOT-047 预注册](experiments/PILOT-047-taxi-seasonal-ar-online-cal.md) · [结果](experiments/PILOT-047-RESULTS.md) · [修订](experiments/PILOT-047-AMENDMENT-01.md)：季节滞后NB（lags 1/2/48/336）+仅用过去的在线方差校准，修正滚动窗口径后留出meanLL **−8.110390**、90%覆盖 **.901809**、lag-1 ACF **.395084**，Q1–Q4全过，21.950s。**同一测试已被P46看过，仅为开发后审计；需新数据/新时间段独立确认，不等于总门禁。**
 - [PILOT-048 预注册](experiments/PILOT-048-isolation-canary.md) · [结果](experiments/PILOT-048-RESULTS.md)：当前workspace-write子Agent能读到工作区外合成canary，不能写工作区外文件 → **写边界成立、机密读取未隔离**；“隔”仍未整体通过。
 - [PILOT-049 预注册](experiments/PILOT-049-taxi-anomaly-audit.md) · [结果](experiments/PILOT-049-RESULTS.md)：用P47固定预测+两尾NB p<.001审计NAB真实标注异常：检出 **3/4**事件，标注窗外告警率.912%≤1%，延迟中位36窗；漏首段感恩节 → **H49 REFUTED**。训练期含历史NAB异常窗，下一关用稳健基线/剔除已知历史异常再测。
-- **[五维总门禁 FIVE-DIM-GATE.md](FIVE-DIM-GATE.md)**：截至P49，真/快/省/隔/醒仍没有任何配置整体同时通过；真实一步预测有开发后审计正证据，异常检测仅3/4召回，机密读取未隔离，端到端净收益未测；禁止再把单一检测指标/局部PASS当大目标进展。
+- [PILOT-050 预注册](experiments/PILOT-050-taxi-robust-stable-anomaly.md) · [结果](experiments/PILOT-050-RESULTS.md)：剔除351个历史NAB标注异常行，用6,873正常训练窗拟合稳定季节NB（r≈85.882），两尾p<.001。测试 **4/4事件召回**、延迟中位46.5窗，但窗外告警 **77/2412=3.192%>1%** → **H50 REFUTED**。稳定基线修复了漏报感恩节，却制造误报。
+- [PILOT-051 预注册](experiments/PILOT-051-taxi-operational-stable-alarm.md) · [结果](experiments/PILOT-051-RESULTS.md)：冻结P50模型，阈值收紧至p<3e-5，截断事件从可观测测试起点计延迟：**4/4事件、窗外20/2412=.829%、延迟中位32窗**；旧口径中位61.5。**这是已见测试上的事后操作校准，非独立确认**；独立复核APPROVED。
+- [PILOT-052 预注册](experiments/PILOT-052-twitter-external-validation.md) · [结果](experiments/PILOT-052-RESULTS.md)：9条独立NAB Twitter计数外部盲评（5min→30min，前50%训练/后50%测试，λ=.5收缩、正常训练MLE），**12事件检出11=91.67%、可观测延迟中位25窗，但窗外163/10973=1.485%>1%**；UPS 0/1且17告警全FP → **H52 REFUTED**。外部召回/及时性初步可迁移，误报控制不可。
+- **[五维总门禁 FIVE-DIM-GATE.md](FIVE-DIM-GATE.md)**：截至P52，真/快/省/隔/醒仍没有任何配置整体同时通过；真实一步预测与外部召回/延迟有正证据，但外部误报1.485%失败，机密读取未隔离，端到端净收益未测；禁止再把单一检测指标/局部PASS当大目标进展。
 - **本地方法回写（0.12.0）**：`dsh-superop` SOP Loop persona/docs/README/locale/tests 已含证据充分性纪律（0.11.0）与用户侧肯定式沟通规则（0.12.0）：内部审慎，对外先说是什么/得到什么/下一步，否定只用于必要边界；Electron preset-check **53/53**、contract通过。仅本地源文件，未安装/未发布/未上传。
 - **成本自查：** 运行时很便宜不等于整轮研究便宜。`rel_metrics` 截至 02:54Z 已累计 **37,915,873 token**（99.6066% 为缓存读取；output 215,180）。约 444 ms 的只读边界验证仍伴随大量父侧上下文开销。见 [成本账本](COST-LEDGER.md)：必须计入构建者/调查者 LLM 成本，不能用运行时倍率或短回报掩盖。
 - [Clock–Wake 微原型与复现说明](prototype/clock-wake/README.md)
