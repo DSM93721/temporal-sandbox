@@ -67,4 +67,4 @@
 
 - 复现：`node --test research-temporal-sandbox/prototype/stat-sentinel/test/stat-sentinel.test.mjs`（6/6）；`node research-temporal-sandbox/prototype/stat-sentinel/run-pilot.mjs`（重跑会在本次环境产生新的计时与同分布的随机流；固定种子、算法、阈值规则完全确定）。
 - 原始延迟数组在证据 JSON 的 `evaluation.shifts.<λ>.delaysWithin60.<detector>`；原始计数可由 `seeds` 域的公式重放，不把 11,000 条完整计数都塞进仓库。
-- 与 PILOT-001 一样，本试点没有测 Agent 做这轮实验自身的 LLM token 成本；运行时零模型调用不等于整轮便宜。成本自查的纪律继续有效。
+- **成本自查更新：** 评测后 `rel_metrics`（2026-12-26T02:45:16Z，3 turns）累计 **20,176,435 token**（billedInput 20,026,275，output 150,160，cacheRead 19,900,544，占 99.3722%）；与上一快照 10,583,254 的差为 9,593,181 token（差跨上一轮收尾与本轮，见 [COST-LEDGER.md](../COST-LEDGER.md)）。这个纯本地 22.56 s 的试点没有带来整轮 token 便宜，反而暴露 Agent 侧开销；原始大数组打印到 stdout 是可直接避免的浪费。统计判定不变，但“低成本”仍未成立，TS-14/TS-53 继续保持核心优先级。
