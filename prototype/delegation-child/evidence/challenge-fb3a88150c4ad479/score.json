@@ -1,0 +1,18 @@
+{
+  "schema_valid": true,
+  "parse_error": null,
+  "required_keys_present": true,
+  "no_extra_keys": true,
+  "diagnosis_allowed": true,
+  "confidence_valid": true,
+  "evidence_ok": true,
+  "within_word_budget": true,
+  "word_count": 48,
+  "submitted_diagnosis": "arrival_burst",
+  "submitted_confidence": 0.98,
+  "evidence_count": 2,
+  "numeric_anchor_present": true,
+  "diagnosis_correct": true,
+  "expected": "arrival_burst",
+  "overall_pass": true
+}
