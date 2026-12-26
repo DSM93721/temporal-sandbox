@@ -19,6 +19,7 @@
 - [PILOT-007 预注册](experiments/PILOT-007-dual-filter-glr.md) · [结果](experiments/PILOT-007-RESULTS.md)：同时运行正常 H0 与 +3 备择 H1 的 HMM 预测滤波，对一步预测对数似然比做 CUSUM。正常数据平均 `ell<0`（−0.4801）、漂移后 `ell>0`（+0.3234）；留出误报 1.00%；+3 漂移 60 窗内检出 **94.9%**，中位延迟 29 窗，V1–V4 全过。**仅已知真实参数的 oracle-model 消融；模型误设、未知 Δ 与真实数据未测。**
 - [PILOT-008 预注册](experiments/PILOT-008-unknown-delta.md) · [结果](experiments/PILOT-008-RESULTS.md)：去掉“已知 Δ=+3”的幅度 oracle，改用 Δ∈{+1.5,+3,+4.5} 等权 H1 混合预测；正常平均 `ell` −0.3574、+3 后 +0.3117；留出误报 1.14%；+3 漂移 60 窗内检出 **94.8%**、中位延迟 29 窗、全程 100%，U1–U4 全过。**基础 HMM 参数仍为真值，候选集恰含真值，耗时 115.23 s 已贴近 120 s 预算。**
 - [PILOT-009 预注册](experiments/PILOT-009-em-estimated-params.md) · [结果](experiments/PILOT-009-RESULTS.md)：只用 500 条独立正常流做 Baum-Welch EM（11轮收敛，8.89 s），估出 λL=2.997739、λH=8.997645、p=0.949679，误差≤0.0024；用估计参数运行 +3 双滤波后，留出误报 1.00%、60 窗检出 94.9%、中位 29 窗、全程 99.9%，与 oracle 参数逐项相同，E1–E5 全过。**仍保留“+3 幅度已知”和正确 HMM 模型族假设；合成数据。**
+- [PILOT-010 预注册](experiments/PILOT-010-em-plus-unknown-delta.md) · [结果](experiments/PILOT-010-RESULTS.md)：首次同时去掉基础参数与精确Δ两个 oracle。收紧样本至 fit400/train1500/test4000/shift1000，EM 11轮估值 λL=2.999073、λH=8.997305、p=0.949787；留出误报 46/4000=1.15%，+3漂移60窗检出 948/1000=94.8%、中位29窗、全程100%，K1–K5全过，总89.61s。**仍假设正确 HMM 模型族且候选集含真值；模型误设/真实数据未测。**
 - **成本自查：** 运行时很便宜不等于整轮研究便宜。`rel_metrics` 截至 02:54Z 已累计 **37,915,873 token**（99.6066% 为缓存读取；output 215,180）。约 444 ms 的只读边界验证仍伴随大量父侧上下文开销。见 [成本账本](COST-LEDGER.md)：必须计入构建者/调查者 LLM 成本，不能用运行时倍率或短回报掩盖。
 - [Clock–Wake 微原型与复现说明](prototype/clock-wake/README.md)
 
