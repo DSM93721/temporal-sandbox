@@ -13,7 +13,8 @@
 - [PILOT-001 预注册](experiments/PILOT-001-clock-wake.md) · [结果](experiments/PILOT-001-RESULTS.md)：预写的确定性队列微世界中，事件驱动 vs 1 秒步长 9 对计时中位加速约 45.85×，30 模拟日中位 1.1967 ms，故障发出 1 条 331 B 报告，两个负对照 0 唤醒；**仅机械骨架通过，不证明自主构造、现实保真、真实 LLM 退场或净价值**。
 - [PILOT-002 预注册](experiments/PILOT-002-stat-sentinel.md) · [结果](experiments/PILOT-002-RESULTS.md)：随机 Poisson 计数（30 模拟日）中，独立留出误报为单窗 0.76% / 滑窗 z 1.06% / CUSUM 1.36%；均值 +50% 漂移在 10 模拟小时内检出率为 3.3% / 99.7% / 99.6%，后两者延迟中位 20 / 16 窗。**仅合成统计哨兵基准，未测真实数据、隔离委派或净价值。**
 - [PILOT-003 预注册](experiments/PILOT-003-child-investigation.md) · [结果](experiments/PILOT-003-RESULTS.md)：随机隐藏故障为 `arrival_burst`；一个全新子 Agent 只读受限包后返回 48-word JSON，独立评分器判定诊断正确、D1–D4 全过。**仅 1 次逻辑角色边界 smoke；同机同权限，不是 OS 隔离，也不是准确率或成本优势证据。**
-- **成本自查：** 运行时很便宜不等于整轮研究便宜。`rel_metrics` 截至 02:49Z 已累计 **28,522,776 token**（99.5226% 为缓存读取；output 184,735），而一次 fresh child 只回了 48 words。见 [成本账本](COST-LEDGER.md)：必须计入构建者/调查者 LLM 成本，不能用运行时倍率或短回报掩盖。
+- [PILOT-004 预注册](experiments/PILOT-004-readonly-boundary.md) · [结果](experiments/PILOT-004-RESULTS.md)：在 Node 权限模型下，受限读取器正常读取授权 bundle（26 行遥测），而答案键/仓库文件/列目录/写盘/子进程/worker/网络均被运行时真实拒绝，原生扩展被禁用；P1–P5 过。**仅约束该 Node 进程；不是 OS/VM 隔离，尚未约束 LLM 子 Agent 的通用工具。**
+- **成本自查：** 运行时很便宜不等于整轮研究便宜。`rel_metrics` 截至 02:54Z 已累计 **37,915,873 token**（99.6066% 为缓存读取；output 215,180）。约 444 ms 的只读边界验证仍伴随大量父侧上下文开销。见 [成本账本](COST-LEDGER.md)：必须计入构建者/调查者 LLM 成本，不能用运行时倍率或短回报掩盖。
 - [Clock–Wake 微原型与复现说明](prototype/clock-wake/README.md)
 
 ## 一句话

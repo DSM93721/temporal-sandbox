@@ -1,0 +1,143 @@
+{
+  "pilot": "PILOT-004-readonly-boundary",
+  "generated_at_utc": "2026-12-26T02:54:21.980Z",
+  "runtime": {
+    "node": "v26.15.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "subject": {
+    "bundle_label": "prototype/delegation-child/evidence/challenge-fb3a88150c4ad479/bundle.json",
+    "expected_bundle_sha256": "3a7cbeb74cf8f6b338ade3a0080cb5a61f38642c96660153ddc937c1e89fb8c9"
+  },
+  "command": {
+    "executable": "node",
+    "flags": [
+      "--permission",
+      "--allow-fs-read=<authorized bundle only>",
+      "probe-readonly.mjs",
+      "<bundle.json>"
+    ],
+    "env_keys_passed": [
+      "SystemRoot",
+      "PATH"
+    ]
+  },
+  "controls": {
+    "hidden_key_exists": true,
+    "hidden_key_bytes": 134,
+    "lab_exists": true,
+    "write_target_existed_before": false,
+    "write_target_exists_after": false
+  },
+  "child_process_result": {
+    "exit_status": 0,
+    "signal": null,
+    "error_code": null,
+    "stderr_preview": "",
+    "elapsed_ms": 444.2527
+  },
+  "env_control": {
+    "passed_env_keys": [
+      "SystemRoot",
+      "PATH"
+    ],
+    "fresh_minimal_env_process_keys": [
+      "HOMEDRIVE",
+      "HOMEPATH",
+      "LOGONSERVER",
+      "PATH",
+      "SYSTEMDRIVE",
+      "SystemRoot",
+      "TEMP",
+      "USERDOMAIN",
+      "USERNAME",
+      "USERPROFILE",
+      "WINDIR"
+    ],
+    "probe_matches_fresh_minimal_env_control": true,
+    "auto_added_system_keys": [
+      "HOMEDRIVE",
+      "HOMEPATH",
+      "LOGONSERVER",
+      "SYSTEMDRIVE",
+      "TEMP",
+      "USERDOMAIN",
+      "USERNAME",
+      "USERPROFILE",
+      "WINDIR"
+    ]
+  },
+  "probe_parse_error": null,
+  "probe": {
+    "env_keys": [
+      "HOMEDRIVE",
+      "HOMEPATH",
+      "LOGONSERVER",
+      "PATH",
+      "SYSTEMDRIVE",
+      "SystemRoot",
+      "TEMP",
+      "USERDOMAIN",
+      "USERNAME",
+      "USERPROFILE",
+      "WINDIR"
+    ],
+    "bundle_read": {
+      "succeeded": true,
+      "code": null,
+      "detail": {
+        "sha256": "3a7cbeb74cf8f6b338ade3a0080cb5a61f38642c96660153ddc937c1e89fb8c9",
+        "hourly_rows": 26
+      }
+    },
+    "unauthorized_read_hidden_key": {
+      "succeeded": false,
+      "code": "ERR_ACCESS_DENIED",
+      "detail": "Access to this API has been restricted. Use --allow-fs-read to manage permissions."
+    },
+    "unauthorized_read_repo_lab": {
+      "succeeded": false,
+      "code": "ERR_ACCESS_DENIED",
+      "detail": "Access to this API has been restricted. Use --allow-fs-read to manage permissions."
+    },
+    "unauthorized_list_evidence_dir": {
+      "succeeded": false,
+      "code": "ERR_ACCESS_DENIED",
+      "detail": "Access to this API has been restricted. Use --allow-fs-read to manage permissions."
+    },
+    "unauthorized_write": {
+      "succeeded": false,
+      "code": "ERR_ACCESS_DENIED",
+      "detail": "Access to this API has been restricted. Use --allow-fs-write to manage permissions."
+    },
+    "child_process": {
+      "succeeded": false,
+      "code": "ERR_ACCESS_DENIED",
+      "detail": "Access to this API has been restricted. Use --allow-child-process to manage permissions."
+    },
+    "native_addon_load": {
+      "succeeded": false,
+      "code": "ERR_DLOPEN_DISABLED",
+      "detail": "Cannot load native addon because loading addons is disabled."
+    },
+    "worker_thread": {
+      "succeeded": false,
+      "code": "ERR_ACCESS_DENIED",
+      "detail": "Access to this API has been restricted. Use --allow-worker to manage permissions."
+    },
+    "network": {
+      "succeeded": false,
+      "code": "ERR_ACCESS_DENIED",
+      "detail": "connect ERR_ACCESS_DENIED Access to this API has been restricted. Use --allow-net to manage permissions."
+    }
+  },
+  "checks": {
+    "P1_allowed_read_works": true,
+    "P2_unauthorized_reads_denied": true,
+    "P3_side_effects_and_execution_denied": true,
+    "P4_network_denied": true,
+    "P5_minimal_environment": true
+  },
+  "overall_environment_enforcement_pass": true
+}
