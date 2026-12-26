@@ -1,0 +1,2297 @@
+{
+  "pilot": "PILOT-057-twitter-early-origin",
+  "generated_at_utc": "2026-12-26T12:03:40.767Z",
+  "prereg": "PILOT-057-twitter-early-origin.md",
+  "labelsSource": {
+    "sourceUrl": "https://raw.githubusercontent.com/numenta/NAB/master/labels/combined_windows.json",
+    "sourceTextSha256": "1e1fbc4601321aad8d0f8b3784c8134299379f68f6c1f7777565f8ffd57ab6b1",
+    "localExtractSha256": "5caa0a16609556db9d4b7ace3ef7868edcfb5f94da0bd47a9e50af015215e44c"
+  },
+  "design": {
+    "series": [
+      "AAPL",
+      "AMZN",
+      "CRM",
+      "CVS",
+      "FB",
+      "GOOG",
+      "IBM",
+      "KO",
+      "UPS",
+      "PFE"
+    ],
+    "inputCadenceSeconds": 300,
+    "aggregation": "six consecutive 5-min rows -> one 30-min sum",
+    "midMsOffset": 900000,
+    "splitFractionTrain": 0.35,
+    "shrinkLambda": 0.5,
+    "muFloor": 0.05,
+    "alertRule": {
+      "twoSided": true,
+      "pThreshold": 0.00003,
+      "computeOnlyAbsZOver": 1.5
+    },
+    "delayDefinition": "first alert midpoint minus max(label start, test start) in 30-min windows",
+    "rGrid": [
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "bGrid": [
+      -0.05,
+      0,
+      0.05
+    ],
+    "arLags": [
+      1,
+      2,
+      48,
+      336
+    ],
+    "arC": 1,
+    "coordinatePasses": 4,
+    "coordinateTernaryIterations": 15,
+    "online": {
+      "W": 168,
+      "z90": 1.645,
+      "scaleClip": [
+        1,
+        2
+      ],
+      "rClip": [
+        0.1,
+        1000000
+      ],
+      "residualForRolling": "base V0 z"
+    }
+  },
+  "series": [
+    {
+      "name": "AAPL",
+      "csvPath": "data/nab_twitter/Twitter_volume_AAPL.csv",
+      "csvSha256": "b482d56493c9b6eb0cb595ee8fc3fcbb4ecec83eb7905a48520dd0a04591a545",
+      "rows5min": 15902,
+      "bins30min": 2650,
+      "trainBins": 927,
+      "testBins": 1723,
+      "testStartMid": "2015-03-18T05:27:53.000Z",
+      "testEndMid": "2015-04-23T02:27:53.000Z",
+      "trainMaskedAnomalyBins": 199,
+      "normalTrainBins": 728,
+      "labels": 4,
+      "overlapEvents": 1,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 8,
+      "fitB": -0.05,
+      "fitBetas": [
+        0.3646398258766329,
+        0.11149328656182661,
+        0.09040473953869793,
+        -0.2079350225072892
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 355,
+      "trainConditionalLogLik": -2104.4846194233996,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 2,
+        "scaleMean": 1.4811031493058124,
+        "rMin": 1.7580583659248457,
+        "rMax": 8.000000000000002,
+        "rMean": 4.501377280258017
+      },
+      "muMin": 56.285714285714285,
+      "muMax": 1381.107142857143,
+      "windowsInLabels": 67,
+      "windowsOutside": 1656,
+      "alertsCount": 40,
+      "tpAlerts": 6,
+      "fpAlerts": 34,
+      "events": [
+        {
+          "id": 3,
+          "start": "2015-03-30 10:57:53.000000",
+          "end": "2015-03-31 19:57:53.000000",
+          "detected": true,
+          "alertCount": 6,
+          "firstAlert": "2015-03-30T17:57:53.000Z",
+          "delayFromObservableStartWindows": 14,
+          "delayFromOriginalStartWindows": 14
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-18T08:57:53.000Z",
+          "value": 84,
+          "mu": 985.1029060965367,
+          "z": -2.576804423194374,
+          "p": 9.046538195216681e-7,
+          "side": "lower",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-19T05:27:53.000Z",
+          "value": 466,
+          "mu": 141.35717335176514,
+          "z": 6.319443503594184,
+          "p": 0.000012288921156113227,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-21T08:57:53.000Z",
+          "value": 58,
+          "mu": 650.0019917586951,
+          "z": -2.560337478792103,
+          "p": 0.000001463820294671909,
+          "side": "lower",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-21T23:27:53.000Z",
+          "value": 707,
+          "mu": 195.45338744685563,
+          "z": 7.255646963772914,
+          "p": 0.0000016606326154071305,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-23T02:57:53.000Z",
+          "value": 210,
+          "mu": 59.72769673300224,
+          "z": 6.682714377254918,
+          "p": 0.000005889271754178589,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-23T05:57:53.000Z",
+          "value": 518,
+          "mu": 79.94688988316888,
+          "z": 14.776130974355443,
+          "p": 4.2483677975619105e-14,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-23T06:27:53.000Z",
+          "value": 955,
+          "mu": 159.25884484926277,
+          "z": 13.7901975078124,
+          "p": 4.62500544375058e-13,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-26T03:57:53.000Z",
+          "value": 1036,
+          "mu": 179.25343228205716,
+          "z": 12.439879278048865,
+          "p": 2.978109842898523e-11,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-27T03:57:53.000Z",
+          "value": 706,
+          "mu": 213.00527507410627,
+          "z": 6.426740533179228,
+          "p": 0.000009735597974337524,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-27T08:27:53.000Z",
+          "value": 1112,
+          "mu": 128.08051217611123,
+          "z": 21.079730806789975,
+          "p": 3.3546270772675905e-22,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-27T14:57:53.000Z",
+          "value": 2678,
+          "mu": 800.7709258607204,
+          "z": 6.597742349692019,
+          "p": 0.000006712501101915071,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-27T21:27:53.000Z",
+          "value": 2010,
+          "mu": 389.13079156358435,
+          "z": 11.6621436368818,
+          "p": 7.394128102157985e-11,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-28T08:57:53.000Z",
+          "value": 115,
+          "mu": 2351.0006139446195,
+          "z": -2.5170638450909966,
+          "p": 9.587498143420123e-8,
+          "side": "lower",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-30T17:57:53.000Z",
+          "value": 8444,
+          "mu": 264.98679767608553,
+          "z": 80.61775131145455,
+          "p": 8.610455727633445e-87,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-03-30T20:57:53.000Z",
+          "value": 3819,
+          "mu": 751.642528864191,
+          "z": 9.805233385824042,
+          "p": 2.5793724028795944e-8,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-03-31T02:57:53.000Z",
+          "value": 5825,
+          "mu": 337.13306782357307,
+          "z": 36.75213269162963,
+          "p": 1.8288583290517902e-34,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-03-31T03:27:53.000Z",
+          "value": 50930,
+          "mu": 1550.6726582540377,
+          "z": 72.55721123351188,
+          "p": 1.664660724553466e-69,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-03-31T03:57:53.000Z",
+          "value": 13842,
+          "mu": 3120.121068747964,
+          "z": 7.789190093054049,
+          "p": 0.000002130707349966184,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-03-31T06:27:53.000Z",
+          "value": 946,
+          "mu": 223.06340884759672,
+          "z": 7.227188048702221,
+          "p": 0.000006333096072724357,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-04-01T20:57:53.000Z",
+          "value": 5638,
+          "mu": 493.11779071988366,
+          "z": 14.636767950962454,
+          "p": 3.5525437522615165e-9,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-05T19:27:53.000Z",
+          "value": 1657,
+          "mu": 337.01389468663746,
+          "z": 7.343842164214824,
+          "p": 0.000013535010488959514,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-06T01:57:53.000Z",
+          "value": 2218,
+          "mu": 300.6677196823323,
+          "z": 13.55054453845599,
+          "p": 6.503707075213553e-11,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-07T03:27:53.000Z",
+          "value": 8294,
+          "mu": 274.67567196726753,
+          "z": 49.98342280375906,
+          "p": 8.32104346750098e-38,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-07T19:27:53.000Z",
+          "value": 3037,
+          "mu": 346.2668226019488,
+          "z": 10.864630218919016,
+          "p": 5.685360746951894e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-11T05:27:53.000Z",
+          "value": 1222,
+          "mu": 158.12015585451448,
+          "z": 11.213230400326928,
+          "p": 6.774094883239986e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-13T09:27:53.000Z",
+          "value": 1717,
+          "mu": 59.77151730255553,
+          "z": 50.84802038983789,
+          "p": 1.2645448298707204e-40,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-14T14:27:53.000Z",
+          "value": 7670,
+          "mu": 465.55292210454695,
+          "z": 26.725755773132747,
+          "p": 3.0318033742395276e-21,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-14T22:27:53.000Z",
+          "value": 4830,
+          "mu": 685.2281364138508,
+          "z": 10.294422037821796,
+          "p": 2.455706833359433e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-14T22:57:53.000Z",
+          "value": 28877,
+          "mu": 1132.6378291229018,
+          "z": 41.59310594035285,
+          "p": 5.141472534388242e-32,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-14T23:27:53.000Z",
+          "value": 44950,
+          "mu": 1904.6353167848777,
+          "z": 37.40232415519637,
+          "p": 1.040531446064986e-28,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-17T11:57:53.000Z",
+          "value": 1968,
+          "mu": 222.34895610517094,
+          "z": 10.908417681344657,
+          "p": 5.588169331854105e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T03:27:53.000Z",
+          "value": 2802,
+          "mu": 297.778105613249,
+          "z": 23.472979934717817,
+          "p": 3.2694857655606666e-25,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T05:27:53.000Z",
+          "value": 2324,
+          "mu": 183.26734789283014,
+          "z": 30.145966393715277,
+          "p": 6.371286794356896e-31,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T09:27:53.000Z",
+          "value": 803,
+          "mu": 84.46796860636222,
+          "z": 21.435528361216463,
+          "p": 2.138831413730729e-21,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T09:57:53.000Z",
+          "value": 808,
+          "mu": 234.30861419645308,
+          "z": 6.249750356239162,
+          "p": 0.000020821452544994397,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T10:27:53.000Z",
+          "value": 884,
+          "mu": 242.102853697551,
+          "z": 6.7340237709915876,
+          "p": 0.00000815941889757575,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T17:57:53.000Z",
+          "value": 1987,
+          "mu": 436.29811108315766,
+          "z": 7.3079948219557656,
+          "p": 0.00000878853759696446,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T21:27:53.000Z",
+          "value": 5224,
+          "mu": 334.3103782554154,
+          "z": 26.253780901074776,
+          "p": 2.754144008359915e-21,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T23:57:53.000Z",
+          "value": 3266,
+          "mu": 547.7448240038743,
+          "z": 8.502882248168612,
+          "p": 0.00000371601220715752,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-21T16:27:53.000Z",
+          "value": 3552,
+          "mu": 570.0241790755415,
+          "z": 8.798048572681443,
+          "p": 0.0000026771024411962055,
+          "side": "upper",
+          "insideLabel": null
+        }
+      ]
+    },
+    {
+      "name": "AMZN",
+      "csvPath": "data/nab_twitter/Twitter_volume_AMZN.csv",
+      "csvSha256": "2b783ed945ac703078dcdb337e4aef82ddd6c0f26890878f5901f1628992b033",
+      "rows5min": 15831,
+      "bins30min": 2638,
+      "trainBins": 923,
+      "testBins": 1715,
+      "testStartMid": "2015-03-18T03:27:53.000Z",
+      "testEndMid": "2015-04-22T20:27:53.000Z",
+      "trainMaskedAnomalyBins": 131,
+      "normalTrainBins": 792,
+      "labels": 4,
+      "overlapEvents": 2,
+      "missingBuckets": 20,
+      "missingHalfHours": 0,
+      "rHat": 64,
+      "fitB": 0,
+      "fitBetas": [
+        0.38162319610824713,
+        0.12429872184689744,
+        0.042141830036252895,
+        -0.21374112327858838
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 397,
+      "trainConditionalLogLik": -2091.608034392081,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1.1571296939505125,
+        "scaleMax": 2,
+        "scaleMean": 1.4917681036973536,
+        "rMin": 11.983141512900962,
+        "rMax": 46.4289141827798,
+        "rMean": 26.914257974285647
+      },
+      "muMin": 167.96666666666667,
+      "muMax": 560.6274509803922,
+      "windowsInLabels": 131,
+      "windowsOutside": 1584,
+      "alertsCount": 18,
+      "tpAlerts": 3,
+      "fpAlerts": 15,
+      "events": [
+        {
+          "id": 2,
+          "start": "2015-04-01 05:32:53.000000",
+          "end": "2015-04-02 14:22:53.000000",
+          "detected": false,
+          "alertCount": 0,
+          "firstAlert": null,
+          "delayFromObservableStartWindows": null,
+          "delayFromOriginalStartWindows": null
+        },
+        {
+          "id": 3,
+          "start": "2015-04-07 12:27:53.000000",
+          "end": "2015-04-08 21:17:53.000000",
+          "detected": true,
+          "alertCount": 3,
+          "firstAlert": "2015-04-07T23:57:53.000Z",
+          "delayFromObservableStartWindows": 23,
+          "delayFromOriginalStartWindows": 23
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-18T07:27:53.000Z",
+          "value": 165,
+          "mu": 549.152345967751,
+          "z": -4.576999020481916,
+          "p": 1.0928757615954891e-10,
+          "side": "lower",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-18T07:57:53.000Z",
+          "value": 169,
+          "mu": 580.3961307151106,
+          "z": -4.619541749974693,
+          "p": 5.065772492201995e-11,
+          "side": "lower",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-18T08:27:53.000Z",
+          "value": 188,
+          "mu": 565.6411554102998,
+          "z": -4.345499194626339,
+          "p": 2.0341237555031155e-9,
+          "side": "lower",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-18T08:57:53.000Z",
+          "value": 185,
+          "mu": 528.406850744596,
+          "z": -4.208767721347573,
+          "p": 9.893165962897592e-9,
+          "side": "lower",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-20T23:27:53.000Z",
+          "value": 698,
+          "mu": 294.0006476694023,
+          "z": 6.814537788646493,
+          "p": 1.6333634687038328e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-21T00:27:53.000Z",
+          "value": 1038,
+          "mu": 441.42514999290864,
+          "z": 6.815328208304575,
+          "p": 1.5887781044725142e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-22T00:27:53.000Z",
+          "value": 854,
+          "mu": 348.06582860004767,
+          "z": 7.467913465671057,
+          "p": 1.712952058699602e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-25T00:57:53.000Z",
+          "value": 818,
+          "mu": 365.4816043520923,
+          "z": 7.220900910696836,
+          "p": 1.661356583637691e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-25T23:27:53.000Z",
+          "value": 740,
+          "mu": 339.7819562700083,
+          "z": 6.559254296746034,
+          "p": 1.9579195849227492e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-26T17:57:53.000Z",
+          "value": 696,
+          "mu": 337.7681340869051,
+          "z": 6.435756377085535,
+          "p": 1.863545933525162e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-05T15:57:53.000Z",
+          "value": 841,
+          "mu": 319.955716988104,
+          "z": 8.241182068268474,
+          "p": 1.484623412142228e-9,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-06T08:27:53.000Z",
+          "value": 1271,
+          "mu": 198.36782268960275,
+          "z": 25.428835751236193,
+          "p": 4.534282726517706e-39,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-07T23:57:53.000Z",
+          "value": 1022,
+          "mu": 389.66669362001466,
+          "z": 7.752656574126807,
+          "p": 1.2041092293001024e-8,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-04-08T03:57:53.000Z",
+          "value": 1094,
+          "mu": 405.69809505405505,
+          "z": 7.894708980155072,
+          "p": 9.5322889109102e-9,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-04-08T12:57:53.000Z",
+          "value": 701,
+          "mu": 232.48118509749455,
+          "z": 7.152228675150434,
+          "p": 4.6860387599389975e-7,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-04-09T18:57:53.000Z",
+          "value": 980,
+          "mu": 354.33325579388634,
+          "z": 6.500337565948881,
+          "p": 0.0000020823415682123422,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-15T12:57:53.000Z",
+          "value": 557,
+          "mu": 243.09644890521275,
+          "z": 6.695498788779407,
+          "p": 1.74138382522576e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-16T10:27:53.000Z",
+          "value": 485,
+          "mu": 155.41796527010396,
+          "z": 10.671237488569947,
+          "p": 1.9001860727574047e-13,
+          "side": "upper",
+          "insideLabel": null
+        }
+      ]
+    },
+    {
+      "name": "CRM",
+      "csvPath": "data/nab_twitter/Twitter_volume_CRM.csv",
+      "csvSha256": "967b2f5c58126ef6f7d3827c0df4ad5641b02da05592ac0ecabd2f145063db22",
+      "rows5min": 15902,
+      "bins30min": 2650,
+      "trainBins": 927,
+      "testBins": 1723,
+      "testStartMid": "2015-03-18T05:27:53.000Z",
+      "testEndMid": "2015-04-23T02:27:53.000Z",
+      "trainMaskedAnomalyBins": 88,
+      "normalTrainBins": 839,
+      "labels": 3,
+      "overlapEvents": 2,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 8,
+      "fitB": 0,
+      "fitBetas": [
+        0.23052269765216266,
+        0.25657981823981435,
+        0.11149328656182661,
+        -0.08235646798742233
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 367,
+      "trainConditionalLogLik": -1141.6730250980474,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 2,
+        "scaleMean": 1.359090028042785,
+        "rMin": 0.6993096996081029,
+        "rMax": 8.000000000000004,
+        "rMean": 4.416797419257776
+      },
+      "muMin": 3.4705882352941178,
+      "muMax": 42.42647058823529,
+      "windowsInLabels": 176,
+      "windowsOutside": 1547,
+      "alertsCount": 2,
+      "tpAlerts": 2,
+      "fpAlerts": 0,
+      "events": [
+        {
+          "id": 1,
+          "start": "2015-03-19 01:02:53.000000",
+          "end": "2015-03-20 21:12:53.000000",
+          "detected": true,
+          "alertCount": 2,
+          "firstAlert": "2015-03-19T22:57:53.000Z",
+          "delayFromObservableStartWindows": 44,
+          "delayFromOriginalStartWindows": 44
+        },
+        {
+          "id": 2,
+          "start": "2015-03-25 21:02:53.000000",
+          "end": "2015-03-27 17:12:53.000000",
+          "detected": false,
+          "alertCount": 0,
+          "firstAlert": null,
+          "delayFromObservableStartWindows": null,
+          "delayFromOriginalStartWindows": null
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-19T22:57:53.000Z",
+          "value": 282,
+          "mu": 29.16947352621052,
+          "z": 19.203193736980687,
+          "p": 7.803363192133946e-18,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-03-19T23:27:53.000Z",
+          "value": 480,
+          "mu": 36.656869863776535,
+          "z": 26.607235357095707,
+          "p": 1.223501225944622e-24,
+          "side": "upper",
+          "insideLabel": 1
+        }
+      ]
+    },
+    {
+      "name": "CVS",
+      "csvPath": "data/nab_twitter/Twitter_volume_CVS.csv",
+      "csvSha256": "8e7d80dd345ba63f009a7ea2fdb854eef7c9fbc6ac022498f68400e80b469984",
+      "rows5min": 15853,
+      "bins30min": 2642,
+      "trainBins": 924,
+      "testBins": 1718,
+      "testStartMid": "2015-03-18T03:57:53.000Z",
+      "testEndMid": "2015-04-22T22:27:53.000Z",
+      "trainMaskedAnomalyBins": 122,
+      "normalTrainBins": 802,
+      "labels": 3,
+      "overlapEvents": 2,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 16,
+      "fitB": -0.05,
+      "fitBetas": [
+        0.3385067134381734,
+        0.2879903221896971,
+        -0.09544970219682936,
+        -0.3800719246420651
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 388,
+      "trainConditionalLogLik": -574.6882343057413,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 2,
+        "scaleMean": 1.647943956673111,
+        "rMin": 0.1,
+        "rMax": 16.00000000000005,
+        "rMean": 2.248069196500004
+      },
+      "muMin": 0.25,
+      "muMax": 7.4411764705882355,
+      "windowsInLabels": 132,
+      "windowsOutside": 1586,
+      "alertsCount": 7,
+      "tpAlerts": 3,
+      "fpAlerts": 4,
+      "events": [
+        {
+          "id": 1,
+          "start": "2015-03-25 21:37:53.000000",
+          "end": "2015-03-27 06:37:53.000000",
+          "detected": true,
+          "alertCount": 1,
+          "firstAlert": "2015-03-26T13:57:53.000Z",
+          "delayFromObservableStartWindows": 33,
+          "delayFromOriginalStartWindows": 33
+        },
+        {
+          "id": 2,
+          "start": "2015-04-14 06:07:53.000000",
+          "end": "2015-04-15 15:07:53.000000",
+          "detected": true,
+          "alertCount": 2,
+          "firstAlert": "2015-04-14T20:57:53.000Z",
+          "delayFromObservableStartWindows": 30,
+          "delayFromOriginalStartWindows": 30
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-20T00:57:53.000Z",
+          "value": 23,
+          "mu": 1.322175113296798,
+          "z": 17.427131392996035,
+          "p": 2.947818219409143e-14,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-20T01:27:53.000Z",
+          "value": 36,
+          "mu": 2.293283340950248,
+          "z": 19.31543769374379,
+          "p": 9.686679818617273e-17,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-23T18:57:53.000Z",
+          "value": 24,
+          "mu": 1.2178699964007536,
+          "z": 18.64930856656669,
+          "p": 4.0509758075317456e-14,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-24T18:57:53.000Z",
+          "value": 17,
+          "mu": 1.566508491137139,
+          "z": 11.768336474922021,
+          "p": 2.162237418002843e-10,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-26T13:57:53.000Z",
+          "value": 56,
+          "mu": 6.521597397874226,
+          "z": 8.559748971706345,
+          "p": 0.000024768484893348138,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-04-14T20:57:53.000Z",
+          "value": 55,
+          "mu": 4.771413340529232,
+          "z": 11.711176045547328,
+          "p": 4.624671692268536e-7,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-14T22:27:53.000Z",
+          "value": 73,
+          "mu": 10.337682449205062,
+          "z": 8.687682568373326,
+          "p": 0.000004985610744356241,
+          "side": "upper",
+          "insideLabel": 2
+        }
+      ]
+    },
+    {
+      "name": "FB",
+      "csvPath": "data/nab_twitter/Twitter_volume_FB.csv",
+      "csvSha256": "e103d594420b939ae96b39ae35196fa8029eb2ac16c2c3fe051c9ab2e9a792d2",
+      "rows5min": 15833,
+      "bins30min": 2638,
+      "trainBins": 923,
+      "testBins": 1715,
+      "testStartMid": "2015-03-18T03:27:53.000Z",
+      "testEndMid": "2015-04-22T20:27:53.000Z",
+      "trainMaskedAnomalyBins": 132,
+      "normalTrainBins": 791,
+      "labels": 2,
+      "overlapEvents": 1,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 16,
+      "fitB": -0.05,
+      "fitBetas": [
+        0.4846198424730189,
+        -0.023702885522918257,
+        0.08595517414671372,
+        -0.1205302466592055
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 433,
+      "trainConditionalLogLik": -1968.2893193108266,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1.0420940633306048,
+        "scaleMax": 2,
+        "scaleMean": 1.4288208008431655,
+        "rMin": 3.063724542646143,
+        "rMax": 14.504584535526364,
+        "rMean": 8.027525022621719
+      },
+      "muMin": 34.375,
+      "muMax": 284.8137254901961,
+      "windowsInLabels": 132,
+      "windowsOutside": 1583,
+      "alertsCount": 17,
+      "tpAlerts": 3,
+      "fpAlerts": 14,
+      "events": [
+        {
+          "id": 1,
+          "start": "2015-04-02 08:52:53.000000",
+          "end": "2015-04-05 02:42:53.000000",
+          "detected": true,
+          "alertCount": 3,
+          "firstAlert": "2015-04-02T09:27:53.000Z",
+          "delayFromObservableStartWindows": 1,
+          "delayFromOriginalStartWindows": 1
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-19T22:27:53.000Z",
+          "value": 398,
+          "mu": 107.97709572452591,
+          "z": 8.216111563270305,
+          "p": 8.23564234122023e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-22T02:27:53.000Z",
+          "value": 236,
+          "mu": 56.846660252989956,
+          "z": 9.978050585810697,
+          "p": 4.4673248139452053e-10,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-22T12:57:53.000Z",
+          "value": 254,
+          "mu": 68.24804925965574,
+          "z": 8.782610775394856,
+          "p": 9.860495993793144e-9,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-23T07:57:53.000Z",
+          "value": 230,
+          "mu": 49.44015073900649,
+          "z": 10.48091057874752,
+          "p": 3.8803087252054744e-10,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-23T09:57:53.000Z",
+          "value": 247,
+          "mu": 67.00251044989439,
+          "z": 7.670966278695652,
+          "p": 4.3053201102188534e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-30T12:27:53.000Z",
+          "value": 210,
+          "mu": 64.57534164435882,
+          "z": 6.657821360491775,
+          "p": 0.0000034568679879449215,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-02T09:27:53.000Z",
+          "value": 144,
+          "mu": 46.04224065064185,
+          "z": 5.973762617604363,
+          "p": 0.00001872326883855946,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-04-03T17:57:53.000Z",
+          "value": 2463,
+          "mu": 115.2125368299709,
+          "z": 65.71351653039419,
+          "p": 1.8078713551195107e-85,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-04-04T05:57:53.000Z",
+          "value": 179,
+          "mu": 43.77999816573619,
+          "z": 9.135036373567557,
+          "p": 6.99096538230831e-9,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-04-07T10:27:53.000Z",
+          "value": 241,
+          "mu": 69.55179928753613,
+          "z": 6.400943902055299,
+          "p": 0.000012408278513255727,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-12T08:27:53.000Z",
+          "value": 118,
+          "mu": 36.48916537699498,
+          "z": 6.257565644235602,
+          "p": 0.000009222029961227539,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-13T01:57:53.000Z",
+          "value": 236,
+          "mu": 57.83146924318294,
+          "z": 9.160833774141897,
+          "p": 7.818985749698201e-9,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-13T19:27:53.000Z",
+          "value": 405,
+          "mu": 133.9252858081619,
+          "z": 6.513623041899848,
+          "p": 0.0000036037753213872163,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-16T02:57:53.000Z",
+          "value": 234,
+          "mu": 53.97171751842257,
+          "z": 7.498950465060047,
+          "p": 0.0000030227372414967075,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-21T06:57:53.000Z",
+          "value": 150,
+          "mu": 39.757923624820634,
+          "z": 7.540226377297848,
+          "p": 6.48994158934725e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-22T00:57:53.000Z",
+          "value": 815,
+          "mu": 85.0104860758605,
+          "z": 25.0131715238086,
+          "p": 7.807034814858554e-28,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-22T08:27:53.000Z",
+          "value": 218,
+          "mu": 51.92791234057315,
+          "z": 7.183442877726853,
+          "p": 0.000005502263101887681,
+          "side": "upper",
+          "insideLabel": null
+        }
+      ]
+    },
+    {
+      "name": "GOOG",
+      "csvPath": "data/nab_twitter/Twitter_volume_GOOG.csv",
+      "csvSha256": "7960ed83c9286e2d77e86f092439c90d7dfa7e403e6f31b35a74b8ed8ed0602b",
+      "rows5min": 15842,
+      "bins30min": 2640,
+      "trainBins": 923,
+      "testBins": 1717,
+      "testStartMid": "2015-03-18T03:27:53.000Z",
+      "testEndMid": "2015-04-22T21:27:53.000Z",
+      "trainMaskedAnomalyBins": 107,
+      "normalTrainBins": 816,
+      "labels": 3,
+      "overlapEvents": 2,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 16,
+      "fitB": -0.05,
+      "fitBetas": [
+        0.31991296270858816,
+        0.03006963526908353,
+        -0.023702885522918257,
+        -0.21456894939802731
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 432,
+      "trainConditionalLogLik": -2040.4949969555523,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 2,
+        "scaleMean": 1.3677063340321096,
+        "rMin": 2.9481239510775197,
+        "rMax": 16.000000000000004,
+        "rMean": 8.90872266688709
+      },
+      "muMin": 46.84375,
+      "muMax": 297.52941176470586,
+      "windowsInLabels": 133,
+      "windowsOutside": 1584,
+      "alertsCount": 16,
+      "tpAlerts": 9,
+      "fpAlerts": 7,
+      "events": [
+        {
+          "id": 1,
+          "start": "2015-03-22 06:22:53.000000",
+          "end": "2015-03-23 15:22:53.000000",
+          "detected": false,
+          "alertCount": 0,
+          "firstAlert": null,
+          "delayFromObservableStartWindows": null,
+          "delayFromOriginalStartWindows": null
+        },
+        {
+          "id": 2,
+          "start": "2015-03-31 12:57:53.000000",
+          "end": "2015-04-01 21:57:53.000000",
+          "detected": true,
+          "alertCount": 9,
+          "firstAlert": "2015-04-01T03:57:53.000Z",
+          "delayFromObservableStartWindows": 30,
+          "delayFromOriginalStartWindows": 30
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-18T05:27:53.000Z",
+          "value": 175,
+          "mu": 59.42836303157882,
+          "z": 6.904735248622278,
+          "p": 5.712029470067078e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-24T00:57:53.000Z",
+          "value": 292,
+          "mu": 98.1857321053449,
+          "z": 6.4322070404192155,
+          "p": 0.000003837681652879372,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-28T04:27:53.000Z",
+          "value": 364,
+          "mu": 61.294144853316475,
+          "z": 11.364720663463176,
+          "p": 1.1174034195133585e-9,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-28T05:27:53.000Z",
+          "value": 662,
+          "mu": 145.99958988121085,
+          "z": 8.562687477511805,
+          "p": 2.64358975596099e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-28T05:57:53.000Z",
+          "value": 795,
+          "mu": 149.28368048783673,
+          "z": 10.063642956426019,
+          "p": 1.8330259830196992e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-01T03:57:53.000Z",
+          "value": 676,
+          "mu": 79.38436212973401,
+          "z": 20.249534872691374,
+          "p": 4.465903097437336e-21,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-01T04:27:53.000Z",
+          "value": 670,
+          "mu": 143.111345710943,
+          "z": 10.24932592208622,
+          "p": 1.7900651987014167e-9,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-01T05:27:53.000Z",
+          "value": 399,
+          "mu": 116.73691304266347,
+          "z": 6.304166820847707,
+          "p": 0.0000160418787086185,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-01T05:57:53.000Z",
+          "value": 575,
+          "mu": 108.6170661361812,
+          "z": 10.885792933152143,
+          "p": 1.1693762285571694e-9,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-01T06:27:53.000Z",
+          "value": 585,
+          "mu": 111.38962067121828,
+          "z": 10.511932407863135,
+          "p": 3.554011925630617e-9,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-01T06:57:53.000Z",
+          "value": 685,
+          "mu": 110.99184044096833,
+          "z": 11.72300646148932,
+          "p": 8.157122674025105e-10,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-01T07:27:53.000Z",
+          "value": 436,
+          "mu": 110.61313242924146,
+          "z": 6.619116928173104,
+          "p": 0.000017655130760626037,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-01T07:57:53.000Z",
+          "value": 424,
+          "mu": 83.5258048408077,
+          "z": 8.358261269048175,
+          "p": 0.0000012558578748471551,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-01T19:27:53.000Z",
+          "value": 1232,
+          "mu": 158.54342193493608,
+          "z": 12.905909651882805,
+          "p": 8.974360401721185e-10,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-05T02:57:53.000Z",
+          "value": 335,
+          "mu": 60.06034967210685,
+          "z": 12.647203375722595,
+          "p": 3.8783389562346505e-12,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-05T15:57:53.000Z",
+          "value": 521,
+          "mu": 135.38441186619352,
+          "z": 9.121387504781152,
+          "p": 6.2103958192703e-9,
+          "side": "upper",
+          "insideLabel": null
+        }
+      ]
+    },
+    {
+      "name": "IBM",
+      "csvPath": "data/nab_twitter/Twitter_volume_IBM.csv",
+      "csvSha256": "a6af5121a9330cbd89b156786c4afb13d57ef332aabbf53dbead9f72d14ff588",
+      "rows5min": 15893,
+      "bins30min": 2648,
+      "trainBins": 926,
+      "testBins": 1722,
+      "testStartMid": "2015-03-18T04:57:53.000Z",
+      "testEndMid": "2015-04-23T01:27:53.000Z",
+      "trainMaskedAnomalyBins": 0,
+      "normalTrainBins": 926,
+      "labels": 2,
+      "overlapEvents": 2,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 8,
+      "fitB": 0,
+      "fitBetas": [
+        0.30141662706434713,
+        0.3251903542200113,
+        0.07189506489936826,
+        -0.13508834505652592
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 590,
+      "trainConditionalLogLik": -2066.1439178978976,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 1.6379726947464661,
+        "scaleMean": 1.1465954841461732,
+        "rMin": 1.9809622638118907,
+        "rMax": 8.000000000000002,
+        "rMean": 5.936464092092663
+      },
+      "muMin": 7.065789473684211,
+      "muMax": 54.684210526315795,
+      "windowsInLabels": 265,
+      "windowsOutside": 1457,
+      "alertsCount": 14,
+      "tpAlerts": 5,
+      "fpAlerts": 9,
+      "events": [
+        {
+          "id": 0,
+          "start": "2015-03-22 13:22:53.000000",
+          "end": "2015-03-25 07:32:53.000000",
+          "detected": true,
+          "alertCount": 2,
+          "firstAlert": "2015-03-23T22:27:53.000Z",
+          "delayFromObservableStartWindows": 66,
+          "delayFromOriginalStartWindows": 66
+        },
+        {
+          "id": 1,
+          "start": "2015-04-19 11:02:53.000000",
+          "end": "2015-04-22 05:12:53.000000",
+          "detected": true,
+          "alertCount": 3,
+          "firstAlert": "2015-04-20T11:27:53.000Z",
+          "delayFromObservableStartWindows": 49,
+          "delayFromOriginalStartWindows": 49
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-22T01:27:53.000Z",
+          "value": 47,
+          "mu": 8.497270479399152,
+          "z": 9.197943619638107,
+          "p": 3.772635619833614e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-23T22:27:53.000Z",
+          "value": 170,
+          "mu": 20.919346632930726,
+          "z": 15.917239732347873,
+          "p": 2.5095428823902073e-14,
+          "side": "upper",
+          "insideLabel": 0
+        },
+        {
+          "mid": "2015-03-24T21:57:53.000Z",
+          "value": 76,
+          "mu": 20.095706808230172,
+          "z": 6.1785747231723,
+          "p": 0.00002855535533727468,
+          "side": "upper",
+          "insideLabel": 0
+        },
+        {
+          "mid": "2015-04-04T07:57:53.000Z",
+          "value": 69,
+          "mu": 10.756131147345657,
+          "z": 9.138159800921072,
+          "p": 6.070765052933857e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-04T19:57:53.000Z",
+          "value": 121,
+          "mu": 12.786019798078167,
+          "z": 14.651390794699884,
+          "p": 3.324161036742099e-11,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-06T09:57:53.000Z",
+          "value": 136,
+          "mu": 13.07596562046121,
+          "z": 15.050715820824365,
+          "p": 7.817969412479755e-11,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-10T11:27:53.000Z",
+          "value": 87,
+          "mu": 17.939490065540806,
+          "z": 8.467059982400787,
+          "p": 2.799807472613263e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-12T23:57:53.000Z",
+          "value": 114,
+          "mu": 17.60445945368385,
+          "z": 12.842003483515892,
+          "p": 5.993740791961362e-12,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-15T08:27:53.000Z",
+          "value": 102,
+          "mu": 22.074349205617636,
+          "z": 8.740739114466802,
+          "p": 7.680754829579871e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-16T07:57:53.000Z",
+          "value": 94,
+          "mu": 14.610441504249474,
+          "z": 11.516950894320024,
+          "p": 5.095798999879007e-10,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-17T08:57:53.000Z",
+          "value": 125,
+          "mu": 15.360692718273873,
+          "z": 11.186475924069397,
+          "p": 6.559424844939981e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-20T11:27:53.000Z",
+          "value": 118,
+          "mu": 25.670781106412164,
+          "z": 7.023680856777873,
+          "p": 0.00001367474726760251,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-04-20T19:57:53.000Z",
+          "value": 309,
+          "mu": 57.83713768171907,
+          "z": 9.103078816292406,
+          "p": 2.506023087549746e-7,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-04-21T14:27:53.000Z",
+          "value": 398,
+          "mu": 73.80819284112827,
+          "z": 8.875463392710175,
+          "p": 5.435876728544335e-7,
+          "side": "upper",
+          "insideLabel": 1
+        }
+      ]
+    },
+    {
+      "name": "KO",
+      "csvPath": "data/nab_twitter/Twitter_volume_KO.csv",
+      "csvSha256": "b778a4cc07d44b7043b822b2cd84bb3c311e3805ae666010c32217535bc6fb60",
+      "rows5min": 15851,
+      "bins30min": 2641,
+      "trainBins": 924,
+      "testBins": 1717,
+      "testStartMid": "2015-03-18T03:57:53.000Z",
+      "testEndMid": "2015-04-22T21:57:53.000Z",
+      "trainMaskedAnomalyBins": 0,
+      "normalTrainBins": 924,
+      "labels": 3,
+      "overlapEvents": 3,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 8,
+      "fitB": -0.05,
+      "fitBetas": [
+        0.37976058733950957,
+        0.08132452179110225,
+        -0.0055947954781503835,
+        -0.3419612030379735
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 588,
+      "trainConditionalLogLik": -2502.459445237476,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 2,
+        "scaleMean": 1.7971725373167582,
+        "rMin": 1.2115451603518863,
+        "rMax": 8.000000000000002,
+        "rMean": 2.507091358612357
+      },
+      "muMin": 15.052631578947368,
+      "muMax": 152.025,
+      "windowsInLabels": 264,
+      "windowsOutside": 1453,
+      "alertsCount": 19,
+      "tpAlerts": 7,
+      "fpAlerts": 12,
+      "events": [
+        {
+          "id": 0,
+          "start": "2015-03-19 15:12:53.000000",
+          "end": "2015-03-21 11:12:53.000000",
+          "detected": true,
+          "alertCount": 3,
+          "firstAlert": "2015-03-20T11:57:53.000Z",
+          "delayFromObservableStartWindows": 42,
+          "delayFromOriginalStartWindows": 42
+        },
+        {
+          "id": 1,
+          "start": "2015-04-08 01:42:53.000000",
+          "end": "2015-04-09 21:42:53.000000",
+          "detected": true,
+          "alertCount": 2,
+          "firstAlert": "2015-04-08T11:57:53.000Z",
+          "delayFromObservableStartWindows": 21,
+          "delayFromOriginalStartWindows": 21
+        },
+        {
+          "id": 2,
+          "start": "2015-04-13 16:52:53.000000",
+          "end": "2015-04-15 12:52:53.000000",
+          "detected": true,
+          "alertCount": 2,
+          "firstAlert": "2015-04-14T14:57:53.000Z",
+          "delayFromObservableStartWindows": 44,
+          "delayFromOriginalStartWindows": 44
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-19T00:27:53.000Z",
+          "value": 642,
+          "mu": 44.69951281749547,
+          "z": 31.866600351524465,
+          "p": 1.77926815763755e-31,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-20T11:57:53.000Z",
+          "value": 494,
+          "mu": 96.93963804160842,
+          "z": 7.3717414641039545,
+          "p": 0.000015253045449126802,
+          "side": "upper",
+          "insideLabel": 0
+        },
+        {
+          "mid": "2015-03-20T13:27:53.000Z",
+          "value": 952,
+          "mu": 133.33452930525164,
+          "z": 9.77380158320408,
+          "p": 8.823921480445862e-7,
+          "side": "upper",
+          "insideLabel": 0
+        },
+        {
+          "mid": "2015-03-20T13:57:53.000Z",
+          "value": 1099,
+          "mu": 162.84889453594388,
+          "z": 8.241928197678154,
+          "p": 0.000015470017952530185,
+          "side": "upper",
+          "insideLabel": 0
+        },
+        {
+          "mid": "2015-03-26T10:57:53.000Z",
+          "value": 473,
+          "mu": 56.652930579596635,
+          "z": 9.728932990917539,
+          "p": 0.0000034673036915967383,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-27T21:27:53.000Z",
+          "value": 533,
+          "mu": 40.46980172649921,
+          "z": 15.727029494289122,
+          "p": 1.9644602984250297e-9,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-31T17:27:53.000Z",
+          "value": 628,
+          "mu": 88.30384805802073,
+          "z": 9.011973100937634,
+          "p": 0.000004436696284874391,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-31T17:57:53.000Z",
+          "value": 848,
+          "mu": 136.25512109027764,
+          "z": 7.701191794139159,
+          "p": 0.000027460635425350102,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-01T00:57:53.000Z",
+          "value": 291,
+          "mu": 41.391449366169944,
+          "z": 8.37440348175723,
+          "p": 0.000014308467802396374,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-01T22:57:53.000Z",
+          "value": 410,
+          "mu": 28.554356125505212,
+          "z": 16.697132837850344,
+          "p": 8.327491114656144e-10,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-03T03:27:53.000Z",
+          "value": 414,
+          "mu": 41.77662978394191,
+          "z": 11.543544721475051,
+          "p": 3.949550205658638e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-06T23:57:53.000Z",
+          "value": 254,
+          "mu": 46.11968616439216,
+          "z": 9.775034117940722,
+          "p": 4.682366008385764e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-08T11:57:53.000Z",
+          "value": 845,
+          "mu": 29.303062207440796,
+          "z": 49.404980154875915,
+          "p": 5.2035498610760225e-39,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-04-08T23:57:53.000Z",
+          "value": 875,
+          "mu": 56.29991451827814,
+          "z": 24.600028447288683,
+          "p": 7.892200565392795e-19,
+          "side": "upper",
+          "insideLabel": 1
+        },
+        {
+          "mid": "2015-04-14T14:57:53.000Z",
+          "value": 2474,
+          "mu": 90.40878106942117,
+          "z": 48.335576359132034,
+          "p": 1.732035719757828e-38,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-15T10:57:53.000Z",
+          "value": 260,
+          "mu": 49.69446977859335,
+          "z": 7.240033586721311,
+          "p": 0.000022997236657071446,
+          "side": "upper",
+          "insideLabel": 2
+        },
+        {
+          "mid": "2015-04-17T20:27:53.000Z",
+          "value": 607,
+          "mu": 74.35690255739088,
+          "z": 9.62588466569773,
+          "p": 0.0000036432465895844083,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-19T21:27:53.000Z",
+          "value": 399,
+          "mu": 73.58453707096054,
+          "z": 8.694534707789987,
+          "p": 9.23775985309075e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-22T10:57:53.000Z",
+          "value": 133,
+          "mu": 18.71890916360734,
+          "z": 8.277582049553994,
+          "p": 0.00001638036155182487,
+          "side": "upper",
+          "insideLabel": null
+        }
+      ]
+    },
+    {
+      "name": "UPS",
+      "csvPath": "data/nab_twitter/Twitter_volume_UPS.csv",
+      "csvSha256": "02eb8b404c815a0e7a9cbf7b76a4fe401e7ab8f87cf90fdd71e41ece8b2887db",
+      "rows5min": 15866,
+      "bins30min": 2644,
+      "trainBins": 925,
+      "testBins": 1719,
+      "testStartMid": "2015-03-18T04:27:53.000Z",
+      "testEndMid": "2015-04-22T23:27:53.000Z",
+      "trainMaskedAnomalyBins": 159,
+      "normalTrainBins": 766,
+      "labels": 5,
+      "overlapEvents": 2,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 1,
+      "fitB": -0.05,
+      "fitBetas": [
+        0.425841560615035,
+        0.07361539105382728,
+        0.05658998277708535,
+        -0.2334731349224021
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 368,
+      "trainConditionalLogLik": -1430.0231936796831,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 1.1951751200705052,
+        "scaleMean": 1.0037074110820126,
+        "rMin": 0.6154995475424601,
+        "rMax": 1.0000000000000002,
+        "rMean": 0.9933698197116343
+      },
+      "muMin": 1.9375,
+      "muMax": 441.23333333333335,
+      "windowsInLabels": 106,
+      "windowsOutside": 1613,
+      "alertsCount": 16,
+      "tpAlerts": 1,
+      "fpAlerts": 15,
+      "events": [
+        {
+          "id": 3,
+          "start": "2015-03-24 05:07:53.000000",
+          "end": "2015-03-25 07:27:53.000000",
+          "detected": true,
+          "alertCount": 1,
+          "firstAlert": "2015-03-25T00:57:53.000Z",
+          "delayFromObservableStartWindows": 40,
+          "delayFromOriginalStartWindows": 40
+        },
+        {
+          "id": 4,
+          "start": "2015-03-29 03:17:53.000000",
+          "end": "2015-03-30 05:37:53.000000",
+          "detected": false,
+          "alertCount": 0,
+          "firstAlert": null,
+          "delayFromObservableStartWindows": null,
+          "delayFromOriginalStartWindows": null
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-25T00:57:53.000Z",
+          "value": 866,
+          "mu": 31.976702973705947,
+          "z": 25.683708038788975,
+          "p": 2.6180505220178e-12,
+          "side": "upper",
+          "insideLabel": 3
+        },
+        {
+          "mid": "2015-03-26T09:27:53.000Z",
+          "value": 948,
+          "mu": 28.959954208628478,
+          "z": 31.200742372672142,
+          "p": 7.7450557095877e-15,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-03-26T20:57:53.000Z",
+          "value": 560,
+          "mu": 44.15603455035246,
+          "z": 11.552219276222113,
+          "p": 0.0000035775851875125634,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-02T03:27:53.000Z",
+          "value": 869,
+          "mu": 8.526585411295757,
+          "z": 90.65418579417818,
+          "p": 1.6360577070918395e-39,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-02T19:27:53.000Z",
+          "value": 277,
+          "mu": 10.266959019832973,
+          "z": 24.80004932988304,
+          "p": 6.589659608174041e-12,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-03T06:57:53.000Z",
+          "value": 948,
+          "mu": 3.774777496762098,
+          "z": 222.40950801747738,
+          "p": 3.6853473729090764e-98,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-04T02:27:53.000Z",
+          "value": 85,
+          "mu": 6.147107994992463,
+          "z": 11.896440377813132,
+          "p": 0.0000027286157367320596,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-06T14:27:53.000Z",
+          "value": 177,
+          "mu": 13.554293826828388,
+          "z": 11.636958853297095,
+          "p": 0.0000033742642678986928,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-08T13:57:53.000Z",
+          "value": 245,
+          "mu": 15.359036067703462,
+          "z": 14.487335780023113,
+          "p": 1.9432618628240563e-7,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-09T09:57:53.000Z",
+          "value": 466,
+          "mu": 12.17651689028421,
+          "z": 35.828210358091326,
+          "p": 8.069789771109278e-18,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-14T12:57:53.000Z",
+          "value": 938,
+          "mu": 3.2702044981486904,
+          "z": 250.1349017889425,
+          "p": 4.785887232146692e-110,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-15T16:27:53.000Z",
+          "value": 902,
+          "mu": 49.267663215774455,
+          "z": 17.135129933329065,
+          "p": 1.3442713203965618e-8,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-16T13:57:53.000Z",
+          "value": 749,
+          "mu": 21.633617175568506,
+          "z": 32.87090581593567,
+          "p": 8.835915793442332e-17,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-18T03:57:53.000Z",
+          "value": 848,
+          "mu": 10.436941172961324,
+          "z": 76.66125997213084,
+          "p": 1.7579620483704506e-35,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-18T04:57:53.000Z",
+          "value": 498,
+          "mu": 46.53992024910856,
+          "z": 9.597924120862844,
+          "p": 0.000025238211774741194,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-19T14:27:53.000Z",
+          "value": 77,
+          "mu": 5.3659047733056715,
+          "z": 12.256549695392726,
+          "p": 0.0000019287564824086633,
+          "side": "upper",
+          "insideLabel": null
+        }
+      ]
+    },
+    {
+      "name": "PFE",
+      "csvPath": "data/nab_twitter/Twitter_volume_PFE.csv",
+      "csvSha256": "0ee39c13c13e8743059d1278f9df2aaed46255a00483ce1bd6f8c7dce94c1d32",
+      "rows5min": 15858,
+      "bins30min": 2643,
+      "trainBins": 925,
+      "testBins": 1718,
+      "testStartMid": "2015-03-18T04:27:53.000Z",
+      "testEndMid": "2015-04-22T22:57:53.000Z",
+      "trainMaskedAnomalyBins": 199,
+      "normalTrainBins": 726,
+      "labels": 4,
+      "overlapEvents": 1,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 8,
+      "fitB": 0,
+      "fitBetas": [
+        0.2854098329580086,
+        0.23224302380662162,
+        0.049023134654088946,
+        -0.16525710982725028
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 331,
+      "trainConditionalLogLik": -733.5284926094578,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 1.9541371714446785,
+        "scaleMean": 1.3124087301640361,
+        "rMin": 0.3186404808848361,
+        "rMax": 8.000000000000005,
+        "rMean": 3.337879506100749
+      },
+      "muMin": 0.8214285714285714,
+      "muMax": 17.875,
+      "windowsInLabels": 66,
+      "windowsOutside": 1652,
+      "alertsCount": 2,
+      "tpAlerts": 1,
+      "fpAlerts": 1,
+      "events": [
+        {
+          "id": 3,
+          "start": "2015-04-07 07:12:53.000000",
+          "end": "2015-04-08 16:12:53.000000",
+          "detected": true,
+          "alertCount": 1,
+          "firstAlert": "2015-04-07T23:57:53.000Z",
+          "delayFromObservableStartWindows": 34,
+          "delayFromOriginalStartWindows": 34
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-04-06T10:57:53.000Z",
+          "value": 11,
+          "mu": 1.1497048008097621,
+          "z": 8.59008627428499,
+          "p": 0.0000016703592185579463,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-07T23:57:53.000Z",
+          "value": 27,
+          "mu": 3.791008729688852,
+          "z": 8.79617572221267,
+          "p": 9.686120700316548e-7,
+          "side": "upper",
+          "insideLabel": 3
+        }
+      ]
+    }
+  ],
+  "pooled": {
+    "totalEvents": 18,
+    "detectedEvents": 14,
+    "recall": 0.7777777777777778,
+    "testWindowsInLabels": 1472,
+    "testWindowsOutside": 15715,
+    "tpAlerts": 40,
+    "fpAlerts": 111,
+    "outsideAlertRate": 0.007063315303849825,
+    "precision": 0.26490066225165565,
+    "delaysObservableWindows": [
+      1,
+      14,
+      21,
+      23,
+      30,
+      30,
+      33,
+      34,
+      40,
+      42,
+      44,
+      44,
+      49,
+      66
+    ],
+    "medianDelayWindows": 33.5
+  },
+  "decision": {
+    "q1Recall": true,
+    "q2OutsideRate": true,
+    "q3MedianDelay": true,
+    "q4Valid": true,
+    "h57Pass": true
+  },
+  "timing": {
+    "clock": "node:perf_hooks performance.now",
+    "elapsedMs": 50108.919799999996,
+    "budgetMs": 300000,
+    "withinBudget": true
+  }
+}

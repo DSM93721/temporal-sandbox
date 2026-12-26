@@ -1,0 +1,188 @@
+{
+  "pilot": "PILOT-055-pfe-blind",
+  "generated_at_utc": "2026-12-26T11:39:49.003Z",
+  "prereg": "PILOT-055-pfe-blind.md",
+  "labelsSource": {
+    "sourceUrl": "https://raw.githubusercontent.com/numenta/NAB/master/labels/combined_windows.json",
+    "sourceTextSha256": "1e1fbc4601321aad8d0f8b3784c8134299379f68f6c1f7777565f8ffd57ab6b1",
+    "localExtractSha256": "5caa0a16609556db9d4b7ace3ef7868edcfb5f94da0bd47a9e50af015215e44c"
+  },
+  "design": {
+    "series": [
+      "PFE"
+    ],
+    "inputCadenceSeconds": 300,
+    "aggregation": "six consecutive 5-min rows -> one 30-min sum",
+    "midMsOffset": 900000,
+    "splitFractionTrain": 0.5,
+    "shrinkLambda": 0.5,
+    "muFloor": 0.05,
+    "alertRule": {
+      "twoSided": true,
+      "pThreshold": 0.00003,
+      "computeOnlyAbsZOver": 1.5
+    },
+    "delayDefinition": "first alert midpoint minus max(label start, test start) in 30-min windows",
+    "rGrid": [
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "bGrid": [
+      -0.05,
+      0,
+      0.05
+    ],
+    "arLags": [
+      1,
+      2,
+      48,
+      336
+    ],
+    "arC": 1,
+    "coordinatePasses": 4,
+    "coordinateTernaryIterations": 15,
+    "online": {
+      "W": 168,
+      "z90": 1.645,
+      "scaleClip": [
+        1,
+        2
+      ],
+      "rClip": [
+        0.1,
+        1000000
+      ],
+      "residualForRolling": "base V0 z"
+    }
+  },
+  "series": [
+    {
+      "name": "PFE",
+      "csvPath": "data/nab_twitter/Twitter_volume_PFE.csv",
+      "csvSha256": "0ee39c13c13e8743059d1278f9df2aaed46255a00483ce1bd6f8c7dce94c1d32",
+      "rows5min": 15858,
+      "bins30min": 2643,
+      "trainBins": 1321,
+      "testBins": 1322,
+      "testStartMid": "2015-03-26T10:27:53.000Z",
+      "testEndMid": "2015-04-22T22:57:53.000Z",
+      "trainMaskedAnomalyBins": 199,
+      "normalTrainBins": 1122,
+      "labels": 4,
+      "overlapEvents": 1,
+      "missingBuckets": 0,
+      "missingHalfHours": 0,
+      "rHat": 8,
+      "fitB": 0,
+      "fitBetas": [
+        0.27664005000520253,
+        0.2244692191537655,
+        0.033587896276698954,
+        -0.1617647183858673
+      ],
+      "lags": [
+        1,
+        2,
+        48,
+        336
+      ],
+      "C": 1,
+      "conditionalFitWindows": 660,
+      "trainConditionalLogLik": -1485.823516513871,
+      "online": {
+        "W": 168,
+        "z90": 1.645,
+        "scaleClip": [
+          1,
+          2
+        ],
+        "rClip": [
+          0.1,
+          1000000
+        ],
+        "seedWindows": 168,
+        "scaleMin": 1,
+        "scaleMax": 1.7003188734107926,
+        "scaleMean": 1.2331779883164198,
+        "rMin": 0.4260276287264681,
+        "rMax": 8.000000000000005,
+        "rMean": 4.018749490339181
+      },
+      "muMin": 0.9492753623188406,
+      "muMax": 17,
+      "windowsInLabels": 66,
+      "windowsOutside": 1256,
+      "alertsCount": 2,
+      "tpAlerts": 1,
+      "fpAlerts": 1,
+      "events": [
+        {
+          "id": 3,
+          "start": "2015-04-07 07:12:53.000000",
+          "end": "2015-04-08 16:12:53.000000",
+          "detected": true,
+          "alertCount": 1,
+          "firstAlert": "2015-04-07T23:57:53.000Z",
+          "delayFromObservableStartWindows": 34,
+          "delayFromOriginalStartWindows": 34
+        }
+      ],
+      "alerts": [
+        {
+          "mid": "2015-03-31T23:27:53.000Z",
+          "value": 19,
+          "mu": 2.6700773404396156,
+          "z": 7.556017864388656,
+          "p": 0.000017714303776405652,
+          "side": "upper",
+          "insideLabel": null
+        },
+        {
+          "mid": "2015-04-07T23:57:53.000Z",
+          "value": 27,
+          "mu": 3.377742809971811,
+          "z": 9.596958120679906,
+          "p": 3.1557425514370225e-7,
+          "side": "upper",
+          "insideLabel": 3
+        }
+      ]
+    }
+  ],
+  "pooled": {
+    "totalEvents": 1,
+    "detectedEvents": 1,
+    "recall": 1,
+    "testWindowsInLabels": 66,
+    "testWindowsOutside": 1256,
+    "tpAlerts": 1,
+    "fpAlerts": 1,
+    "outsideAlertRate": 0.0007961783439490446,
+    "precision": 0.5,
+    "delaysObservableWindows": [
+      34
+    ],
+    "medianDelayWindows": 34
+  },
+  "decision": {
+    "q1Recall": true,
+    "q2OutsideRate": true,
+    "q3MedianDelay": true,
+    "q4Valid": true,
+    "h55Pass": true
+  },
+  "timing": {
+    "clock": "node:perf_hooks performance.now",
+    "elapsedMs": 7501.8903,
+    "budgetMs": 240000,
+    "withinBudget": true
+  }
+}

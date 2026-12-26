@@ -1,0 +1,19 @@
+{
+  "source": "https://raw.githubusercontent.com/numenta/NAB/master/labels/combined_windows.json",
+  "source_text_sha256": "1e1fbc4601321aad8d0f8b3784c8134299379f68f6c1f7777565f8ffd57ab6b1",
+  "series": {
+    "ELB": {
+      "key": "realAWSCloudwatch/elb_request_count_8c0756.csv",
+      "windows": [
+        [
+          "2014-04-12 09:04:00.000000",
+          "2014-04-13 01:44:00.000000"
+        ],
+        [
+          "2014-04-22 11:14:00.000000",
+          "2014-04-23 03:54:00.000000"
+        ]
+      ]
+    }
+  }
+}

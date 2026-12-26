@@ -1,0 +1,28 @@
+{
+  "alert_id": "PFE-ALERT-1",
+  "stream": "PFE-test",
+  "alert_rule": "NB p<3e-5",
+  "window": {
+    "mid": "2015-03-31T23:27:53.000Z",
+    "count": 19,
+    "predicted_mean": 2.6701,
+    "z": 7.556,
+    "tail_p": 0.000017714303776405652,
+    "side": "upper"
+  },
+  "previous_12_counts": [
+    15,
+    9,
+    4,
+    5,
+    3,
+    12,
+    4,
+    2,
+    5,
+    1,
+    7,
+    6
+  ],
+  "note": "Online alert packet at this time; no future counts or ground-truth labels."
+}

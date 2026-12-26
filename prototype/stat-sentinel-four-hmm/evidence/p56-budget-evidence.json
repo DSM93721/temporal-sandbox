@@ -1,0 +1,307 @@
+{
+  "pilot": "PILOT-056-end-to-end-budget-pilot",
+  "generated_at_utc": "2026-12-26T12:13:35.388Z",
+  "prereg": "PILOT-056-end-to-end-budget-pilot.md",
+  "summary": {
+    "monitor": {
+      "testWindows": 1322,
+      "alerts": 2,
+      "nonAlertWindows": 1320,
+      "llmCalls": 0,
+      "llmTokens": 0,
+      "offlineFitReplayMs": 7501.8903
+    },
+    "wake": {
+      "reportCount": 2,
+      "decisions": [
+        "ESCALATE",
+        "ESCALATE"
+      ],
+      "totalTokens": 43234,
+      "tools": 0,
+      "wallMs": [
+        4879,
+        4916
+      ]
+    },
+    "alwaysOn": {
+      "validTokens": 187111,
+      "validTools": 4,
+      "validWallMs": 15738,
+      "windowsSeen": 1322,
+      "suspects": [
+        {
+          "index": 964,
+          "timestamp": "2015-04-15T12:27:53.000Z",
+          "count": 37,
+          "reason": "Global maximum 37 (tied at 966); previous window only 1, next 37."
+        },
+        {
+          "index": 603,
+          "timestamp": "2015-04-07T23:57:53.000Z",
+          "count": 27,
+          "reason": "Isolated 27; both adjacent windows are 3."
+        },
+        {
+          "index": 1256,
+          "timestamp": "2015-04-21T14:27:53.000Z",
+          "count": 30,
+          "reason": "30 within an 8-window run of at least 16; previous 20, next 19."
+        }
+      ],
+      "suspectLabelHits": [
+        {
+          "index": 964,
+          "timestamp": "2015-04-15T12:27:53.000Z",
+          "count": 37,
+          "labelsHit": 0
+        },
+        {
+          "index": 603,
+          "timestamp": "2015-04-07T23:57:53.000Z",
+          "count": 27,
+          "labelsHit": 1
+        },
+        {
+          "index": 1256,
+          "timestamp": "2015-04-21T14:27:53.000Z",
+          "count": 30,
+          "labelsHit": 0
+        }
+      ],
+      "invalidAttemptTokens": 68456,
+      "invalidAttemptTools": 2,
+      "invalidNote": "One-read attempt returned only first 53 windows (read line truncation); excluded from valid comparison."
+    },
+    "ratios": {
+      "wakeToAlwaysOn": 0.23106070728070505,
+      "savingsPct": 76.8939292719295
+    },
+    "alertPackets": {
+      "PFE-ALERT-1": {
+        "alert_id": "PFE-ALERT-1",
+        "stream": "PFE-test",
+        "alert_rule": "NB p<3e-5",
+        "window": {
+          "mid": "2015-03-31T23:27:53.000Z",
+          "count": 19,
+          "predicted_mean": 2.6701,
+          "z": 7.556,
+          "tail_p": 0.000017714303776405652,
+          "side": "upper"
+        },
+        "previous_12_counts": [
+          15,
+          9,
+          4,
+          5,
+          3,
+          12,
+          4,
+          2,
+          5,
+          1,
+          7,
+          6
+        ],
+        "note": "Online alert packet at this time; no future counts or ground-truth labels."
+      },
+      "PFE-ALERT-2": {
+        "alert_id": "PFE-ALERT-2",
+        "stream": "PFE-test",
+        "alert_rule": "NB p<3e-5",
+        "window": {
+          "mid": "2015-04-07T23:57:53.000Z",
+          "count": 27,
+          "predicted_mean": 3.3777,
+          "z": 9.597,
+          "tail_p": 3.1557425514370225e-7,
+          "side": "upper"
+        },
+        "previous_12_counts": [
+          9,
+          7,
+          19,
+          8,
+          24,
+          10,
+          10,
+          1,
+          0,
+          4,
+          7,
+          3
+        ],
+        "note": "Online alert packet at this time; no future counts or ground-truth labels."
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "evidence/p56-budget/PFE-ALERT-1.json",
+      "sha256": "6d907d5672753fccc34809cb0a14506134aecf5e9c2165296a96e0dd23a08e97"
+    },
+    {
+      "path": "evidence/p56-budget/PFE-ALERT-2.json",
+      "sha256": "1977c3ae568137a64cd0da28c2e82e8f7b7b943f50e52e8456abad611e8bdb0b"
+    },
+    {
+      "path": "evidence/p56-budget/full-stream.json",
+      "sha256": "52d7a43492577f56310cbd38b7a0fd79b5033b5c3cd4fa6a31ebe695335c0fd8"
+    },
+    {
+      "path": "evidence/p56-budget/full-stream-part-1.txt",
+      "sha256": "4fa00ac77b4a229f5f41622f26f7ecb7e41c19c6348a20b5675a61d9ca5499bf"
+    },
+    {
+      "path": "evidence/p56-budget/full-stream-part-2.txt",
+      "sha256": "e55667bffe7b43c565bc820b9181582d8288ae4a57b0990f127651ab4e3cb1e2"
+    },
+    {
+      "path": "evidence/p56-budget/full-stream-part-3.txt",
+      "sha256": "3ca04c21764982518033f27f66464ad688c08102bb754a9b5fbcf37b9014237a"
+    },
+    {
+      "path": "evidence/p56-budget/full-stream-part-4.txt",
+      "sha256": "c4ea0368f6e9aa2b72b6b30d4e88c548b686ba4dcdd86c2c07361ce4e2345959"
+    }
+  ],
+  "reports": {
+    "wake-2": {
+      "dir": "3a1c5a62-a043-48fc-9167-c919a25ef58f",
+      "createdAt": 1798285906149,
+      "depth": 1,
+      "tokens": 21566,
+      "billedInput": 21386,
+      "output": 180,
+      "cache": 18944,
+      "calls": 1,
+      "tools": 0,
+      "wallMs": 4916,
+      "firstUser": "{\"content\":[{\"type\":\"text\",\"text\":\"Agent lead sent a message: \"},{\"type\":\"text\",\"text\":\"你是 fresh 有界调查者。不得调用任何工具，只能使用下面的告警包。请 Decide ESCALATE / DISMISS / NEED_MORE，判断是否值得进入下一步人工/调查。只返回一行合法JSON：{\\\"alert_id\\\":\\\"PFE-ALERT-2\\\",\\\"decision\\\":\\\"...\\\",\\\"reason\\\":\\\"...\\",
+      "lastText": "{\"alert_id\":\"PFE-ALERT-2\",\"decision\":\"ESCALATE\",\"reason\":\"The observed count far exceeds the predicted mean, and the tail probability is well below the alert threshold, so investigation is warranted.\",\"evidence\":[\"observed count 27 vs predicted mean 3.3777\",\"z=9.597\",\"tail p=3.1557e-7 < 3e-5\"],\"confidence\":0.98}",
+      "jsonValid": true,
+      "whitespaceTokens": 31,
+      "parsed": {
+        "alert_id": "PFE-ALERT-2",
+        "decision": "ESCALATE",
+        "reason": "The observed count far exceeds the predicted mean, and the tail probability is well below the alert threshold, so investigation is warranted.",
+        "evidence": [
+          "observed count 27 vs predicted mean 3.3777",
+          "z=9.597",
+          "tail p=3.1557e-7 < 3e-5"
+        ],
+        "confidence": 0.98
+      }
+    },
+    "wake-1": {
+      "dir": "9d1a1f96-348d-4377-9633-a66685e30627",
+      "createdAt": 1798285906146,
+      "depth": 1,
+      "tokens": 21668,
+      "billedInput": 21384,
+      "output": 284,
+      "cache": 18816,
+      "calls": 1,
+      "tools": 0,
+      "wallMs": 4879,
+      "firstUser": "{\"content\":[{\"type\":\"text\",\"text\":\"Agent lead sent a message: \"},{\"type\":\"text\",\"text\":\"你是 fresh 有界调查者。不得调用任何工具，只能使用下面的告警包。请 Decide ESCALATE / DISMISS / NEED_MORE，判断是否值得进入下一步人工/调查。只返回一行合法JSON：{\\\"alert_id\\\":\\\"PFE-ALERT-1\\\",\\\"decision\\\":\\\"...\\\",\\\"reason\\\":\\\"...\\",
+      "lastText": "{\"alert_id\":\"PFE-ALERT-1\",\"decision\":\"ESCALATE\",\"reason\":\"The count exceeds the predicted mean by a large margin and clears the alert threshold, so follow-up investigation is warranted.\",\"evidence\":[\"count 19 vs predicted_mean 2.6701\",\"z=7.556\",\"tail_p=0.0000177143 < 3e-5\",\"prior counts max=15\"],\"confidence\":0.95}",
+      "jsonValid": true,
+      "whitespaceTokens": 28,
+      "parsed": {
+        "alert_id": "PFE-ALERT-1",
+        "decision": "ESCALATE",
+        "reason": "The count exceeds the predicted mean by a large margin and clears the alert threshold, so follow-up investigation is warranted.",
+        "evidence": [
+          "count 19 vs predicted_mean 2.6701",
+          "z=7.556",
+          "tail_p=0.0000177143 < 3e-5",
+          "prior counts max=15"
+        ],
+        "confidence": 0.95
+      }
+    },
+    "always-on-invalid": {
+      "dir": "a0a4bfa3-bf65-42ad-be98-c4b27a58fe17",
+      "createdAt": 1798285906151,
+      "depth": 1,
+      "tokens": 68456,
+      "billedInput": 65645,
+      "output": 2811,
+      "cache": 61568,
+      "calls": 3,
+      "tools": 2,
+      "wallMs": 17185,
+      "firstUser": "{\"content\":[{\"type\":\"text\",\"text\":\"Agent lead sent a message: \"},{\"type\":\"text\",\"text\":\"你是 retrospective always-on 审阅者。只允许用 read 工具读取一次文件 `C:\\Users\\<user>\\\\Documents\\\\deepseek-harness\\\\default-workspace\\\\research-temporal-sandbox\\\\prototype\\\\stat-sentinel-fou",
+      "lastText": "{\"stream\":\"PFE-test\",\"suspects\":[{\"index\":7,\"timestamp\":\"2015-03-26T13:27:53.000Z\",\"count\":14,\"reason\":\"前窗3，本窗14，增11，为可见段最高。\"},{\"index\":23,\"timestamp\":\"2015-03-26T21:57:53.000Z\",\"count\":10,\"reason\":\"前后窗3、4，本窗10，为两者之和1.43倍。\"},{\"index\":31,\"timestamp\":\"2015-03-27T01:57:53.000Z\",\"count\":6,\"reason\":\"前后窗均0，本窗突增至6，呈孤立尖峰。\"}],\"summary\":\"仅见0–52窗（共1322窗），属局部候选、非全流结论；不推测标签。\"}",
+      "jsonValid": true,
+      "whitespaceTokens": 1,
+      "parsed": {
+        "stream": "PFE-test",
+        "suspects": [
+          {
+            "index": 7,
+            "timestamp": "2015-03-26T13:27:53.000Z",
+            "count": 14,
+            "reason": "前窗3，本窗14，增11，为可见段最高。"
+          },
+          {
+            "index": 23,
+            "timestamp": "2015-03-26T21:57:53.000Z",
+            "count": 10,
+            "reason": "前后窗3、4，本窗10，为两者之和1.43倍。"
+          },
+          {
+            "index": 31,
+            "timestamp": "2015-03-27T01:57:53.000Z",
+            "count": 6,
+            "reason": "前后窗均0，本窗突增至6，呈孤立尖峰。"
+          }
+        ],
+        "summary": "仅见0–52窗（共1322窗），属局部候选、非全流结论；不推测标签。"
+      }
+    },
+    "always-on-valid": {
+      "dir": "c4994993-4650-4f37-b69b-5a5eb1977212",
+      "createdAt": 1798285972423,
+      "depth": 1,
+      "tokens": 187111,
+      "billedInput": 184996,
+      "output": 2115,
+      "cache": 151168,
+      "calls": 5,
+      "tools": 4,
+      "wallMs": 15738,
+      "firstUser": "{\"content\":[{\"type\":\"text\",\"text\":\"Agent lead sent a message: \"},{\"type\":\"text\",\"text\":\"你是 retrospective always-on 审阅者。必须用 read 工具分别读取以下4个文件（这是完整测试流的分片，共1322行，每行 index|timestamp|count，无告警标志/标签）：C:\\Users\\<user>\\\\Documents\\\\deepseek-harness\\\\default-workspace\\\\",
+      "lastText": "{\"stream\":\"PFE-test\",\"windows_seen\":1322,\"suspects\":[{\"index\":964,\"timestamp\":\"2015-04-15T12:27:53.000Z\",\"count\":37,\"reason\":\"Global maximum 37 (tied at 966); previous window only 1, next 37.\"},{\"index\":603,\"timestamp\":\"2015-04-07T23:57:53.000Z\",\"count\":27,\"reason\":\"Isolated 27; both adjacent windows are 3.\"},{\"index\":1256,\"timestamp\":\"2015-04-21T14:27:53.000Z\",\"count\":30,\"reason\":\"30 within an 8-window run of at least 16; previous 20, next 19.\"}],\"summary\":\"All four segments read in full, 331/331/331/329 lines, covering windows 0–1321. Ranked by count patterns only; no hidden labels inferred.",
+      "jsonValid": true,
+      "whitespaceTokens": 49,
+      "parsed": {
+        "stream": "PFE-test",
+        "windows_seen": 1322,
+        "suspects": [
+          {
+            "index": 964,
+            "timestamp": "2015-04-15T12:27:53.000Z",
+            "count": 37,
+            "reason": "Global maximum 37 (tied at 966); previous window only 1, next 37."
+          },
+          {
+            "index": 603,
+            "timestamp": "2015-04-07T23:57:53.000Z",
+            "count": 27,
+            "reason": "Isolated 27; both adjacent windows are 3."
+          },
+          {
+            "index": 1256,
+            "timestamp": "2015-04-21T14:27:53.000Z",
+            "count": 30,
+            "reason": "30 within an 8-window run of at least 16; previous 20, next 19."
+          }
+        ],
+        "summary": "All four segments read in full, 331/331/331/329 lines, covering windows 0–1321. Ranked by count patterns only; no hidden labels inferred."
+      }
+    }
+  }
+}
