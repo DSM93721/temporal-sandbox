@@ -1,0 +1,121 @@
+{
+  "pilot": "PILOT-015-three-state-misspec",
+  "generated_at_utc": "2026-12-26T04:20:58.558Z",
+  "runtime": {
+    "node": "v26.15.0",
+    "platform": "win32",
+    "arch": "x64",
+    "runtime_llm_calls": 0,
+    "runtime_external_dependencies": []
+  },
+  "config": {
+    "windows": 4320,
+    "windowSec": 600,
+    "changeIndex": 720,
+    "detectWithinWindows": 60,
+    "shiftDelta": 3,
+    "nFit": 400,
+    "nTrain": 1500,
+    "nTest": 4000,
+    "nShift": 1000,
+    "targetFalseAlarmRate": 0.005,
+    "originalCapRate": 0.015,
+    "marginGoalRate": 0.01,
+    "em": {
+      "init": {
+        "lambdaLow": 1.5,
+        "lambdaHigh": 10.5,
+        "stayLow": 0.85,
+        "stayHigh": 0.85
+      },
+      "maxIter": 200,
+      "tol": 1e-9,
+      "patience": 2
+    }
+  },
+  "trueThreeStateWorld": {
+    "lambdas": [
+      2,
+      6,
+      10
+    ],
+    "stayProb": 0.95,
+    "leaveProb": 0.05
+  },
+  "misspecification": "true normal process has 3 persistent symmetric states (rates 2,6,10, uniform); EM/detector use a fitted general 2-state asymmetric-transition Poisson HMM",
+  "estimatedTwoStateModel": {
+    "lambdaLow": 2.1297771161583623,
+    "lambdaHigh": 8.257640874280776,
+    "stayLow": 0.9334907330548501,
+    "stayHigh": 0.9611687983552885
+  },
+  "fit": {
+    "lambdaLow": 2.1297771161583623,
+    "lambdaHigh": 8.257640874280776,
+    "stayLow": 0.9334907330548501,
+    "stayHigh": 0.9611687983552885,
+    "transLowToLow": 0.9334907330548501,
+    "transLowToHigh": 0.06650926694514991,
+    "transHighToLow": 0.038831201644711544,
+    "transHighToHigh": 0.9611687983552885,
+    "stationaryHigh": 0.6313743220955363,
+    "stationaryLow": 0.36862567790446366,
+    "mean": 5.998752942336706,
+    "variance": 14.738335745074306,
+    "converged": true,
+    "iterations": 16,
+    "logLikStart": -2.6642324640182875,
+    "logLikEnd": -2.4580246116841966,
+    "fitMs": 11301.592
+  },
+  "combination": "equal-weight H1(delta=1.5,3,4.5) mixture vs H0, all using fitted two-state asymmetric transitions; no-reference CUSUM; threshold target 0.5%",
+  "dataSplit": {
+    "nFit": 400,
+    "nTrain": 1500,
+    "nTest": 4000,
+    "nShift": 1000,
+    "fourSeedSetsDisjoint": true,
+    "freshDomains": "THREE_DOMAINS 0x51a7e501/0x51a7e502/0x7e57c503/0x7e57c504"
+  },
+  "trainingCalibration": {
+    "threshold": 91.22658953380117,
+    "allowed": 7,
+    "trainFalseAlarms": 7,
+    "trainFalseAlarmRate": 0.004666666666666667
+  },
+  "diagnostics": {
+    "baselineEllCount": 17280000,
+    "baselineMeanEll": -0.20819899715043366,
+    "shiftedPostChangeMeanEll": 0.41665628851363423
+  },
+  "evaluation": {
+    "baseline": {
+      "n": 4000,
+      "falseAlarms": 29,
+      "falseAlarmRate": 0.00725
+    },
+    "shift": {
+      "n": 1000,
+      "delta": 3,
+      "falseAlarmsBeforeChange": 0,
+      "detectedWithin60": 8,
+      "detectedEver": 1000,
+      "delaysWithin60": [
+        57,
+        23,
+        57,
+        28,
+        43,
+        52,
+        44,
+        47
+      ]
+    }
+  },
+  "timing": {
+    "clock": "node:perf_hooks performance.now",
+    "scope": "two-state EM fit on three-state data + threshold training + held-out normal + shifted evaluation, excluding I/O",
+    "fitMs": 11301.592,
+    "elapsedMs": 91002.71909999999
+  }
+}
