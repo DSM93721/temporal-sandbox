@@ -21,6 +21,7 @@
 - [PILOT-009 预注册](experiments/PILOT-009-em-estimated-params.md) · [结果](experiments/PILOT-009-RESULTS.md)：只用 500 条独立正常流做 Baum-Welch EM（11轮收敛，8.89 s），估出 λL=2.997739、λH=8.997645、p=0.949679，误差≤0.0024；用估计参数运行 +3 双滤波后，留出误报 1.00%、60 窗检出 94.9%、中位 29 窗、全程 99.9%，与 oracle 参数逐项相同，E1–E5 全过。**仍保留“+3 幅度已知”和正确 HMM 模型族假设；合成数据。**
 - [PILOT-010 预注册](experiments/PILOT-010-em-plus-unknown-delta.md) · [结果](experiments/PILOT-010-RESULTS.md)：首次同时去掉基础参数与精确Δ两个 oracle。收紧样本至 fit400/train1500/test4000/shift1000，EM 11轮估值 λL=2.999073、λH=8.997305、p=0.949787；留出误报 46/4000=1.15%，+3漂移60窗检出 948/1000=94.8%、中位29窗、全程100%，K1–K5全过，总89.61s。**仍假设正确 HMM 模型族且候选集含真值；模型误设/真实数据未测。**
 - [PILOT-011 预注册](experiments/PILOT-011-misspecified-asymmetry.md) · [结果](experiments/PILOT-011-RESULTS.md)：定向破坏“对称转移”假设，真实过程边际均值6/方差15但 L→H=.01、H→L=.09、平稳P(H)=.1。强制对称 EM 14轮后估 λ≈5/15 但 p=.983，隐含平稳均值9.99、方差34.85（真6/15），**M1 REFUTED**；留出误报61/4000=1.525%略超1.5%，**M3 REFUTED**；+3检出却100%、中位16窗（M4 PASS）。**模型看似“更快”但拟合已崩坏，不可称误设无害。**
+- [PILOT-012 预注册](experiments/PILOT-012-asymmetric-hmm.md) · [结果](experiments/PILOT-012-RESULTS.md)：同数据模型修正，允许一般2×2转移后EM 15轮估出 λL=5.000232、λH=14.979741、stayL=.990089、stayH=.910567，平稳P(H)=.09977、均值5.99587、方差14.94052，修复P11的M1；留出误报60/4000=1.500%（正好压线）过N3，+3检出100%、中位16窗，N1–N5全过，总95.17s。**同种子再检验非独立确认；误报无安全裕量，其他模型误设/真实数据未测。**
 - **成本自查：** 运行时很便宜不等于整轮研究便宜。`rel_metrics` 截至 02:54Z 已累计 **37,915,873 token**（99.6066% 为缓存读取；output 215,180）。约 444 ms 的只读边界验证仍伴随大量父侧上下文开销。见 [成本账本](COST-LEDGER.md)：必须计入构建者/调查者 LLM 成本，不能用运行时倍率或短回报掩盖。
 - [Clock–Wake 微原型与复现说明](prototype/clock-wake/README.md)
 
