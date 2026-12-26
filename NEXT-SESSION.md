@@ -2,7 +2,7 @@
 
 > 2026-12-26（Asia/Shanghai）。**下一步不要继续私有小样本/调阈值循环。** 用户明确要求 external-first：先用内置 `web_search` 查论文/GitHub/官方文档/leaderboard，写清已有最强基线、预期超越谁、会改变哪个决定；没有就不开超过 5 分钟的新实验。详见根 `AGENTS.md` 与 [EXTERNAL-BASELINE-AUDIT-01.md](EXTERNAL-BASELINE-AUDIT-01.md)。
 
-> **H58 已于 2026-12-26 完成，详见 [TSBAD-001-RESULTS.md](experiments/TSBAD-001-RESULTS.md)。** 独立 venv（Python 3.12.10）安装 TSB-AD 1.5；NAB_id_6（10319 行、1030 正、5 事件、train 2579/test 7740、官方 window 125）。官方全序列无监督协议 VUS-PR：IForest **0.340692**、Sub_PCA **0.227658**；fit-prefix/test-suffix 变体：IForest **0.327381**、Sub_PCA **0.225516**；冻结 P54 **0.279639**（事件级 5/5、窗外 .1341%、中位延迟 84、rHat 256 上界）。**决定：停止在本序列为提升 VUS-PR 继续调 P54；VUS-PR 排序用官方 IForest 等基线；自研重心回端到端预算/隔离/唤醒/净收益。** 独立复核 A–F PASS（`verification/verify-p58-tsbad-report.md`）。**未上传 GitHub（需用户明确指示）。**
+> **H58 已于 2026-12-26 完成，详见 [TSBAD-001-RESULTS.md](experiments/TSBAD-001-RESULTS.md)。** 独立 venv（Python 3.12.10）安装 TSB-AD 1.5；NAB_id_6（10319 行、1030 正、5 事件、train 2579/test 7740、官方 window 125）。官方全序列无监督协议 VUS-PR：IForest **0.340692**、Sub_PCA **0.227658**；fit-prefix/test-suffix 变体：IForest **0.327381**、Sub_PCA **0.225516**；冻结 P54 **0.279639**（事件级 5/5、窗外 .1341%、中位延迟 84、rHat 256 上界）。**决定：停止在本序列为提升 VUS-PR 继续调 P54；VUS-PR 排序用官方 IForest 等基线；自研重心回端到端预算/隔离/唤醒/净收益。** 独立复核 A–F PASS（`verification/verify-p58-tsbad-report.md`）。**已上传 GitHub 2026-12-26（H58 首次提交 838ce2c…）。**
 
 ## 1. 一句话大目标
 
@@ -44,7 +44,7 @@
 
 - **External-first（用户要求，已写入根 `AGENTS.md` + `dsh-superop` 0.15.0）**：>5分钟新实验前必须写已有最强基线/预期超越谁/会改变哪个决定；先用 TSB-AD/TSB-UAD/TimeEval 等现有基准和代码，先复现1–2个强基线；子智能体按来源/角色分化，不做同模型同工具重复表态；算力用于公开基准/数据/复现，不用于20分钟私有小样本注册循环；检测器只是零件，最终看任务动作、成本、隔离、唤醒、净收益。
 - **网络分流**：国际论文/官方文档/API 用内置 `web_search`；SOP `web:*` 作国内可达/缓存/隐私预检/兜底；GitHub 先试国内可达路线/CDN，失败立刻切内置，不反复打同一URL。只从官方HTTPS下载，zip先列目录（不执行代码），凭据不回显。
-- **上传**：`temporal-sandbox` main = `9721eba4662fb12494c6652e103b0befbabc59eb`（P53–P57/PFE/ELB/验证，API树513/513；raw校验当时曾ECONNRESET）；`dsh-superop` 0.14.0 = `0f9db9199e0674a6fc1df879090b16b6a9d413f3`。**本地未上传**：`dsh-superop` 0.15.0（五条 external-first 规则，preset-check 57/57）、根 `AGENTS.md`、`EXTERNAL-BASELINE-AUDIT-01.md` 和 TSB-AD-U.zip；再次上传需用户明确指示。
+- **上传**：`temporal-sandbox` 已上线 H58（首次提交 `838ce2c9e10abde43ec02ed7b8fcb9651ce20d0f`；API树 542/542 验证）；根 `AGENTS.md`、`NEXT-SESSION-GOAL.md`、`EXTERNAL-BASELINE-AUDIT-01.md`、H58 结果/证据/验证包均已随该提交上传。`dsh-superop` 0.15.0 已上线（提交 `0f73da23349c35dae73185fa965f91a8706b31d4`；12/12 路径回读一致）。**唯一未上传**：TSB-AD-U.zip（69.5MB 第三方公开数据；为避免大文件/许可问题，按官方下载 URL + SHA256 `0c47020d…e5020961` 引用，可由用户另行决定）。
 
 ## 6. 用户偏好/表达
 

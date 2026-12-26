@@ -32,4 +32,4 @@
 - 官方 main 全序列无监督协议 VUS-PR：IForest（n_estimators=200）**0.340692**；Sub_PCA（periodicity=1,n_components=None）**0.227658**。严格 fit-prefix/test-suffix 变体：IForest **0.327381**、Sub_PCA **0.225516**；冻结 P54 **0.279639**（事件级 5/5、窗外 .1341%、中位延迟 84、rHat=256 上界）。
 - 上游缺陷：TSB-AD 1.5 `IForest.decision_function` 对 raw 新数据漏了 fit-time 窗列 zscore，直接打分是常数（std≈2.78e-17，VUS-PR≈0.1673）；重放训练窗列 mean/std（ddof=0）后为 0.327381。不能使用 naive 常数分数。
 - **决定：P54 在公平 split 的 VUS-PR 未超过最佳官方轻量基线 IForest（0.279639 < 0.327381）→ 停止本序列为提升 VUS-PR 继续调 P54；VUS-PR 排序用官方基线，自研重心回端到端预算/隔离/唤醒/净收益。** P54 固定告警事件级 5/5、PA-F1 0.99565 仍有价值；本结论不是独立新数据确认，也不代表五维总门禁通过。
-- 完整证据、脚本与独立复核见 `experiments/TSBAD-001-RESULTS.md`、`verification/verify-p58-tsbad-report.md`；未上传 GitHub。
+- 完整证据、脚本与独立复核见 `experiments/TSBAD-001-RESULTS.md`、`verification/verify-p58-tsbad-report.md`；已上传 GitHub `temporal-sandbox` 提交 `838ce2c9e10abde43ec02ed7b8fcb9651ce20d0f`。TSB-AD-U.zip 未上传（按官方 URL + SHA256 引用）。

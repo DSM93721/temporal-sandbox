@@ -20,6 +20,6 @@
 
 ## 上传/规则状态
 
-- 已上线 `temporal-sandbox` main `9721eba4662fb12494c6652e103b0befbabc59eb`（P53–P57、PFE/ELB、验证包）；`dsh-superop` 0.14.0 `0f9db9199e0674a6fc1df879090b16b6a9d413f3`。
-- 本地未上传：`dsh-superop` 0.15.0（含五条 external-first 纪律，preset-check 57/57）；根 `AGENTS.md`、`EXTERNAL-BASELINE-AUDIT-01.md`、TSB-AD-U.zip；H58 新增 `research-temporal-sandbox/experiments/TSBAD-001-RESULTS.md`、`experiments/tsbad-001/`、`verification/verify-p58-tsbad-report.md` 等。上传新内容前需用户明确指示。
+- 已上线：`temporal-sandbox` H58 首次提交 `838ce2c9e10abde43ec02ed7b8fcb9651ce20d0f`（含根 `AGENTS.md`、`NEXT-SESSION-GOAL.md`、`EXTERNAL-BASELINE-AUDIT-01.md`、H58 结果/证据/验证包、官方 split 与 NAB_id_6 CSV；API 树 542/542）；`dsh-superop` 0.15.0 提交 `0f73da23349c35dae73185fa965f91a8706b31d4`（12/12 路径回读一致；含 external-first 纪律与历史主机路径脱敏）。
+- 仍本地/未上传：仅 `TSB-AD-U.zip`（69.5MB 第三方公开数据；按官方 URL + SHA256 `0c47020d…e5020961` 引用，避免大文件/许可问题）。后续上传仍需用户明确指示。
 - 网络检索规则：国际论文/文档/API 用内置 `web_search`，SOP `web:*` 只作国内/缓存/隐私/兜底；GitHub 先试国内可达路线/CDN，失败就切内置，不反复打同一URL。只从官方HTTPS下载，zip先列目录、不执行其中代码，凭据不回显。
