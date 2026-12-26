@@ -21,4 +21,4 @@
 - **Q3 及时性**：被检出事件的可观测延迟中位数 ≤48个30min窗（24h）；逐事件报告。
 - **Q4 有效性**：9条均可解析/拟合，r/μ/告警有限，μ桶/训练掩码/标签统计与预算≤240s记录；至少10个测试重叠事件才够解释力（若计数不足，Q1只报不宣称确认）。
 - Q1–Q4全过→外部操作规则PASS；任一失败→REFUTED。明确不声称“所有序列/所有领域有效”，也不改变五维总门禁。
-- 结果 `experiments/PILOT-052-RESULTS.md`；代码 `prototype/stat-sentinel-four-hmm/run-twitter-external.mjs`；证据 `evidence/p52-twitter-external-evidence.json/.sha256`。新文件只在本地，待用户指示发布。
+- 结果 `experiments/PILOT-052-RESULTS.md`；代码 `prototype/stat-sentinel-four-hmm/run-twitter-external.mjs`；证据 `evidence/p52-twitter-external-evidence.json/.sha256`。本批已同步公开仓库。

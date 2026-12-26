@@ -19,4 +19,4 @@
 - Q3 可观测延迟中位≤48窗（24h）；逐事件延迟全报；
 - Q4 有效：r/μ/告警均有限，正常训练6873行，fallback0；预算≤120s。
 - Q1–Q4全过→H51运行点PASS（标注“开发后操作校准，非独立确认”）；任一失败→REFUTED。不得把此结果用于“五维总门禁通过”。
-- 结果 `experiments/PILOT-051-RESULTS.md`；证据 `prototype/stat-sentinel-four-hmm/evidence/p51-taxi-operational-stable-evidence.json/.sha256`；代码 `run-taxi-stable-operating-point.mjs`。仍不上传本轮新结果（已上传至P49），待用户下次指示。
+- 结果 `experiments/PILOT-051-RESULTS.md`；证据 `prototype/stat-sentinel-four-hmm/evidence/p51-taxi-operational-stable-evidence.json/.sha256`；代码 `run-taxi-stable-operating-point.mjs`。本批已同步公开仓库。

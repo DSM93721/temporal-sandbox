@@ -16,4 +16,4 @@
 - **Q2 误报控制**：测试中标注窗外告警窗比例 ≤1.0%（3096窗中标注内684/外2412，与P49固定）。
 - **Q3 及时性**：检出事件的首告警相对其标注窗起点延迟中位数 ≤48窗（24h）；同时报告逐事件延迟。
 - Q1–Q3 全过→P50 达标（开发后审计），否则 REFUTED；不因结果改阈值/删事件。
-- 预算≤120s；结果 `experiments/PILOT-050-RESULTS.md`；代码 `prototype/stat-sentinel-four-hmm/run-taxi-stable-anomaly.mjs`；证据 `evidence/p50-taxi-stable-anomaly-evidence.json/.sha256`。不上传本轮新文件，后续由用户指示发布。
+- 预算≤120s；结果 `experiments/PILOT-050-RESULTS.md`；代码 `prototype/stat-sentinel-four-hmm/run-taxi-stable-anomaly.mjs`；证据 `evidence/p50-taxi-stable-anomaly-evidence.json/.sha256`。本批已同步公开仓库。
