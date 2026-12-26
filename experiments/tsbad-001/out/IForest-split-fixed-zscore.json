@@ -1,0 +1,23 @@
+{
+  "pilot": "H58-IForest-split-fixed-zscore",
+  "generated_at_utc": "2026-12-26T13:21:07.964210+00:00",
+  "note": "official fit-time zscore mirrored; fit prefix tr_2579 only; evaluate test suffix",
+  "train_index": 2579,
+  "test_rows": 7740,
+  "sliding_window": 125,
+  "fit_window": 100,
+  "finite": true,
+  "score_std_test": 0.02830551374067773,
+  "pred_count_test": 101,
+  "metrics": {
+    "AUC-PR": 0.370014526641009,
+    "AUC-ROC": 0.65216240070609,
+    "VUS-PR": 0.32738124918994316,
+    "VUS-ROC": 0.6742813519988696,
+    "Standard-F1": 0.1786030061892131,
+    "PA-F1": 0.5714285714285714,
+    "Event-based-F1": 0.5714285714285711,
+    "R-based-F1": 0.12078088542542509,
+    "Affiliation-F": 0.5398999745620205
+  }
+}

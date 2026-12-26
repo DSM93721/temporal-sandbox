@@ -1,0 +1,225 @@
+{
+  "pilot": "H58-TSBAD-001",
+  "generated_at_utc": "2026-12-26T13:21:36.886669+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "argv": [
+    "run_official_baselines.py"
+  ],
+  "data": {
+    "path": "data\\external\\TSB-AD-U\\006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+    "sha256": "00438b9c44bef619489cbc26f8ecb5cf8e4a8e0be242c74a3f8d71b913cddfc6",
+    "rows": 10319,
+    "positives": 1030,
+    "train_index": 2579,
+    "test_rows": 7740,
+    "test_positives": 1030,
+    "sliding_window": 125,
+    "official_eval_list_contains_file": true,
+    "label_events_full": [
+      {
+        "start": 5839,
+        "end": 6044,
+        "length": 206
+      },
+      {
+        "start": 7080,
+        "end": 7285,
+        "length": 206
+      },
+      {
+        "start": 8423,
+        "end": 8628,
+        "length": 206
+      },
+      {
+        "start": 8731,
+        "end": 8936,
+        "length": 206
+      },
+      {
+        "start": 9977,
+        "end": 10182,
+        "length": 206
+      }
+    ],
+    "label_events_test": [
+      {
+        "start": 3260,
+        "end": 3465,
+        "length": 206
+      },
+      {
+        "start": 4501,
+        "end": 4706,
+        "length": 206
+      },
+      {
+        "start": 5844,
+        "end": 6049,
+        "length": 206
+      },
+      {
+        "start": 6152,
+        "end": 6357,
+        "length": 206
+      },
+      {
+        "start": 7398,
+        "end": 7603,
+        "length": 206
+      }
+    ]
+  },
+  "package": {
+    "name": "TSB-AD",
+    "version": "1.5",
+    "requires": [
+      "tqdm",
+      "torchinfo",
+      "h5py",
+      "einops",
+      "numpy <2.0,>=1.24.3",
+      "matplotlib >=3.7.5",
+      "pandas >=2.0.3",
+      "arch >=5.3.1",
+      "hurst >=0.0.5",
+      "tslearn >=0.6.3",
+      "cython >=3.0.10",
+      "scikit-learn >=1.3.2",
+      "stumpy >=1.12.0",
+      "networkx >=3.1",
+      "transformers >=4.38.0",
+      "torch >=1.8.0"
+    ]
+  },
+  "models": {
+    "IForest": {
+      "official_hp": {
+        "n_estimators": 200
+      },
+      "protocols": {
+        "official_full": {
+          "elapsed_s": 15.851196800009347,
+          "shape": 10319,
+          "finite": true,
+          "threshold_pred_count": 92,
+          "metrics": {
+            "AUC-PR": 0.34814612032967773,
+            "AUC-ROC": 0.6710092425846628,
+            "VUS-PR": 0.34069163887628884,
+            "VUS-ROC": 0.720878982038002,
+            "Standard-F1": 0.1622103386809269,
+            "PA-F1": 0.7495451788963008,
+            "Event-based-F1": 0.7469220246238024,
+            "R-based-F1": 0.0710767666741499,
+            "Affiliation-F": 0.7237919879001524
+          }
+        },
+        "official_full_then_test_slice": {
+          "note": "same official full-series scores/metrics sliced to test only (reference)",
+          "metrics": {
+            "AUC-PR": 0.36449296382927215,
+            "AUC-ROC": 0.6412673447831811,
+            "VUS-PR": 0.3609051142139499,
+            "VUS-ROC": 0.6885521677479122,
+            "Standard-F1": 0.1622103386809269,
+            "PA-F1": 0.7495451788963008,
+            "Event-based-F1": 0.7469220246238024,
+            "R-based-F1": 0.0710767666741499,
+            "Affiliation-F": 0.7220087762893082
+          }
+        },
+        "split_test": {
+          "note": "fit on first train_index points only; score full series; evaluate test slice; IForest scoring re-applies fit-time window z-score",
+          "fit_rows": 2579,
+          "elapsed_s": 2.8457937999919523,
+          "shape": 10319,
+          "finite": true,
+          "metrics": {
+            "AUC-PR": 0.370014526641009,
+            "AUC-ROC": 0.65216240070609,
+            "VUS-PR": 0.32738124918994316,
+            "VUS-ROC": 0.6742813519988696,
+            "Standard-F1": 0.1786030061892131,
+            "PA-F1": 0.5714285714285714,
+            "Event-based-F1": 0.5714285714285711,
+            "R-based-F1": 0.12078088542542509,
+            "Affiliation-F": 0.5398999745620205
+          },
+          "upstream_decision_function_diagnostic": {
+            "naive_via_public_decision_function_unique_std": 1,
+            "naive_via_public_decision_function_std": 2.7755575615628914e-17,
+            "naive_constant": true,
+            "interpretation": "TSB-AD 1.5 public decision_function omits the fit-time column z-score; the constant naive scores are not used for metrics"
+          }
+        }
+      }
+    },
+    "Sub_PCA": {
+      "official_hp": {
+        "periodicity": 1,
+        "n_components": null
+      },
+      "protocols": {
+        "official_full": {
+          "elapsed_s": 0.6574746000114828,
+          "shape": 10319,
+          "finite": true,
+          "threshold_pred_count": 115,
+          "metrics": {
+            "AUC-PR": 0.31531176461624955,
+            "AUC-ROC": 0.5630402177332621,
+            "VUS-PR": 0.22765786543709685,
+            "VUS-ROC": 0.5546976829544135,
+            "Standard-F1": 0.20087336244541484,
+            "PA-F1": 0.3333333333333333,
+            "Event-based-F1": 0.33333333333333304,
+            "R-based-F1": 0.207989941596366,
+            "Affiliation-F": 0.3266978073080933
+          }
+        },
+        "official_full_then_test_slice": {
+          "note": "same official full-series scores/metrics sliced to test only (reference)",
+          "metrics": {
+            "AUC-PR": 0.32777899347838635,
+            "AUC-ROC": 0.5128259517022846,
+            "VUS-PR": 0.24245412350825665,
+            "VUS-ROC": 0.4875757830900263,
+            "Standard-F1": 0.20087336244541484,
+            "PA-F1": 0.3333333333333333,
+            "Event-based-F1": 0.33333333333333304,
+            "R-based-F1": 0.207989941596366,
+            "Affiliation-F": 0.3266978073080933
+          }
+        },
+        "split_test": {
+          "note": "fit on first train_index points only; score full series; evaluate test slice",
+          "fit_rows": 2579,
+          "elapsed_s": 0.5590521999984048,
+          "shape": 10319,
+          "finite": true,
+          "metrics": {
+            "AUC-PR": 0.3160628140090301,
+            "AUC-ROC": 0.49277270556914043,
+            "VUS-PR": 0.225516225203207,
+            "VUS-ROC": 0.46063981048008373,
+            "Standard-F1": 0.19614711033274956,
+            "PA-F1": 0.3333333333333333,
+            "Event-based-F1": 0.33333333333333304,
+            "R-based-F1": 0.20484443516391734,
+            "Affiliation-F": 0.32627985318707303
+          }
+        }
+      }
+    }
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "scipy": "1.14.1",
+    "statsmodels": "0.14.4",
+    "torch": "2.6.0"
+  }
+}

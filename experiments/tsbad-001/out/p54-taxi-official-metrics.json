@@ -1,0 +1,112 @@
+{
+  "pilot": "H58-P54-official-VUS-PR",
+  "generated_at_utc": "2026-12-26T13:19:04.135778+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "test_region": {
+    "train_index": 2579,
+    "test_rows": 7740,
+    "test_positives": 1030,
+    "sliding_window": 125
+  },
+  "score_definition": "score=-log10(one-sided NB2 tail p on observed side), test segment only",
+  "pred_definition": "frozen P54 alert (|z|>1.5 and p<3e-5)",
+  "metrics": {
+    "AUC-PR": 0.26025294523582587,
+    "AUC-ROC": 0.6037642701083732,
+    "VUS-PR": 0.27963922486752346,
+    "VUS-ROC": 0.6609246022272209,
+    "Standard-F1": 0.06517690875232775,
+    "PA-F1": 0.9956500724987917,
+    "Event-based-F1": 0.886075949367088,
+    "R-based-F1": 0.049959061842528005,
+    "Affiliation-F": 0.9060521365038758
+  },
+  "p54_summary": {
+    "testWindows": 7740,
+    "windowsInLabels": 1030,
+    "windowsOutside": 6710,
+    "alertsCount": 44,
+    "tpAlerts": 35,
+    "fpAlerts": 9,
+    "outsideAlertRate": 0.0013412816691505216,
+    "precision": 0.7954545454545454,
+    "events": [
+      {
+        "start": 5839,
+        "end": 6044,
+        "length": 206,
+        "startTimestamp": "2014-10-30 16:00:00",
+        "endTimestamp": "2014-11-03 22:30:00",
+        "detected": true,
+        "alertCount": 2,
+        "firstAlert": "2014-11-02 01:00:00",
+        "delayWindows": 114
+      },
+      {
+        "start": 7080,
+        "end": 7285,
+        "length": 206,
+        "startTimestamp": "2014-11-25 12:30:00",
+        "endTimestamp": "2014-11-29 19:00:00",
+        "detected": true,
+        "alertCount": 1,
+        "firstAlert": "2014-11-27 06:30:00",
+        "delayWindows": 84
+      },
+      {
+        "start": 8423,
+        "end": 8628,
+        "length": 206,
+        "startTimestamp": "2014-12-23 12:00:00",
+        "endTimestamp": "2014-12-27 18:30:00",
+        "detected": true,
+        "alertCount": 5,
+        "firstAlert": "2014-12-25 05:30:00",
+        "delayWindows": 83
+      },
+      {
+        "start": 8731,
+        "end": 8936,
+        "length": 206,
+        "startTimestamp": "2014-12-29 22:00:00",
+        "endTimestamp": "2015-01-03 04:30:00",
+        "detected": true,
+        "alertCount": 10,
+        "firstAlert": "2015-01-01 00:00:00",
+        "delayWindows": 100
+      },
+      {
+        "start": 9977,
+        "end": 10182,
+        "length": 206,
+        "startTimestamp": "2015-01-24 21:00:00",
+        "endTimestamp": "2015-01-29 03:30:00",
+        "detected": true,
+        "alertCount": 17,
+        "firstAlert": "2015-01-26 02:30:00",
+        "delayWindows": 59
+      }
+    ],
+    "detectedEvents": 5,
+    "medianDelayWindows": 84
+  },
+  "p54_fit": {
+    "rHat": 256,
+    "fitB": 0,
+    "fitBetas": [
+      0.906293367850248,
+      -0.16525710982725028,
+      0.07780626078348685,
+      0.16831538457946651
+    ],
+    "conditionalFitWindows": 2243,
+    "trainConditionalLogLik": -17805.73693389112
+  },
+  "p54_timing": {
+    "clock": "node:perf_hooks performance.now",
+    "elapsedMs": 84749.8947,
+    "budgetMs": 1800000,
+    "withinBudget": true
+  }
+}
