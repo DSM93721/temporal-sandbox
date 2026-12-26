@@ -2,8 +2,16 @@
 
 **Temporal Sandbox — 加速、隔离、异常唤醒的 Agent 研究世界**
 
-> 研究目标 v0.1 · 2026-12-26 · 状态：开放问题，尚未开始实验。  
+> 研究目标 v0.1 · 2026-12-26 · 状态：开放问题；已完成第一轮文档与机械微试点，整体未验证。  
 > 这是一个待证伪的研究纲领，不是可行性声明。
+
+## 当前进展（2026-12-26）
+
+- [自由联想：110 条想法与红旗](IDEATION.md)
+- [小目标树与低成本优先路线](ROADMAP.md)
+- [先例速扫：AWM、SimuLean、Temporal Singularity、条件唤醒等近邻](PRIOR-ART-SCAN.md)（M0 尚未完成）
+- [PILOT-001 预注册](experiments/PILOT-001-clock-wake.md) · [结果](experiments/PILOT-001-RESULTS.md)：预写的确定性队列微世界中，事件驱动 vs 1 秒步长 9 对计时中位加速约 45.85×，30 模拟日中位 1.1967 ms，故障发出 1 条 331 B 报告，两个负对照 0 唤醒；**仅机械骨架通过，不证明自主构造、现实保真、真实 LLM 退场或净价值**。
+- [Clock–Wake 微原型与复现说明](prototype/clock-wake/README.md)
 
 ## 一句话
 

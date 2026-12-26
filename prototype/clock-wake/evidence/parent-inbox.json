@@ -1,0 +1,24 @@
+{
+  "schema": "ts.parent-inbox.v0",
+  "messages": [
+    {
+      "schema": "ts.wake.v0",
+      "world_id": "queue-outage-v1",
+      "world_version": "v1",
+      "rule": "queue>=threshold sustained",
+      "sim_time_s": 441300,
+      "observed": {
+        "queue": 32,
+        "threshold": 30,
+        "sustained_s": 600
+      },
+      "summary": "Queue >=30 for 600 simulated seconds.",
+      "evidence": {
+        "replay_ref": "66d23e9507501a7c",
+        "events": 16705,
+        "arrivals": 8641,
+        "completions": 8640
+      }
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "pilot": "PILOT-001-clock-wake",
+  "generated_at_utc": "2026-12-26T02:36:25.932Z",
+  "runtime": {
+    "node": "v26.15.0",
+    "platform": "win32",
+    "arch": "x64",
+    "runtime_llm_calls": 0,
+    "runtime_external_dependencies": []
+  },
+  "model": {
+    "horizonSec": 2592000,
+    "arrivalIntervalSec": 300,
+    "serviceTimeSec": 240,
+    "threshold": 30,
+    "sustainSec": 600,
+    "failureStartSec": 432000,
+    "failureDurationSec": 172800
+  },
+  "scenarios": {
+    "outage": {
+      "options": {
+        "horizonSec": 2592000,
+        "arrivalIntervalSec": 300,
+        "serviceTimeSec": 240,
+        "threshold": 30,
+        "sustainSec": 600,
+        "failureStartSec": 432000,
+        "failureDurationSec": 172800
+      },
+      "eventDriven": {
+        "engine": "event-driven",
+        "arrivals": 8641,
+        "completions": 8640,
+        "abortedServices": 0,
+        "finalQueue": 1,
+        "eventCount": 16705,
+        "lastEventTimeSec": 2592000,
+        "alarm": {
+          "simTimeSec": 441300,
+          "queueLength": 32,
+          "threshold": 30,
+          "sustainedSimSec": 600
+        }
+      },
+      "tick": {
+        "engine": "tick-1s",
+        "arrivals": 8641,
+        "completions": 8640,
+        "abortedServices": 0,
+        "finalQueue": 1,
+        "eventCount": 16705,
+        "lastEventTimeSec": 2592000,
+        "alarm": {
+          "simTimeSec": 441300,
+          "queueLength": 32,
+          "threshold": 30,
+          "sustainedSimSec": 600
+        }
+      },
+      "coreEqual": true
+    },
+    "quiet": {
+      "options": {
+        "horizonSec": 2592000,
+        "arrivalIntervalSec": 300,
+        "serviceTimeSec": 240,
+        "threshold": 30,
+        "sustainSec": 600,
+        "failureStartSec": null,
+        "failureDurationSec": 0
+      },
+      "eventDriven": {
+        "engine": "event-driven",
+        "arrivals": 8641,
+        "completions": 8640,
+        "abortedServices": 0,
+        "finalQueue": 1,
+        "eventCount": 17281,
+        "lastEventTimeSec": 2592000,
+        "alarm": null
+      },
+      "tick": {
+        "engine": "tick-1s",
+        "arrivals": 8641,
+        "completions": 8640,
+        "abortedServices": 0,
+        "finalQueue": 1,
+        "eventCount": 17281,
+        "lastEventTimeSec": 2592000,
+        "alarm": null
+      },
+      "coreEqual": true
+    },
+    "short": {
+      "options": {
+        "horizonSec": 2592000,
+        "arrivalIntervalSec": 300,
+        "serviceTimeSec": 240,
+        "threshold": 30,
+        "sustainSec": 600,
+        "failureStartSec": 432000,
+        "failureDurationSec": 1800
+      },
+      "eventDriven": {
+        "engine": "event-driven",
+        "arrivals": 8641,
+        "completions": 8640,
+        "abortedServices": 0,
+        "finalQueue": 1,
+        "eventCount": 17275,
+        "lastEventTimeSec": 2592000,
+        "alarm": null
+      },
+      "tick": {
+        "engine": "tick-1s",
+        "arrivals": 8641,
+        "completions": 8640,
+        "abortedServices": 0,
+        "finalQueue": 1,
+        "eventCount": 17275,
+        "lastEventTimeSec": 2592000,
+        "alarm": null
+      },
+      "coreEqual": true
+    }
+  },
+  "checks": {
+    "core_equal_all_three": true,
+    "deterministic_repeat": true,
+    "independent_arrivals_formula": 8641,
+    "quiet_alarm_count": 0,
+    "short_alarm_count": 0,
+    "outage_alarm_count": 1
+  },
+  "wake_report": {
+    "report": {
+      "schema": "ts.wake.v0",
+      "world_id": "queue-outage-v1",
+      "world_version": "v1",
+      "rule": "queue>=threshold sustained",
+      "sim_time_s": 441300,
+      "observed": {
+        "queue": 32,
+        "threshold": 30,
+        "sustained_s": 600
+      },
+      "summary": "Queue >=30 for 600 simulated seconds.",
+      "evidence": {
+        "replay_ref": "66d23e9507501a7c",
+        "events": 16705,
+        "arrivals": 8641,
+        "completions": 8640
+      }
+    },
+    "bytes": 331,
+    "budget_bytes": 512,
+    "top_level_keys": [
+      "schema",
+      "world_id",
+      "world_version",
+      "rule",
+      "sim_time_s",
+      "observed",
+      "summary",
+      "evidence"
+    ],
+    "parent_inbox_messages": 1
+  },
+  "timing": {
+    "clock": "node:perf_hooks performance.now",
+    "scope": "one complete simulation call, excluding process start, imports, I/O",
+    "warmup_pairs": 3,
+    "measured_pairs": 9,
+    "pairs": [
+      {
+        "pair": 1,
+        "event_ms": 1.110300000000052,
+        "tick_ms": 51.25999999999999
+      },
+      {
+        "pair": 2,
+        "event_ms": 1.2232999999999947,
+        "tick_ms": 61.747799999999984
+      },
+      {
+        "pair": 3,
+        "event_ms": 1.871900000000096,
+        "tick_ms": 54.92549999999994
+      },
+      {
+        "pair": 4,
+        "event_ms": 1.068300000000022,
+        "tick_ms": 56.46639999999991
+      },
+      {
+        "pair": 5,
+        "event_ms": 1.7472000000000207,
+        "tick_ms": 55.10390000000007
+      },
+      {
+        "pair": 6,
+        "event_ms": 1.1194000000000415,
+        "tick_ms": 58.216499999999996
+      },
+      {
+        "pair": 7,
+        "event_ms": 1.8447000000001026,
+        "tick_ms": 51.44880000000012
+      },
+      {
+        "pair": 8,
+        "event_ms": 1.0790999999999258,
+        "tick_ms": 49.47350000000006
+      },
+      {
+        "pair": 9,
+        "event_ms": 1.1966999999999643,
+        "tick_ms": 52.859699999999975
+      }
+    ]
+  }
+}
