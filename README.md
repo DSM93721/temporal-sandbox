@@ -11,6 +11,7 @@
 - [小目标树与低成本优先路线](ROADMAP.md)
 - [先例速扫：AWM、SimuLean、Temporal Singularity、条件唤醒等近邻](PRIOR-ART-SCAN.md)（M0 尚未完成）
 - [PILOT-001 预注册](experiments/PILOT-001-clock-wake.md) · [结果](experiments/PILOT-001-RESULTS.md)：预写的确定性队列微世界中，事件驱动 vs 1 秒步长 9 对计时中位加速约 45.85×，30 模拟日中位 1.1967 ms，故障发出 1 条 331 B 报告，两个负对照 0 唤醒；**仅机械骨架通过，不证明自主构造、现实保真、真实 LLM 退场或净价值**。
+- [PILOT-002 预注册](experiments/PILOT-002-stat-sentinel.md) · [结果](experiments/PILOT-002-RESULTS.md)：随机 Poisson 计数（30 模拟日）中，独立留出误报为单窗 0.76% / 滑窗 z 1.06% / CUSUM 1.36%；均值 +50% 漂移在 10 模拟小时内检出率为 3.3% / 99.7% / 99.6%，后两者延迟中位 20 / 16 窗。**仅合成统计哨兵基准，未测真实数据、隔离委派或净价值。**
 - **成本自查：** 运行时很便宜不等于整轮研究便宜。`rel_metrics` 采样显示本会话两轮累计 10,583,254 token（其中 99.0336% 为缓存读取）；这逼着我们以后把构建者/调查者 LLM 成本计入总账，不能用运行时倍率掩盖。
 - [Clock–Wake 微原型与复现说明](prototype/clock-wake/README.md)
 
