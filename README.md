@@ -14,6 +14,7 @@
 - [PILOT-002 预注册](experiments/PILOT-002-stat-sentinel.md) · [结果](experiments/PILOT-002-RESULTS.md)：随机 Poisson 计数（30 模拟日）中，独立留出误报为单窗 0.76% / 滑窗 z 1.06% / CUSUM 1.36%；均值 +50% 漂移在 10 模拟小时内检出率为 3.3% / 99.7% / 99.6%，后两者延迟中位 20 / 16 窗。**仅合成统计哨兵基准，未测真实数据、隔离委派或净价值。**
 - [PILOT-003 预注册](experiments/PILOT-003-child-investigation.md) · [结果](experiments/PILOT-003-RESULTS.md)：随机隐藏故障为 `arrival_burst`；一个全新子 Agent 只读受限包后返回 48-word JSON，独立评分器判定诊断正确、D1–D4 全过。**仅 1 次逻辑角色边界 smoke；同机同权限，不是 OS 隔离，也不是准确率或成本优势证据。**
 - [PILOT-004 预注册](experiments/PILOT-004-readonly-boundary.md) · [结果](experiments/PILOT-004-RESULTS.md)：在 Node 权限模型下，受限读取器正常读取授权 bundle（26 行遥测），而答案键/仓库文件/列目录/写盘/子进程/worker/网络均被运行时真实拒绝，原生扩展被禁用；P1–P5 过。**仅约束该 Node 进程；不是 OS/VM 隔离，尚未约束 LLM 子 Agent 的通用工具。**
+- [PILOT-005 预注册](experiments/PILOT-005-correlated-noise.md) · [结果](experiments/PILOT-005-RESULTS.md)：把独立 Poisson 上校准的三哨兵搬到同均值但突发的相关噪声后，留出误报从约 1% 变成 62.26% / 100% / 100%；用匹配噪声重校准后误报回到 0.70% / 0.88% / 0.98%，但 +3 漂移 10 模拟小时内检出仅 0.7% / 41.6% / 0.1%，无检测器达 80%。**误报受控与及时检出都不能脱离噪声结构；仅合成相关噪声基准。**
 - **成本自查：** 运行时很便宜不等于整轮研究便宜。`rel_metrics` 截至 02:54Z 已累计 **37,915,873 token**（99.6066% 为缓存读取；output 215,180）。约 444 ms 的只读边界验证仍伴随大量父侧上下文开销。见 [成本账本](COST-LEDGER.md)：必须计入构建者/调查者 LLM 成本，不能用运行时倍率或短回报掩盖。
 - [Clock–Wake 微原型与复现说明](prototype/clock-wake/README.md)
 
