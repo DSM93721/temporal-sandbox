@@ -1,0 +1,10 @@
+{
+  "diagnosis": "arrival_burst",
+  "confidence": 0.99,
+  "evidence": [
+    "At hour 432000 s, arrivals jumped from 12 to 60 per hour while completions stayed 12 then 15 per hour.",
+    "Event sample shows arrivals every 60 s (432000, 432060, 432120, ...) versus the nominal 300 s interval; completions occur every 240 s (432240, 432480, 432720, 432960), matching nominal service time.",
+    "Queue rose from 0 at 428400 to 1081 at 514800 with no health events."
+  ],
+  "notes": "Service rate remains nominal; the 5x arrival rate overloads the FIFO server and explains the sustained queue threshold."
+}

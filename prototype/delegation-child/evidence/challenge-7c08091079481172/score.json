@@ -1,0 +1,18 @@
+{
+  "schema_valid": true,
+  "parse_error": null,
+  "required_keys_present": true,
+  "no_extra_keys": true,
+  "diagnosis_allowed": true,
+  "confidence_valid": true,
+  "evidence_ok": true,
+  "within_word_budget": true,
+  "word_count": 102,
+  "submitted_diagnosis": "server_outage",
+  "submitted_confidence": 0.99,
+  "evidence_count": 3,
+  "numeric_anchor_present": true,
+  "diagnosis_correct": true,
+  "expected": "server_outage",
+  "overall_pass": true
+}

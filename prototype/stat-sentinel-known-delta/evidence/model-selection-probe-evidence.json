@@ -1,0 +1,100 @@
+{
+  "pilot": "PILOT-028-model-selection-signal-probe",
+  "generated_at_utc": "2026-12-26T06:07:04.709Z",
+  "config": {
+    "nTestStreams": 4000,
+    "windowsPerStream": 4320,
+    "testDomain": "0x7e54d7c3",
+    "k": 4,
+    "true4Lambdas": [
+      8,
+      16,
+      28,
+      44
+    ],
+    "true4T": [
+      [
+        0.95,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666
+      ],
+      [
+        0.016666666666666666,
+        0.95,
+        0.016666666666666666,
+        0.016666666666666666
+      ],
+      [
+        0.016666666666666666,
+        0.016666666666666666,
+        0.95,
+        0.016666666666666666
+      ],
+      [
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.95
+      ]
+    ]
+  },
+  "p25Reference": {
+    "evidenceSha256": "1b8f89b64770fb3bfec3878a025bc419857fd0a292847c47f20abb705ea9b2dd",
+    "fitted3": {
+      "lambdas": [
+        11.209257883996413,
+        26.837877636742547,
+        43.99691051333429
+      ],
+      "T": [
+        [
+          0.9388448557785074,
+          0.04518590990506001,
+          0.01596923431643267
+        ],
+        [
+          0.07063685888732268,
+          0.9114406287006079,
+          0.017922512412069422
+        ],
+        [
+          0.02788173023835182,
+          0.021686724166968332,
+          0.9504315455946798
+        ]
+      ]
+    }
+  },
+  "fit3Parameters": 9,
+  "oracle4Parameters": 16,
+  "deltaParameters": 7,
+  "bicPenaltyPerStreamNats": 29.298537384333546,
+  "results": {
+    "nStreams": 4000,
+    "totalWindows": 17280000,
+    "meanWindowLogLikFit3": -3.4088146654783085,
+    "meanWindowLogLikOracle4": -3.1378784473958325,
+    "meanDeltaPerWindowNats": 0.2709362180824758,
+    "deltaTotalNats": 4681777.848465182,
+    "positiveDeltaStreams": 4000,
+    "positiveDeltaFraction": 1,
+    "beyondBicPenaltyStreams": 4000,
+    "beyondBicPenaltyFraction": 1,
+    "medianDeltaPerStreamNats": 1167.830459982587,
+    "minDeltaPerStreamNats": 780.0812455275754,
+    "maxDeltaPerStreamNats": 1578.7113556691238
+  },
+  "decision": {
+    "thresholdMeanDeltaPerWindow": 0.02,
+    "thresholdPositiveFraction": 0.9,
+    "strongSelectionSignal": true
+  },
+  "timing": {
+    "scope": "re-generate 4000 normal k4 streams + two forward-likelihood evaluations per stream",
+    "elapsedMs": 27370.5452
+  },
+  "notes": [
+    "oracle4 uses true generator parameters, not a fitted 4-state EM; this is an optimistic upper bound on held-out likelihood, not a deployable model-selection result"
+  ]
+}

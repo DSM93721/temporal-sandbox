@@ -1,0 +1,10 @@
+{
+  "diagnosis": "server_outage",
+  "confidence": 0.99,
+  "evidence": [
+    "health_events records status server_down at t=432000 s, exactly when the first zero-completion hour begins.",
+    "From hour_start_s 432000 through 514800, arrivals stay at 12/hour but completions stay 0 and queue_end rises linearly from 12 to 288.",
+    "After fault onset, sample arrivals continue every 300 s (q=1 at 432000 to q=23 at 438600) with no completion; at 441300 the wake reports q=32 and 600 s sustained."
+  ],
+  "notes": "Arrival rate is unchanged; persistent loss of completions after server_down rules against arrival_burst and service_slowdown. Totals of 8641 arrivals versus 8640 completions match one unfinished arrival at wake."
+}

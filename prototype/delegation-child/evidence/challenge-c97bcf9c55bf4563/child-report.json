@@ -1,0 +1,9 @@
+{
+  "diagnosis": "service_slowdown",
+  "confidence": 0.99,
+  "evidence": [
+    "From 432000 to 514800 s, arrivals stayed 12/hour while completions fell to 7-8/hour.",
+    "Post-onset completions at 432480, 432960, 433440, 433920 s are 480 s apart, double the nominal 240 s service time.",
+    "Completions continued after onset, ruling out server_outage; arrival rate did not increase."
+  ]
+}

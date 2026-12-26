@@ -1,0 +1,322 @@
+{
+  "schema": "ts.child-evidence.v0",
+  "challenge_id": "7c08091079481172",
+  "note": "Limited sandbox interior evidence. Diagnose from these observations only.",
+  "world_spec": {
+    "model": "single-server FIFO queue; q counts unfinished customers including one in service",
+    "nominal_arrival_interval_s": 300,
+    "nominal_service_time_s": 240,
+    "alert_rule": "event-time sentinel: q >= 30 continuously for >= 600 simulated seconds",
+    "horizon_s": 2592000
+  },
+  "wake_report": {
+    "schema": "ts.wake.v0",
+    "world_id": "service-queue-7c08091079481172",
+    "world_version": "v0",
+    "rule": "queue>=threshold sustained",
+    "sim_time_s": 441300,
+    "observed": {
+      "queue": 32,
+      "threshold": 30,
+      "sustained_s": 600
+    },
+    "summary": "Queue >=30 for 600 simulated seconds.",
+    "evidence": {
+      "replay_ref": "3d49535198a4d10b",
+      "events": 17283,
+      "arrivals": 8641,
+      "completions": 8640
+    }
+  },
+  "telemetry": {
+    "units": "simulated seconds; one row per 3600 s window",
+    "window_start_s": 424800,
+    "window_end_s": 518400,
+    "hourly": [
+      {
+        "hour_start_s": 424800,
+        "arrivals": 12,
+        "completions": 12,
+        "queue_end": 0
+      },
+      {
+        "hour_start_s": 428400,
+        "arrivals": 12,
+        "completions": 12,
+        "queue_end": 0
+      },
+      {
+        "hour_start_s": 432000,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 12
+      },
+      {
+        "hour_start_s": 435600,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 24
+      },
+      {
+        "hour_start_s": 439200,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 36
+      },
+      {
+        "hour_start_s": 442800,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 48
+      },
+      {
+        "hour_start_s": 446400,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 60
+      },
+      {
+        "hour_start_s": 450000,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 72
+      },
+      {
+        "hour_start_s": 453600,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 84
+      },
+      {
+        "hour_start_s": 457200,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 96
+      },
+      {
+        "hour_start_s": 460800,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 108
+      },
+      {
+        "hour_start_s": 464400,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 120
+      },
+      {
+        "hour_start_s": 468000,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 132
+      },
+      {
+        "hour_start_s": 471600,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 144
+      },
+      {
+        "hour_start_s": 475200,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 156
+      },
+      {
+        "hour_start_s": 478800,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 168
+      },
+      {
+        "hour_start_s": 482400,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 180
+      },
+      {
+        "hour_start_s": 486000,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 192
+      },
+      {
+        "hour_start_s": 489600,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 204
+      },
+      {
+        "hour_start_s": 493200,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 216
+      },
+      {
+        "hour_start_s": 496800,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 228
+      },
+      {
+        "hour_start_s": 500400,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 240
+      },
+      {
+        "hour_start_s": 504000,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 252
+      },
+      {
+        "hour_start_s": 507600,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 264
+      },
+      {
+        "hour_start_s": 511200,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 276
+      },
+      {
+        "hour_start_s": 514800,
+        "arrivals": 12,
+        "completions": 0,
+        "queue_end": 288
+      }
+    ],
+    "health_events": [
+      {
+        "t": 432000,
+        "status": "server_down"
+      }
+    ],
+    "event_sample_after_fault_onset": [
+      {
+        "t": 432000,
+        "type": "server_down",
+        "q": 0
+      },
+      {
+        "t": 432000,
+        "type": "arrival",
+        "q": 1
+      },
+      {
+        "t": 432300,
+        "type": "arrival",
+        "q": 2
+      },
+      {
+        "t": 432600,
+        "type": "arrival",
+        "q": 3
+      },
+      {
+        "t": 432900,
+        "type": "arrival",
+        "q": 4
+      },
+      {
+        "t": 433200,
+        "type": "arrival",
+        "q": 5
+      },
+      {
+        "t": 433500,
+        "type": "arrival",
+        "q": 6
+      },
+      {
+        "t": 433800,
+        "type": "arrival",
+        "q": 7
+      },
+      {
+        "t": 434100,
+        "type": "arrival",
+        "q": 8
+      },
+      {
+        "t": 434400,
+        "type": "arrival",
+        "q": 9
+      },
+      {
+        "t": 434700,
+        "type": "arrival",
+        "q": 10
+      },
+      {
+        "t": 435000,
+        "type": "arrival",
+        "q": 11
+      },
+      {
+        "t": 435300,
+        "type": "arrival",
+        "q": 12
+      },
+      {
+        "t": 435600,
+        "type": "arrival",
+        "q": 13
+      },
+      {
+        "t": 435900,
+        "type": "arrival",
+        "q": 14
+      },
+      {
+        "t": 436200,
+        "type": "arrival",
+        "q": 15
+      },
+      {
+        "t": 436500,
+        "type": "arrival",
+        "q": 16
+      },
+      {
+        "t": 436800,
+        "type": "arrival",
+        "q": 17
+      },
+      {
+        "t": 437100,
+        "type": "arrival",
+        "q": 18
+      },
+      {
+        "t": 437400,
+        "type": "arrival",
+        "q": 19
+      },
+      {
+        "t": 437700,
+        "type": "arrival",
+        "q": 20
+      },
+      {
+        "t": 438000,
+        "type": "arrival",
+        "q": 21
+      },
+      {
+        "t": 438300,
+        "type": "arrival",
+        "q": 22
+      },
+      {
+        "t": 438600,
+        "type": "arrival",
+        "q": 23
+      }
+    ]
+  }
+}
