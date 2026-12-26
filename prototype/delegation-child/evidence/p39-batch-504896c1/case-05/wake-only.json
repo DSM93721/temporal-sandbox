@@ -1,0 +1,1 @@
+{"schema":"ts.wake.v0","world_id":"service-queue-3b0fd44fedd377d5","world_version":"v0","rule":"queue>=threshold sustained","sim_time_s":455700,"observed":{"queue":31,"threshold":30,"sustained_s":600},"summary":"Queue >=30 for 600 simulated seconds.","evidence":{"replay_ref":"96a4d01d1ead6248","events":17281,"arrivals":8641,"completions":8640}}

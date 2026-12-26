@@ -1,0 +1,11 @@
+{
+  "diagnosis": "arrival_burst",
+  "confidence": 0.98,
+  "evidence": [
+    "Hourly arrivals jump from 12/hour in 424800-432000s to 60/hour starting at 432000s: a 5x increase versus the nominal 12/hour.",
+    "Post-onset arrival timestamps are 60s apart (432000, 432060, 432120, 432180), versus the nominal 300s interval.",
+    "Post-onset completion timestamps are 240s apart (432240, 432480, 432720, 432960), matching nominal service_time 240s; no service_slowdown is evidenced.",
+    "health_events is empty (no server_down or server_up), and completions continue after onset, excluding server_outage."
+  ],
+  "notes": "Only arrival_burst is supported; no second standard mechanism or nonstandard anomaly is evidenced. Before onset, queue_end was 0."
+}

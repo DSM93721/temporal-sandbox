@@ -1,0 +1,7 @@
+# P42 独立复核包（新批 cautious batch 同质量成本基线）
+
+- 待核结论：全新P30式批`ad2cd334`（2标准+2歧义+2静默；告警case02/03/05/06）由一个fresh batch Agent带多因检查清单一次读4 bundle；4/4格式有效且 **4/4正确**（case02 server_outage、case03 inconclusive、case05 arrival_burst、case06 inconclusive）→Q1同质量PASS；session token **185,500**，是P30四独立子340,594的 **54.46%**（省45.54%），但 **未<170,297**（差15,203）→Q2 FAIL，H42按预注册REFUTED。结论：谨慎批处理可在新批保持4/4质量且更便宜，但没有达到预注册“≤50%成本”门槛；不是net收益/层级必要证明。
+- 新批`prototype/delegation-child/evidence/p30-batch-ad2cd334/`：manifest sha `d725bee2af8e09651925f66cede09634acb73b6bf1fff23cd1705d95b40abb0a`；p42-batch-report sha `f20568ba773f00bb5b69adbf868a4f43dd5f77674a06f4242a07bec015e50275`；p42-score sha `bbdbb86c327a652eaa3038be8438740b7b8f9aa7bf4d68ccff5756927152bab3`。
+- 报告4 answer词数58/60/67/66，各3证据，数字锚3/2/3/2；正确4/4。子会话 `18ec331e-0a06-4bea-b52b-a55e132c079e` label Cautious batch baseline P42：created08:53:44.417Z、first08:53:44.433Z、last08:54:08.706Z、**6calls/185,500 totalTokens**（billed181,803/output3,697/cache167,424）；report mtime08:54:01.7847747Z；manifest generated08:53:33.778Z。
+- 预注册`experiments/PILOT-042-cautious-batch-quality.md`；代码`p42-score.mjs`；batch生成器既有`p30-generate.mjs`。P42只给Alarm的4bundle（父只读manifest alarm标记），不读key；评分后读hidden keys。
+- 独立检查：三SHA/旁文件；新批生成时间/6案manifest/4告警确为02/03/05/06；报告4answer实际JSON/schema/词数/证据锚/诊断与hidden keys；独立重算4/4格式与正确；session logs重算6calls/185,500/billed/output/cache/首末时间；比例54.46%/省45.54%/差15,203；确认未见读key/旧报告/脚本的明显工具路径；P41/P30旧证据未改；明确同意Q1 PASS/Q2 FAIL/H42 REFUTED及限定（n4新批、无父编排/实时、不能把省45.54%当净省）。可写%TEMP%只读脚本，不得改证据/联网。

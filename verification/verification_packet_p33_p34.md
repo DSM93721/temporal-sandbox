@@ -1,0 +1,9 @@
+# P33/P34 独立复核包（只给结论声明与原始证据）
+
+- P33结论：冻结P31B模型/Δ*=12.007490547457477，两个预注册全新审计域复现均过原门槛；H33 PASS（同世界稳健复现，仅合成k4）。
+- P33-A原始证据`prototype/stat-sentinel-four-hmm/evidence/p33-replication-A-evidence.json` sha `84d06673024146a27542311dfe7b3df3352cdfb69742c0fca86714f5a265ca75`：域train f26e39a1/test a2/shift a5，audit overlap0/internal0；阈值11.482000368275617、allowed7、trainFA6(平局导致<7)、留出FA17/2000=.85%、60窗829/1000=.829、全检出中位26、120/240=977/1000；elapsed43245.4033ms≤120000；Q1/预算PASS。
+- P33-B证据`p33-replication-B-evidence.json` sha `1c7357c50d30c3c38ba450ed463d99997bfa16b91018429734eaa116bb45d0c2`：域train a6/test a7/shift a8，audit0/0；阈值12.27542522876902/allowed7/trainFA7、FA3/2000=.15%、60窗801/1000=.801、全检出中位30、120/240=961/999；elapsed43826.6636ms≤120000；Q1/预算PASS（余量仅0.1pp与中位压线）。
+- P34结论：两个预注册新真4态世界均Q0选4通过但Q1检测未过，H34 REFUTED，P31规则不具跨世界泛化。G1 λ[1.5,4.5,7.5,10.5]/停.92，`p34-world-G1-evidence.json` sha `6fdc607ba01d45f79effc4b7ea0c879561cefcc4a89a10a67eb79a108da55cac`：选中4=2000/2000，拟合λ4≈[6.001,18.013,30.028,41.973]，Δ*=12.012235、阈值10.945183/FA11/2000=.55%PASS，但60窗641/1000=.641FAIL、全中位36FAIL，elapsed80.9016s≤120。
+- G2 λ[2,5,9,14]/停.95，`p34-world-G2-evidence.json` sha `a8efeaf2713a11cd579e03c9f5d56b0e11c0b2257c98d51476a73bc4bc662691`：选中4=2000/2000，拟合λ4≈[8.008,20.012,35.970,55.980]，Δ*=15.958305、阈值10.952727/FA23/2000=1.15%FAIL、60窗676/1000=.676FAIL、全中位36FAIL，elapsed116.794s≤120。
+- 预注册：`PILOT-033-state-gap-two-domain-replication.md`、`PILOT-034-state-gap-world-generalization.md`；代码`run-gap-replication.mjs`、`run-world-generalization.mjs`、`world-rng.mjs`、`audit-fresh-domains.mjs`。
+- 独立检查：四evidence SHA/旁文件；P33从stage1重算Δ*/从trainingMaxStats重算阈值/allowed/trainFA(注意A的trainFA6)、从alerts/delaysEver重算FA?/60/120/240/中位；P34从每世界fit重新验证λ/T/选择与Δ规则（中位间距）、阈值/FA/60/中位/预算；独立域审计0交/内部0；可行时完整内存重跑；给逐项PASS/FAIL/INCONCLUSIVE+反例，明确是否同意H33 PASS、H34 REFUTED。

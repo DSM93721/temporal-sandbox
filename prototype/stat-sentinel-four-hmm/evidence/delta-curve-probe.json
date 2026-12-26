@@ -1,0 +1,222 @@
+{
+  "pilot": "PILOT-031-stage0-delta-curve-probe",
+  "generated_at_utc": "2026-12-26T06:57:16.271Z",
+  "prereg": "PILOT-031-delta-prior-repair.md",
+  "config": {
+    "nNormal": 200,
+    "nShift": 200,
+    "windows": 4320,
+    "k": 4,
+    "changeIndex": 720,
+    "deltas": [
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20
+    ],
+    "normalDomain": 3645642706,
+    "shiftDomain": 3645642708,
+    "reusedP29BThreshold": 12.314535402743541
+  },
+  "fixedWorld": {
+    "lambdas": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "stayProb": 0.95,
+    "leaveProb": 0.05
+  },
+  "source": {
+    "path": "evidence/four-fresh-selected-detector-evidence.json",
+    "sha256": "a065fdaa34684a868169d7acffab55bdca0101f0a2d2e0c3b19fe074e17ad143",
+    "fitted4": {
+      "lambdas": [
+        7.990015598600397,
+        15.993719602552714,
+        28.00121015001019,
+        44.02298719600846
+      ],
+      "T": [
+        [
+          0.9500947617809207,
+          0.01691128946290371,
+          0.016679460062274453,
+          0.016314488693901272
+        ],
+        [
+          0.016984882570654267,
+          0.9494454932142089,
+          0.016743865669572318,
+          0.016825758545564555
+        ],
+        [
+          0.016605211651250024,
+          0.01693349171316158,
+          0.9506015216890444,
+          0.01585977494654405
+        ],
+        [
+          0.016739091590329942,
+          0.016122597823159446,
+          0.01654802271064295,
+          0.9505902878758677
+        ]
+      ]
+    },
+    "reusedP29BThreshold": 12.314535402743541
+  },
+  "rowsSortedByShiftEvidence": [
+    {
+      "delta": 11,
+      "meanNormalEll": -1.0919887490848226,
+      "meanShiftPostEll": 0.2417286604093354,
+      "shiftPostPositiveFraction": 0.6979263888888889,
+      "normalAlarmRateAtFrozenThreshold": 0,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 150,
+      "shiftWithin60RateAtFrozenThreshold": 0.75
+    },
+    {
+      "delta": 10,
+      "meanNormalEll": -0.9503371956903447,
+      "meanShiftPostEll": 0.23336477535065905,
+      "shiftPostPositiveFraction": 0.6979222222222222,
+      "normalAlarmRateAtFrozenThreshold": 0,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 145,
+      "shiftWithin60RateAtFrozenThreshold": 0.725
+    },
+    {
+      "delta": 12,
+      "meanNormalEll": -1.2552885942607146,
+      "meanShiftPostEll": 0.22150773870551174,
+      "shiftPostPositiveFraction": 0.6956777777777777,
+      "normalAlarmRateAtFrozenThreshold": 0,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 151,
+      "shiftWithin60RateAtFrozenThreshold": 0.755
+    },
+    {
+      "delta": 9,
+      "meanNormalEll": -0.8272051589072934,
+      "meanShiftPostEll": 0.20426446595705153,
+      "shiftPostPositiveFraction": 0.6810263888888889,
+      "normalAlarmRateAtFrozenThreshold": 0.005,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 135,
+      "shiftWithin60RateAtFrozenThreshold": 0.675
+    },
+    {
+      "delta": 13,
+      "meanNormalEll": -1.441088791262866,
+      "meanShiftPostEll": 0.17171778666346874,
+      "shiftPostPositiveFraction": 0.6791180555555556,
+      "normalAlarmRateAtFrozenThreshold": 0,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 149,
+      "shiftWithin60RateAtFrozenThreshold": 0.745
+    },
+    {
+      "delta": 8,
+      "meanNormalEll": -0.7178100234177716,
+      "meanShiftPostEll": 0.16942773402755879,
+      "shiftPostPositiveFraction": 0.6446569444444444,
+      "normalAlarmRateAtFrozenThreshold": 0.01,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 126,
+      "shiftWithin60RateAtFrozenThreshold": 0.63
+    },
+    {
+      "delta": 6,
+      "meanNormalEll": -0.5182449682749651,
+      "meanShiftPostEll": 0.12658954366272562,
+      "shiftPostPositiveFraction": 0.6169638888888889,
+      "normalAlarmRateAtFrozenThreshold": 0.01,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 131,
+      "shiftWithin60RateAtFrozenThreshold": 0.655
+    },
+    {
+      "delta": 4,
+      "meanNormalEll": -0.3107541824867745,
+      "meanShiftPostEll": 0.12153100059049926,
+      "shiftPostPositiveFraction": 0.6326611111111111,
+      "normalAlarmRateAtFrozenThreshold": 0.005,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 128,
+      "shiftWithin60RateAtFrozenThreshold": 0.64
+    },
+    {
+      "delta": 14,
+      "meanNormalEll": -1.647559627507531,
+      "meanShiftPostEll": 0.0955784988503602,
+      "shiftPostPositiveFraction": 0.6684847222222222,
+      "normalAlarmRateAtFrozenThreshold": 0,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 139,
+      "shiftWithin60RateAtFrozenThreshold": 0.695
+    },
+    {
+      "delta": 15,
+      "meanNormalEll": -1.8702647313306868,
+      "meanShiftPostEll": -0.00009119564237215824,
+      "shiftPostPositiveFraction": 0.6338861111111112,
+      "normalAlarmRateAtFrozenThreshold": 0.005,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 123,
+      "shiftWithin60RateAtFrozenThreshold": 0.615
+    },
+    {
+      "delta": 16,
+      "meanNormalEll": -2.103577200470751,
+      "meanShiftPostEll": -0.10568750311640455,
+      "shiftPostPositiveFraction": 0.5973069444444444,
+      "normalAlarmRateAtFrozenThreshold": 0.005,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 114,
+      "shiftWithin60RateAtFrozenThreshold": 0.57
+    },
+    {
+      "delta": 18,
+      "meanNormalEll": -2.598164665027876,
+      "meanShiftPostEll": -0.3210966579568215,
+      "shiftPostPositiveFraction": 0.5508416666666667,
+      "normalAlarmRateAtFrozenThreshold": 0.005,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 97,
+      "shiftWithin60RateAtFrozenThreshold": 0.485
+    },
+    {
+      "delta": 20,
+      "meanNormalEll": -3.151842123685067,
+      "meanShiftPostEll": -0.5466830241648081,
+      "shiftPostPositiveFraction": 0.56615,
+      "normalAlarmRateAtFrozenThreshold": 0.005,
+      "shiftDetectedEver": 200,
+      "shiftDetectedWithin60": 106,
+      "shiftWithin60RateAtFrozenThreshold": 0.53
+    }
+  ],
+  "decision": {
+    "bestDeltaByShiftEvidence": 11,
+    "oracleDelta12Rank": 3,
+    "note": "exploratory/reused-data ranking only; threshold was calibrated for the old mixture, so alarm rates are descriptive not confirmatory"
+  },
+  "timing": {
+    "clock": "node:perf_hooks performance.now",
+    "elapsedMs": 24042.963799999998,
+    "budgetMs": 60000,
+    "withinBudget": true
+  }
+}

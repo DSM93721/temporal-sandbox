@@ -1,0 +1,12 @@
+{
+  "diagnosis": "inconclusive",
+  "confidence": 0.96,
+  "evidence": [
+    "Hourly arrivals are 12 in each of the first 2 hours (424800 and 428400s), then 20 in each of the 24 following hours through 514800s; 20/h corresponds to a 180s mean interval versus the nominal 300s (12/h).",
+    "Post-onset event-sample arrivals at 432000, 432180, 432360, 432540, 432720, and 432900s are exactly 180s apart, confirming the arrival-rate deviation.",
+    "Hourly completions are 12 in every hour except 11 at 432000s; while the queue remains backlogged (queue_end rises from 9 to 193), 12/h implies 300s per completion versus the nominal 240s service time (15/h).",
+    "Event-sample completions at 432300, 432600, 432900, 433200, 433500, 433800, 434100, and 434400s are exactly 300s apart as the queue grows, confirming service slowdown.",
+    "health_events is empty, with no server_down or server_up event. Both arrival_burst and service_slowdown mechanisms are supported, so the single-mechanism criterion fails."
+  ],
+  "notes": "Inconclusive because two standard mechanisms co-occur."
+}

@@ -36,3 +36,16 @@ TS-35→TS-41 快照差：`37915873-28522776 = 9,393,097` total；`215180-184735
 - `rel_metrics`：totalTokens=**67,077,829**；billedInput=66,805,864；output=271,965；cacheRead=66,607,488（占billed input **99.7031%**）；modelCalls=260、toolCalls=309、toolFailures=12；全局subagentStarts/Ends=13/13。窗口04:38:51Z→06:05:41Z。
 - 这是整个会话累计，**无法从该快照分离P27的3个子Agent、父推理、工具和写盘成本**；P27结果文档没有记录它之前的token基线，因此不能报“P27净成本”。唯一可报的是墙钟16.737s（仅start→报告落盘，非计费）与3/3评分。
 - 下一轮按用户纠正做组合式快反馈：插件persona/文档/测试回写（已本地改、preset-check 48/48）、成本基线缺口记为待补、模型选择先做便宜的可分性探针；不要把“累计token巨大”误写成单个子项目结论，也不要宣称净节省。
+
+## P30 成本观测（2026-12-26 06:28:54Z→06:29:54Z，经fresh复核修正）
+
+- `rel_metrics`只计根父会话。T0→T1父会话 totalTokens **3,754,875→5,290,851 = +1,535,976**；billedInput +1,532,355；output +3,621；cacheRead +1,526,400；modelCalls +11；toolCalls +17。它**不含子会话**，不是父子合计。
+- 另从压缩session logs按同窗统计直接子会话：**P30四子Agent =14 calls / 340,594 tokens**；并发P29验证者窗口内=10 calls/479,382 tokens。父+直接子同窗可观测合计 **35 calls / 2,355,952 tokens**（billedInput2,340,727、output15,225、cacheRead2,308,736）。这仍包含父规划/写盘/评分，不能当单独P30 subagent成本或净节省。
+- 墙钟三口径：T0→最后child-report写盘 **35.691s**；T0→T1快照generatedAt **59.680s**；`windowWallClockMs`值差59.657s。最后报告时P29验证者仍在运行，35.691s不含其收尾。
+- 没有实际always-on token对照/人工基线；真实4子调用之外对2个静默case若也派调查，多出的token/收益未知。综上只报观测计数与口径，不报净价值。
+
+## P32 always-on额外子会话观测（2026-12-26 06:59:27Z→07:00:09Z，独立复核）
+
+- 对P30两静默case各加派1个fresh子Agent：case02 4calls/96,276 tokens（billed94,886/output1,390/cache89,600）；case04 4calls/97,494（billed95,687/output1,807/cache90,496）；合计 **8calls/193,770 totalTokens**（billed190,573/output3,197/cache180,096）。从压缩session logs逐字段复核。
+- P30原四告警子340,594 tokens；若6案always-on各1子，机械合计子token **534,364/22calls**，但这是跨运行相加，不是实际端到端always-on。父`rel_metrics`增量+1,874,046/7calls只计根父会话，窗内混P32写盘/调度与并发P31验证者，不能归P32；子token不混入。
+- T0→最后always-on报告写盘16.968s。case04亚阈值短峰被always-on认作arrival_burst（本探针不评质量），说明不做always-on可能放弃未测收益；仍无真实always-on父/调度、质量/人工基线或净节省结论。

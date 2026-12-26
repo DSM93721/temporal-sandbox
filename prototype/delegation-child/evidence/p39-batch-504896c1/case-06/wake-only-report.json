@@ -1,0 +1,1 @@
+{"diagnosis":"inconclusive","confidence":0.93,"evidence":["Queue was 37, above threshold 30, for 600 simulated seconds.","The package reports 10945 arrivals and 10440 completions across 21385 events."],"notes":"These aggregates do not distinguish an arrival burst from slower service or an outage."}

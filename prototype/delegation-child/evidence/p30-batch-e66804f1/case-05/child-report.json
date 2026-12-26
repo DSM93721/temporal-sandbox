@@ -1,0 +1,10 @@
+{
+  "diagnosis": "arrival_burst",
+  "confidence": 0.99,
+  "evidence": [
+    "Hourly arrivals jump from 12 to 60 at 432000 s, while nominal is one arrival per 300 s (12/hour).",
+    "After 432000 s, arrival events are spaced 60 s apart, five times the nominal rate.",
+    "Completions stay near nominal service throughput (14-15/hour after onset, versus 3600/240 = 15/hour), and health_events is empty."
+  ],
+  "notes": "No evidence supports server outage or service slowdown; the queue grows because arrivals rise sharply while completions remain normal."
+}

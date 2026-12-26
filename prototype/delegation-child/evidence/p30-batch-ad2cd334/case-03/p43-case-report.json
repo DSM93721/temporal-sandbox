@@ -1,0 +1,1 @@
+{"diagnosis":"inconclusive","confidence":0.99,"evidence":["health_events 仅见 t=432000 的 server_down，未见 server_up。","故障前每小时 arrivals=12；自 t=432000 起每小时 arrivals=60，为名义 12 的 5 倍。","t=432000 起每小时 completions=0、队列净增 60；事件样本中到达间隔变为 60s，而名义值为 300s。"],"notes":"同时出现 arrival_burst（到达间隔 300s→60s）和 server_outage（明确 server_down 且 completions=0）两种标准机制；completions 全零，无法据此另判 service_slowdown。"}

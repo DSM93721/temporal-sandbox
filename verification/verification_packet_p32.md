@@ -1,0 +1,7 @@
+# P32 独立复核包（always-on 静默案成本探针）
+
+- 待核结论：P30两个无告警case（batch e66804f1 case-02 nominal_quiet、case-04 brief_spike_no_alarm）各派1个fresh always-on子Agent，仅读各自sentinel-log，各写always-on-report.json（分别421/657B，诊断inconclusive与arrival_burst；本探针只测成本不评质量）。
+- 待核成本：从压缩session logs按直接子session label聚合，case-02=4 calls/96,276 totalTokens（billedInput94,886/output1,390/cache89,600）；case-04=4/97,494（95,687/1,807/90,496）；两子合计 **8 calls/193,770 tokens**（billed190,573/output3,197/cache180,096）。P30原4告警子总340,594 tokens；若对6案always-on都派调查则6子机械合计534,364 tokens（跨运行，未含父/调度）。
+- 待核墙钟/窗口：T0=06:59:27.990Z，T1=07:00:09.263Z；T0→最后always-on-report写盘06:59:44.9584528Z=16.968s。父会话rel_metrics增量totalTokens+1,874,046、modelCalls+7、toolCalls+11；此窗含父写盘/调度及并发启动P31验证者，不能当纯P32父成本，也未并入子token。
+- 原始证据与SHA：`prototype/delegation-child/evidence/p30-batch-e66804f1/always-on-cost-evidence.json` sha256 `fbecfae2b46e1e5fb7f688444b0df449f22d90198f81c432a891ec75626b4feb`；case-02 `always-on-report.json` sha `7e5d93ca3b38f02e23921681015d2d9894a41960be31a14ea7ebc311ab223bdb`；case-04 `always-on-report.json` sha `5052f9478ac0d2b324699025453e456a04a7286c5cea63e48cbd0ba500477715`。预注册`experiments/PILOT-032-always-on-cost-probe.md`。
+- 独立检查：从原始session logs重算两个label=Always-on inspect direct child的calls/tokens/billed/output/cache与首末时间；确认各自只与对应case关联、报告存在且未动child-report/p30-score；独立相减T0/T1父会话数字；核对always-on额外=193,770、6子机械合计=534,364与三项限制（仅子token、未测父/质量/净收益）。返回逐项PASS/FAIL/INCONCLUSIVE+反例。

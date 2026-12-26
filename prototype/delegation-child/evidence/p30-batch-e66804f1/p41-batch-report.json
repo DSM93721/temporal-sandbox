@@ -1,0 +1,40 @@
+{
+    "answers":  [
+                    {
+                        "case":  "case-01",
+                        "diagnosis":  "arrival_burst",
+                        "confidence":  0.99,
+                        "evidence":  [
+                                         "Hourly arrivals jump from 12 to 20 at 432000 s while hourly completions stay at 12; queue_end rises from 0 to 193 by 514800 s.",
+                                         "The wake report at 445680 s records queue 32, threshold 30, and 720 s sustained; health_events is empty."
+                                     ]
+                    },
+                    {
+                        "case":  "case-03",
+                        "diagnosis":  "service_slowdown",
+                        "confidence":  0.99,
+                        "evidence":  [
+                                         "Hourly arrivals remain 12 at 432000 s, but completions fall from 12 to 7-8 per hour and queue_end grows from 0 to 109 by 514800 s.",
+                                         "Event-sample completions at 432480, 432960, and 433440 s are 480 s apart, above the nominal service time of 240 s; health_events is empty."
+                                     ]
+                    },
+                    {
+                        "case":  "case-05",
+                        "diagnosis":  "arrival_burst",
+                        "confidence":  0.98,
+                        "evidence":  [
+                                         "Hourly arrivals jump from 12 to 60 at 432000 s while completions only reach 14-15 per hour; queue_end reaches 1081 by 514800 s.",
+                                         "The wake report at 434880 s records queue 37 and sustained 600 s; health_events is empty."
+                                     ]
+                    },
+                    {
+                        "case":  "case-06",
+                        "diagnosis":  "server_outage",
+                        "confidence":  0.99,
+                        "evidence":  [
+                                         "health_events records server_down at 432000 s, and the event sample begins with server_down at q=0 followed solely by arrivals.",
+                                         "Completions are 0 in every post-onset hour from 432000 through 514800 s while arrivals are 60 per hour, and queue_end reaches 1440."
+                                     ]
+                    }
+                ]
+}

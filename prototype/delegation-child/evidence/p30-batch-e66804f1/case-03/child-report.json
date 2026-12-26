@@ -1,0 +1,10 @@
+{
+  "diagnosis": "service_slowdown",
+  "confidence": 0.99,
+  "evidence": [
+    "Arrivals remain 12 per hourly window, matching the nominal 300 s arrival interval.",
+    "At 432000 s, completions fall from 12 per hour to 7-8 per hour; sampled completions are then 480 s apart (432480, 432960, 434400 s).",
+    "The queue grows from 0 at 428400 s to 109 at 514800 s, with no health events reported."
+  ],
+  "notes": "Constant arrivals and continuing completions rule against arrival_burst and server_outage."
+}

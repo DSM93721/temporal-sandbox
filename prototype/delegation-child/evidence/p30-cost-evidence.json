@@ -1,0 +1,81 @@
+{
+  "pilot": "PILOT-030-cost-negative-ambiguity-wake",
+  "sessionId": "session-cfa01b71-eb88-49d4-be16-b3c030b9bdd4",
+  "baseline_utc": "2026-12-26T06:28:54.844Z",
+  "after_utc": "2026-12-26T06:29:54.524Z",
+  "metric_semantics": "rel_metrics counts the root parent session only. Its delta excludes all child sessions. Observed direct-child usage was summed independently from compressed session logs within the same T0-T1 window.",
+  "before_generation_and_delegation": {
+    "observedEvents": 374,
+    "windowWallClockMs": 616008,
+    "totalTokens": 3754875,
+    "billedInputTokens": 3708241,
+    "outputTokens": 46634,
+    "cacheReadTokens": 3612928,
+    "modelCalls": 44,
+    "toolCalls": 69,
+    "toolFailures": 0,
+    "workflowGlobalSubagentStarts": 1,
+    "workflowGlobalSubagentEnds": 0
+  },
+  "after_scoring_metrics_snapshot": {
+    "observedEvents": 474,
+    "windowWallClockMs": 675665,
+    "totalTokens": 5290851,
+    "billedInputTokens": 5240596,
+    "outputTokens": 50255,
+    "cacheReadTokens": 5139328,
+    "modelCalls": 55,
+    "toolCalls": 86,
+    "toolFailures": 0,
+    "workflowGlobalSubagentStarts": 5,
+    "workflowGlobalSubagentEnds": 4
+  },
+  "parent_only_delta_t0_to_after_metrics": {
+    "totalTokens": 1535976,
+    "billedInputTokens": 1532355,
+    "outputTokens": 3621,
+    "cacheReadTokens": 1526400,
+    "modelCalls": 11,
+    "toolCalls": 17
+  },
+  "direct_children_usage_with_timestamps_in_t0_t1": {
+    "verify_p29_partial_window": {
+      "session": "b8c57e78-d9a4-4888-a18b-731f5a91df77",
+      "label": "Verify P29 model-selection evidence",
+      "calls": 10, "totalTokens": 479382, "billedInputTokens": 474285,
+      "outputTokens": 5097, "cacheReadTokens": 469888,
+      "note": "created 06:27:57Z before T0; still running after T1; only in-window usage counted"
+    },
+    "p30_four_child_agents": {
+      "calls": 14, "totalTokens": 340594, "billedInputTokens": 334087,
+      "outputTokens": 6507, "cacheReadTokens": 312448,
+      "per_case": [
+        {"case": "case-01", "session": "97942bc6-2434-4fc5-8fe8-1a7d8decdecc", "calls": 4, "totalTokens": 99010},
+        {"case": "case-03", "session": "cbf0d124-1d12-4bd8-8979-ed6bace4b24e", "calls": 3, "totalTokens": 72617},
+        {"case": "case-05", "session": "048a09b2-0d05-4d39-bad0-e615d9d9dd65", "calls": 4, "totalTokens": 97796},
+        {"case": "case-06", "session": "32e9294c-2099-47d2-b8c0-cda4c2d91952", "calls": 3, "totalTokens": 71171}
+      ]
+    },
+    "combined_observed_t0_t1": {
+      "totalTokens": 2355952, "billedInputTokens": 2340727,
+      "outputTokens": 15225, "cacheReadTokens": 2308736, "modelCalls": 35
+    }
+  },
+  "p30_batch": {
+    "batch_id": "e66804f1",
+    "manifest_generated_utc": "2026-12-26T06:29:04.100Z",
+    "last_child_report_write_utc": "2026-12-26T06:29:30.5345792Z",
+    "baseline_to_last_report_seconds": 35.691,
+    "t0_to_t1_timestamp_seconds": 59.68,
+    "rel_metrics_window_wallclock_difference_ms": 59657,
+    "four_child_agents_invoked": 4,
+    "two_quiet_cases_no_child": true,
+    "score_summary": {
+      "positive_correct": "2/2",
+      "ambiguous_correct_abstentions": "2/2",
+      "false_wakes": "0/2",
+      "overall_pass": true
+    }
+  },
+  "attribution_limit": "No counterfactual always-on or human baseline was run. Actual P30 children used 340,594 tokens; invoking children for the two quiet cases too would add unknown usage (not measured). These counts are not a net-cost, dollar, accuracy, or calibration claim."
+}

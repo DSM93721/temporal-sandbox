@@ -1,0 +1,62 @@
+{
+  "pilot": "PILOT-032-always-on-cost-probe",
+  "prereg": "experiments/PILOT-032-always-on-cost-probe.md",
+  "batch_id": "e66804f1",
+  "t0_generated_at_utc": "2026-12-26T06:59:27.990Z",
+  "t1_generated_at_utc": "2026-12-26T07:00:09.263Z",
+  "last_report_write_utc": "2026-12-26T06:59:44.9584528Z",
+  "t0_to_last_report_seconds": 16.968,
+  "parent_only_metric_delta_t0_t1": {
+    "totalTokens": 1874046,
+    "modelCalls": 7,
+    "toolCalls": 11,
+    "note": "rel_metrics is root-only and this window also includes parent scheduling/writes and launching the concurrent P31 verifier; not a pure P32 parent cost"
+  },
+  "always_on_quiet_child_sessions": [
+    {
+      "case": "case-02 nominal_quiet",
+      "session": "0cab4b69-b3a3-4216-aa16-046889f979e5",
+      "label": "Always-on inspect quiet case 02",
+      "createdAt": "2026-12-26T06:59:36.833Z",
+      "first_event": "2026-12-26T06:59:36.860Z",
+      "last_event": "2026-12-26T06:59:51.883Z",
+      "calls": 4,
+      "totalTokens": 96276,
+      "billedInputTokens": 94886,
+      "outputTokens": 1390,
+      "cacheReadTokens": 89600,
+      "report_bytes": 421,
+      "submitted_diagnosis": "inconclusive"
+    },
+    {
+      "case": "case-04 brief_spike_no_alarm",
+      "session": "dfe46ef6-e8fd-433c-9303-d1d09f37b56e",
+      "label": "Always-on inspect quiet case 04",
+      "createdAt": "2026-12-26T06:59:36.836Z",
+      "first_event": "2026-12-26T06:59:36.882Z",
+      "last_event": "2026-12-26T06:59:52.200Z",
+      "calls": 4,
+      "totalTokens": 97494,
+      "billedInputTokens": 95687,
+      "outputTokens": 1807,
+      "cacheReadTokens": 90496,
+      "report_bytes": 657,
+      "submitted_diagnosis": "arrival_burst"
+    }
+  ],
+  "always_on_two_quiet_children_sum": {
+    "calls": 8,
+    "totalTokens": 193770,
+    "billedInputTokens": 190573,
+    "outputTokens": 3197,
+    "cacheReadTokens": 180096
+  },
+  "interpretation": {
+    "extra_wake_calls_if_always_on_all_six": 2,
+    "observed_extra_child_tokens_for_the_two_quiet_cases": 193770,
+    "p30_alert_only_four_children_total_tokens": 340594,
+    "mechanical_always_on_six_child_tokens": 534364,
+    "not_measured": "parent/scheduler cost for always-on, human baseline, quality benefit, dollar cost; no net-saving claim",
+    "observation": "one always-on quiet-case inspection (brief spike) returned arrival_burst; this shows an always-on baseline may buy extra detection of sub-threshold events, so benefit is also unscored"
+  }
+}
