@@ -1,0 +1,90 @@
+{
+  "H69 blind coordinator": {
+    "sessionId": "<redacted-session>",
+    "parentSession": "<redacted-session>",
+    "createdAt": 1798338820586,
+    "lastEvent": 1798339047195,
+    "spanMs": 226609,
+    "assistantCount": 11,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 19112,
+      "outputTokens": 3127,
+      "cacheReadTokens": 367104,
+      "cacheWriteTokens": 0,
+      "totalTokens": 389343
+    },
+    "toolNames": [
+      "pwsh",
+      "read",
+      "subagent",
+      "subagent",
+      "subagent",
+      "wait_agent",
+      "write",
+      "wait_agent",
+      "write",
+      "wait_agent",
+      "write",
+      "pwsh",
+      "read"
+    ]
+  },
+  "H69 reader 8205": {
+    "sessionId": "<redacted-session>",
+    "parentSession": "<redacted-session>",
+    "createdAt": 1798338836442,
+    "lastEvent": 1798338972678,
+    "spanMs": 136236,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4188,
+      "outputTokens": 23255,
+      "cacheReadTokens": 43136,
+      "cacheWriteTokens": 0,
+      "totalTokens": 70579
+    },
+    "toolNames": [
+      "read"
+    ]
+  },
+  "H69 reader 8201": {
+    "sessionId": "<redacted-session>",
+    "parentSession": "<redacted-session>",
+    "createdAt": 1798338836436,
+    "lastEvent": 1798338850983,
+    "spanMs": 14547,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4171,
+      "outputTokens": 1783,
+      "cacheReadTokens": 43136,
+      "cacheWriteTokens": 0,
+      "totalTokens": 49090
+    },
+    "toolNames": [
+      "read"
+    ]
+  },
+  "H69 reader 8202": {
+    "sessionId": "<redacted-session>",
+    "parentSession": "<redacted-session>",
+    "createdAt": 1798338836439,
+    "lastEvent": 1798339029736,
+    "spanMs": 193297,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4194,
+      "outputTokens": 32684,
+      "cacheReadTokens": 43136,
+      "cacheWriteTokens": 0,
+      "totalTokens": 80014
+    },
+    "toolNames": [
+      "read"
+    ]
+  }
+}

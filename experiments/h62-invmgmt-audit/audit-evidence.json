@@ -1,0 +1,105 @@
+{
+  "quickstart_network": {
+    "env_id": "GymInvMgmt/MultiEchelon-v0",
+    "obs_shape": [
+      71
+    ],
+    "action_shape": [
+      11
+    ],
+    "action_low": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "action_high": [
+      3100.0,
+      3100.0,
+      3100.0,
+      3100.0,
+      3100.0,
+      3100.0,
+      3100.0,
+      3100.0,
+      3100.0,
+      3100.0,
+      3100.0
+    ],
+    "steps": 30,
+    "total_reward_const10": 411.47,
+    "first3_rewards": [
+      23.590000000000003,
+      4.020000000000003,
+      12.46
+    ],
+    "last3_rewards": [
+      9.340000000000007,
+      9.29,
+      8.34
+    ],
+    "info_keys": [
+      "period",
+      "sentiment",
+      "step_reward",
+      "total_backlog",
+      "total_inventory"
+    ]
+  },
+  "determinism": {
+    "GymInvMgmt/MultiEchelon-v0": {
+      "steps": 30,
+      "identical_full_float_repr": true,
+      "array_equal_exact": true,
+      "total_a": 411.47,
+      "total_b": 411.47
+    },
+    "GymInvMgmt/Serial-v0": {
+      "steps": 30,
+      "identical_full_float_repr": true,
+      "array_equal_exact": true,
+      "total_a": -199.70000000000002,
+      "total_b": -199.70000000000002
+    }
+  },
+  "shock_demand": {
+    "ok": true,
+    "steps": 50,
+    "total_reward_const10": 364.7800000000001,
+    "reward_step14_15_16": [
+      15.89,
+      15.340000000000005,
+      0.7800000000000011
+    ]
+  },
+  "package": {
+    "gym_invmgmt_version": "0.2.1",
+    "requires": [
+      "gymnasium>=0.26.0",
+      "numpy",
+      "scipy",
+      "networkx",
+      "matplotlib",
+      "PyYAML",
+      "pytest>=7.0; extra == \"dev\"",
+      "ruff>=0.4.0; extra == \"dev\"",
+      "black==24.8.0; extra == \"dev\"",
+      "mypy>=1.0; extra == \"dev\"",
+      "pre-commit>=3.0; extra == \"dev\"",
+      "build>=1.2.1; extra == \"release\"",
+      "twine>=5.1.1; extra == \"release\""
+    ],
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "note": "third-party PyPI package; source not audited line-by-line, no code from downloaded archives executed"
+  },
+  "elapsed_sec": 0.49
+}

@@ -1,0 +1,169 @@
+{
+  "experiment": "H70",
+  "scopeNote": "All H70-labeled subagent sessions; includes builder + verifier. Not root parent and not net savings.",
+  "generatedAt": "2026-12-27T03:00:09.313Z",
+  "rows": [
+    {
+      "label": "H70 prereg builder",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339320377,
+      "lastEvent": 1798339624222,
+      "spanMs": 303845,
+      "assistants": 24,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 23476,
+        "outputTokens": 51750,
+        "cacheReadTokens": 1567872,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1643098
+      }
+    },
+    {
+      "label": "H70 blind coordinator",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339647958,
+      "lastEvent": 1798339872293,
+      "spanMs": 224335,
+      "assistants": 16,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 10012,
+        "outputTokens": 4787,
+        "cacheReadTokens": 454656,
+        "cacheWriteTokens": 0,
+        "totalTokens": 469455
+      }
+    },
+    {
+      "label": "H70 reader 8301",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339670915,
+      "lastEvent": 1798339811424,
+      "spanMs": 140509,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4170,
+        "outputTokens": 24550,
+        "cacheReadTokens": 43136,
+        "cacheWriteTokens": 0,
+        "totalTokens": 71856
+      }
+    },
+    {
+      "label": "H70 reader 8302",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339670916,
+      "lastEvent": 1798339770044,
+      "spanMs": 99128,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4043,
+        "outputTokens": 15598,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 62905
+      }
+    },
+    {
+      "label": "H70 reader 8303",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339670919,
+      "lastEvent": 1798339771416,
+      "spanMs": 100497,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4071,
+        "outputTokens": 17259,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 64594
+      }
+    },
+    {
+      "label": "H70 reader 8304",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339670922,
+      "lastEvent": 1798339782613,
+      "spanMs": 111691,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4068,
+        "outputTokens": 18777,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 66109
+      }
+    },
+    {
+      "label": "H70 reader 8305",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339670926,
+      "lastEvent": 1798339851982,
+      "spanMs": 181056,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4063,
+        "outputTokens": 30701,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 78028
+      }
+    },
+    {
+      "label": "H70 reader 8306",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339670958,
+      "lastEvent": 1798339777967,
+      "spanMs": 107009,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4065,
+        "outputTokens": 18563,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 65892
+      }
+    },
+    {
+      "label": "H70 independent verifier",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798339905346,
+      "lastEvent": 1798340373814,
+      "spanMs": 468468,
+      "assistants": 43,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 109279,
+        "outputTokens": 61373,
+        "cacheReadTokens": 4999168,
+        "cacheWriteTokens": 0,
+        "totalTokens": 5169820
+      }
+    }
+  ],
+  "totals": {
+    "nSessions": 9,
+    "inputTokens": 167247,
+    "outputTokens": 243358,
+    "cacheReadTokens": 7281152,
+    "cacheWriteTokens": 0,
+    "totalTokens": 7691757
+  },
+  "duplicates": []
+}

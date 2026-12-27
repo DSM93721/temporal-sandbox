@@ -1,0 +1,114 @@
+{
+  "Seed456 wake plan t=3-7": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798336013031,
+    "lastEvent": 1798336163626,
+    "spanMs": 150595,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2979,
+      "outputTokens": 27141,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 50216
+    },
+    "toolEvents": 0
+  },
+  "Seed789 wake plan t=2-6": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798336423440,
+    "lastEvent": 1798336624568,
+    "spanMs": 201128,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2971,
+      "outputTokens": 35484,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 58551
+    },
+    "toolEvents": 0
+  },
+  "Seed123 wake plan t=16-20": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798335870832,
+    "lastEvent": 1798335983034,
+    "spanMs": 112202,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 18587,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 41679
+    },
+    "toolEvents": 0
+  },
+  "Seed42 wake plan t=16-20": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798335424628,
+    "lastEvent": 1798335646827,
+    "spanMs": 222199,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2996,
+      "outputTokens": 37317,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 60409
+    },
+    "toolEvents": 0
+  },
+  "Seed789 wake plan t=16-20": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798336643333,
+    "lastEvent": 1798336851953,
+    "spanMs": 208620,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 33948,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 57040
+    },
+    "toolEvents": 0
+  },
+  "Seed123 wake plan t=4-8": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798335677028,
+    "lastEvent": 1798335852597,
+    "spanMs": 175569,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2987,
+      "outputTokens": 29350,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 52433
+    },
+    "toolEvents": 0
+  },
+  "Seed456 wake plan t=16-20": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798336181220,
+    "lastEvent": 1798336393897,
+    "spanMs": 212677,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 36033,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 59125
+    },
+    "toolEvents": 0
+  }
+}

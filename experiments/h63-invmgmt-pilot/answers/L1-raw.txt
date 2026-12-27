@@ -1,0 +1,1 @@
+﻿{"demand_multiplier":1.1,"safety_z":1.6,"order_cap_fraction":0.9,"retail_multiplier":1.35,"distribution_multiplier":1.15,"factory_multiplier":1.0}

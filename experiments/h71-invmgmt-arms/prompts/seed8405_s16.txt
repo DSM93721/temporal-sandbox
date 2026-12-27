@@ -1,0 +1,30 @@
+You are a supply-chain inventory planner. Decide from the information below only. Do NOT use any tools, do NOT read files, do NOT ask questions (besides reading this prompt file).
+
+NETWORK (static, fixed for the episode): divergent multi-echelon lost-sales supply chain.
+- Nodes: 1 retailer; distributors 2 and 3; factories 4, 5, 6; raw-material suppliers 7 and 8; market 0.
+- Order links (index: from->to, delivery lead time L periods, unit transfer price p):
+  0: 2->1 L=5 p=1.5
+  1: 3->1 L=3 p=1.6
+  2: 4->2 L=8 p=1.0
+  3: 4->3 L=10 p=0.8
+  4: 5->2 L=9 p=0.7
+  5: 6->2 L=11 p=0.75
+  6: 6->3 L=12 p=0.8
+  7: 7->4 L=0 p=0.15
+  8: 7->5 L=1 p=0.05
+  9: 8->5 L=2 p=0.07
+  10: 8->6 L=0 p=0.2
+- Initial on-hand: node1=100, node2=110, node3=80, node4=400, node5=350, node6=380; raw-material suppliers 7 and 8 have unlimited supply.
+- Holding cost per unit per period: node1 0.03, node2 0.02, node3 0.015, node4 0.012, node5 0.013, node6 0.011.
+- Episode length 30 periods. Unmet demand is lost. Each period's reward = revenue - purchasing - operating - holding - lost-sales penalty. An order on link i placed in period t arrives after L_i periods, subject to the supplying node's available stock/capacity. Action range per link: 0..3100 units.
+- Demand: total market demand per period is stochastic with upward trend and seasonality; large positive demand shocks may occur. Early-period demand is around 20-30 units/period.
+
+STATE AT START OF PERIOD t=16 (periods remaining: 14):
+{"current_period_t":16,"periods_remaining":14,"realized_total_demand_last_up_to_5":[45.0,36.0,54.0,35.0,78.0],"per_period_reward_last_up_to_5":[17.01,-21.43,-23.93,0.67,126.02],"cumulative_reward_so_far":475.41,"cumulative_unmet_demand_so_far":237.52,"on_hand_by_node_1to6":{"1":0.0,"2":162.59,"3":208.92,"4":17.7,"5":94.98,"6":17.83},"in_transit_by_link_0to10":[153.39,47.01,92.23,94.91,133.56,135.84,125.3,0.0,9.58,11.84,0.0],"unmet_last_period":3.93}
+(in_transit_by_link_0to10 = pipeline stock already on its way on each link, arriving later; on_hand = current stock at each node.)
+
+TASK: choose the order quantities for the next 5 periods (t=16..20) on all 11 links.
+Return ONLY one JSON object of the form:
+{"orders": [[o0,...,o10], [o0,...,o10], [o0,...,o10], [o0,...,o10], [o0,...,o10]]}
+- exactly 5 rows (one per period, chronological) and exactly 11 numbers per row in link-index order 0..10, each number in [0, 3100].
+No markdown, no explanation, no extra keys.

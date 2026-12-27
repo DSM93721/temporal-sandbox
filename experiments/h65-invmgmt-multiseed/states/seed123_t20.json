@@ -1,0 +1,42 @@
+{
+  "current_period_t": 20,
+  "periods_remaining": 10,
+  "realized_total_demand_last_up_to_5": [
+    76.0,
+    60.0,
+    45.0,
+    48.0,
+    41.0
+  ],
+  "per_period_reward_last_up_to_5": [
+    138.1,
+    105.5,
+    74.3,
+    79.71,
+    64.53
+  ],
+  "cumulative_reward_so_far": 801.68,
+  "cumulative_unmet_demand_so_far": 236.0,
+  "on_hand_by_node_1to6": {
+    "1": 108.0,
+    "2": 246.0,
+    "3": 141.0,
+    "4": 45.0,
+    "5": 50.0,
+    "6": 35.0
+  },
+  "in_transit_by_link_0to10": [
+    190.0,
+    45.0,
+    30.0,
+    125.0,
+    195.0,
+    68.0,
+    150.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "unmet_last_period": 0.0
+}

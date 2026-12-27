@@ -1,0 +1,270 @@
+{
+  "123": {
+    "profit": 1741.8630000000003,
+    "Bstar": 1446.5662601211784,
+    "threshold": 1461.0319227223902,
+    "pass": true,
+    "gain_pct": 20.414,
+    "oracle": 2028.388,
+    "oracle_gap_pct": 14.13,
+    "strong": {
+      "PPO_MLP": 1859.21,
+      "PPO_Transformer": 1864.6,
+      "ST_PPO": 1858.65,
+      "MSSP_I": 1994.85,
+      "SAC_B": 1604.21,
+      "EchelonApprox": 1538.21,
+      "LLM_Policy_C": 1110.93
+    },
+    "n_steps": 30,
+    "n_llm_steps": 30,
+    "n_fallback_steps": 0,
+    "q1_blocks": [
+      {
+        "block": 0,
+        "note": "ok",
+        "min": 0.0,
+        "max": 110.0,
+        "out_of_bounds": 0,
+        "sum": 600.0
+      },
+      {
+        "block": 1,
+        "note": "ok",
+        "min": 0.0,
+        "max": 200.0,
+        "out_of_bounds": 0,
+        "sum": 1485.0
+      },
+      {
+        "block": 2,
+        "note": "ok",
+        "min": 0.0,
+        "max": 140.0,
+        "out_of_bounds": 0,
+        "sum": 2010.0
+      },
+      {
+        "block": 3,
+        "note": "ok",
+        "min": 0.0,
+        "max": 40.0,
+        "out_of_bounds": 0,
+        "sum": 260.0
+      },
+      {
+        "block": 4,
+        "note": "ok",
+        "min": 0.0,
+        "max": 246.0,
+        "out_of_bounds": 0,
+        "sum": 582.0
+      },
+      {
+        "block": 5,
+        "note": "ok",
+        "min": 0.0,
+        "max": 0.0,
+        "out_of_bounds": 0,
+        "sum": 0.0
+      }
+    ],
+    "block_subtotals": [
+      186.35,
+      233.12,
+      -79.94,
+      462.14,
+      336.73,
+      603.46
+    ],
+    "block_cumulative": [
+      186.35,
+      419.47,
+      339.54,
+      801.68,
+      1138.41,
+      1741.86
+    ]
+  },
+  "456": {
+    "profit": 1587.2259999999997,
+    "Bstar": 1534.6156693925404,
+    "threshold": 1549.9618260864659,
+    "pass": true,
+    "gain_pct": 3.428,
+    "oracle": 2037.629,
+    "oracle_gap_pct": 22.1,
+    "strong": {
+      "PPO_MLP": 1874.66,
+      "PPO_Transformer": 1880.61,
+      "ST_PPO": 1874.66,
+      "MSSP_I": 2016.06,
+      "SAC_B": 1623.17,
+      "EchelonApprox": 1618.34,
+      "LLM_Policy_C": 1102.13
+    },
+    "n_steps": 30,
+    "n_llm_steps": 30,
+    "n_fallback_steps": 0,
+    "q1_blocks": [
+      {
+        "block": 0,
+        "note": "ok",
+        "min": 0.0,
+        "max": 150.0,
+        "out_of_bounds": 0,
+        "sum": 1840.0
+      },
+      {
+        "block": 1,
+        "note": "ok",
+        "min": 0.0,
+        "max": 40.0,
+        "out_of_bounds": 0,
+        "sum": 613.0
+      },
+      {
+        "block": 2,
+        "note": "ok",
+        "min": 0.0,
+        "max": 300.0,
+        "out_of_bounds": 0,
+        "sum": 2530.0
+      },
+      {
+        "block": 3,
+        "note": "ok",
+        "min": 0.0,
+        "max": 160.0,
+        "out_of_bounds": 0,
+        "sum": 310.0
+      },
+      {
+        "block": 4,
+        "note": "ok",
+        "min": 0.0,
+        "max": 85.0,
+        "out_of_bounds": 0,
+        "sum": 525.0
+      },
+      {
+        "block": 5,
+        "note": "ok",
+        "min": 0.0,
+        "max": 0.0,
+        "out_of_bounds": 0,
+        "sum": 0.0
+      }
+    ],
+    "block_subtotals": [
+      98.54,
+      207.52,
+      -57.24,
+      493.51,
+      309.45,
+      535.44
+    ],
+    "block_cumulative": [
+      98.54,
+      306.06,
+      248.82,
+      742.33,
+      1051.79,
+      1587.23
+    ]
+  },
+  "789": {
+    "profit": 1661.5289999999998,
+    "Bstar": 1415.5528105939857,
+    "threshold": 1429.7083386999254,
+    "pass": true,
+    "gain_pct": 17.377,
+    "oracle": 1990.442,
+    "oracle_gap_pct": 16.52,
+    "strong": {
+      "PPO_MLP": 1819.23,
+      "PPO_Transformer": 1824.98,
+      "ST_PPO": 1819.03,
+      "MSSP_I": 1983.54,
+      "SAC_B": 1564.33,
+      "EchelonApprox": 1526.15,
+      "LLM_Policy_C": 1081.42
+    },
+    "n_steps": 30,
+    "n_llm_steps": 30,
+    "n_fallback_steps": 0,
+    "q1_blocks": [
+      {
+        "block": 0,
+        "note": "ok",
+        "min": 0.0,
+        "max": 110.0,
+        "out_of_bounds": 0,
+        "sum": 956.0
+      },
+      {
+        "block": 1,
+        "note": "ok",
+        "min": 0.0,
+        "max": 150.0,
+        "out_of_bounds": 0,
+        "sum": 2290.0
+      },
+      {
+        "block": 2,
+        "note": "ok",
+        "min": 0.0,
+        "max": 76.0,
+        "out_of_bounds": 0,
+        "sum": 518.0
+      },
+      {
+        "block": 3,
+        "note": "ok",
+        "min": 0.0,
+        "max": 70.0,
+        "out_of_bounds": 0,
+        "sum": 300.0
+      },
+      {
+        "block": 4,
+        "note": "ok",
+        "min": 0.0,
+        "max": 75.0,
+        "out_of_bounds": 0,
+        "sum": 480.0
+      },
+      {
+        "block": 5,
+        "note": "ok",
+        "min": 0.0,
+        "max": 0.0,
+        "out_of_bounds": 0,
+        "sum": 0.0
+      }
+    ],
+    "block_subtotals": [
+      126.55,
+      217.12,
+      -26.49,
+      465.99,
+      298.34,
+      580.01
+    ],
+    "block_cumulative": [
+      126.55,
+      343.67,
+      317.18,
+      783.17,
+      1081.52,
+      1661.53
+    ]
+  },
+  "overall": {
+    "n_pass": 3,
+    "n_total": 3,
+    "Q2_pass": true,
+    "mean_gain_pct": 13.74,
+    "median_gain_pct": 17.377
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "8101": {
+    "seed": 8101,
+    "Bstar": 1471.6218856351406,
+    "first_alarm": 15,
+    "wake_start": 16,
+    "alarms": [
+      15,
+      24
+    ],
+    "profit": 1680.6001889804538,
+    "gain_pct": 14.201,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 456.414,
+    "min": 0.0,
+    "max": 149.0,
+    "sum_orders": 700.0
+  },
+  "8102": {
+    "seed": 8102,
+    "Bstar": 1494.7038139450108,
+    "first_alarm": 15,
+    "wake_start": 16,
+    "alarms": [
+      15
+    ],
+    "profit": 1615.6781886208935,
+    "gain_pct": 8.094,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 410.955,
+    "min": 0.0,
+    "max": 190.0,
+    "sum_orders": 1002.0
+  },
+  "8103": {
+    "seed": 8103,
+    "Bstar": 1463.913936479595,
+    "first_alarm": 15,
+    "wake_start": 16,
+    "alarms": [
+      15,
+      28
+    ],
+    "profit": 1653.2533529397667,
+    "gain_pct": 12.934,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 473.61,
+    "min": 0.0,
+    "max": 80.0,
+    "sum_orders": 650.0
+  },
+  "8104": {
+    "seed": 8104,
+    "Bstar": 1499.0183236861126,
+    "first_alarm": 15,
+    "wake_start": 16,
+    "alarms": [
+      15
+    ],
+    "profit": 1598.226211889231,
+    "gain_pct": 6.618,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 458.595,
+    "min": 0.0,
+    "max": 85.0,
+    "sum_orders": 995.0
+  },
+  "8105": {
+    "seed": 8105,
+    "Bstar": 1396.7876224112122,
+    "first_alarm": 14,
+    "wake_start": 15,
+    "alarms": [
+      14,
+      15,
+      27
+    ],
+    "profit": 1512.2738392785682,
+    "gain_pct": 8.268,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 539.462,
+    "min": 0.0,
+    "max": 45.0,
+    "sum_orders": 330.0
+  },
+  "8106": {
+    "seed": 8106,
+    "Bstar": 1409.606724404599,
+    "first_alarm": 15,
+    "wake_start": 16,
+    "alarms": [
+      15,
+      27
+    ],
+    "profit": 1619.748711040223,
+    "gain_pct": 14.908,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 398.451,
+    "min": 0.0,
+    "max": 269.0,
+    "sum_orders": 668.0
+  },
+  "overall": {
+    "n_valid": 6,
+    "n_beat": 6,
+    "n_seeds": 6,
+    "mean_gain_pct": 10.837,
+    "median_gain_pct": 10.601,
+    "Q1_pass": true,
+    "Q2_pass": true
+  }
+}

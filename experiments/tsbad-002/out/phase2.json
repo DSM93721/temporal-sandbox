@@ -1,0 +1,1792 @@
+{
+  "pilot": "H61-phase2-official-monitor-compare",
+  "generated_at_utc": "2026-12-26T14:39:16.201591+00:00",
+  "selection": {
+    "n_series": 7,
+    "files": [
+      "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+      "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+      "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+      "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+      "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+      "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+      "027_NAB_id_27_Facility_tr_757_1st_2582.csv"
+    ]
+  },
+  "candidates": [
+    "Sub_IForest",
+    "Sub_PCA",
+    "KMeansAD_U"
+  ],
+  "qs": [
+    0.001,
+    0.005,
+    0.01
+  ],
+  "series": {
+    "002_NAB_id_2_WebService_tr_1500_1st_4106.csv": {
+      "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+      "sha256": "c7b3f7899e4d740bf3a8d726c1f776842e0ca9b83a41da1fb49cb2cb383f23d2",
+      "train": 1500,
+      "test": 4500,
+      "events_test": [
+        {
+          "start": 2606,
+          "end": 3242,
+          "length": 637
+        }
+      ],
+      "candidates": {
+        "Sub_IForest": {
+          "ok": true,
+          "diag": {
+            "window": 9,
+            "official_hp": {
+              "periodicity": 1,
+              "n_estimators": 150
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.5823458000086248,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 0.3606756288037233,
+              "alarm_points": 5,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 0.28119803915874586,
+              "alarm_points": 23,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 0.20681529896995918,
+              "alarm_points": 45,
+              "episodes": 6,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 17,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.004400724825265338,
+              "point_precision": 0.6222222222222222
+            }
+          ]
+        },
+        "Sub_PCA": {
+          "ok": true,
+          "diag": {
+            "window": 9,
+            "official_hp": {
+              "periodicity": 1,
+              "n_components": null
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 0.05601380000007339,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 8070.710060968637,
+              "alarm_points": 5,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 4402.727133677214,
+              "alarm_points": 23,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 2872.5990328206663,
+              "alarm_points": 45,
+              "episodes": 6,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 1,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.0002588661661920787,
+              "point_precision": 0.9777777777777777
+            }
+          ]
+        },
+        "KMeansAD_U": {
+          "ok": true,
+          "diag": {
+            "window": 11,
+            "official_hp": {
+              "periodicity": 2,
+              "n_clusters": 10
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 2.648328200011747,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 3.0112135424813617,
+              "alarm_points": 5,
+              "episodes": 3,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 3,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.000776598498576236,
+              "point_precision": 0.4
+            },
+            {
+              "q": 0.005,
+              "threshold": 2.9659573661439373,
+              "alarm_points": 23,
+              "episodes": 8,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 11,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.0028475278281128655,
+              "point_precision": 0.5217391304347826
+            },
+            {
+              "q": 0.01,
+              "threshold": 2.9379046305762073,
+              "alarm_points": 45,
+              "episodes": 13,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 23,
+              "outside_points_total": 3863,
+              "outside_alarm_rate": 0.00595392182241781,
+              "point_precision": 0.4888888888888889
+            }
+          ]
+        }
+      }
+    },
+    "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv": {
+      "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+      "sha256": "00438b9c44bef619489cbc26f8ecb5cf8e4a8e0be242c74a3f8d71b913cddfc6",
+      "train": 2579,
+      "test": 7740,
+      "events_test": [
+        {
+          "start": 3260,
+          "end": 3465,
+          "length": 206
+        },
+        {
+          "start": 4501,
+          "end": 4706,
+          "length": 206
+        },
+        {
+          "start": 5844,
+          "end": 6049,
+          "length": 206
+        },
+        {
+          "start": 6152,
+          "end": 6357,
+          "length": 206
+        },
+        {
+          "start": 7398,
+          "end": 7603,
+          "length": 206
+        }
+      ],
+      "candidates": {
+        "Sub_IForest": {
+          "ok": true,
+          "diag": {
+            "window": 125,
+            "official_hp": {
+              "periodicity": 1,
+              "n_estimators": 150
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 2.231720400013728,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 0.11088809216001456,
+              "alarm_points": 8,
+              "episodes": 4,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 0.09812807021040519,
+              "alarm_points": 39,
+              "episodes": 9,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 0.08695660627151892,
+              "alarm_points": 78,
+              "episodes": 7,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            }
+          ]
+        },
+        "Sub_PCA": {
+          "ok": true,
+          "diag": {
+            "window": 125,
+            "official_hp": {
+              "periodicity": 1,
+              "n_components": null
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 0.750193699990632,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 40743023.165726855,
+              "alarm_points": 8,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 39587113.71095385,
+              "alarm_points": 39,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 38510106.99013666,
+              "alarm_points": 78,
+              "episodes": 3,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            }
+          ]
+        },
+        "KMeansAD_U": {
+          "ok": true,
+          "diag": {
+            "window": 125,
+            "official_hp": {
+              "periodicity": 2,
+              "n_clusters": 10
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 3.333221200009575,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 10.120973015380686,
+              "alarm_points": 8,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 9.896533749906853,
+              "alarm_points": 39,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 9.476837533329613,
+              "alarm_points": 78,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 5,
+              "outside_alarm_points": 0,
+              "outside_points_total": 6710,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            }
+          ]
+        }
+      }
+    },
+    "013_NAB_id_13_Traffic_tr_623_1st_2084.csv": {
+      "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+      "sha256": "92d55d1a37735b363e7d4dd37c00c5d36723db77d0f665ae99931078b4c45948",
+      "train": 623,
+      "test": 1871,
+      "events_test": [
+        {
+          "start": 1461,
+          "end": 1584,
+          "length": 124
+        },
+        {
+          "start": 1712,
+          "end": 1835,
+          "length": 124
+        }
+      ],
+      "candidates": {
+        "Sub_IForest": {
+          "ok": true,
+          "diag": {
+            "window": 125,
+            "official_hp": {
+              "periodicity": 1,
+              "n_estimators": 150
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.4224163999897428,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 0.03622835760533757,
+              "alarm_points": 2,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 0.0277184957999185,
+              "alarm_points": 10,
+              "episodes": 4,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 0.019940968092309587,
+              "alarm_points": 19,
+              "episodes": 8,
+              "events_detected": 2,
+              "events_total": 2,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            }
+          ]
+        },
+        "Sub_PCA": {
+          "ok": true,
+          "diag": {
+            "window": 125,
+            "official_hp": {
+              "periodicity": 1,
+              "n_components": null
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.4168351000116672,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 871199.6751038218,
+              "alarm_points": 2,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 864043.5077160787,
+              "alarm_points": 10,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 855691.714666238,
+              "alarm_points": 19,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            }
+          ]
+        },
+        "KMeansAD_U": {
+          "ok": true,
+          "diag": {
+            "window": 9,
+            "official_hp": {
+              "periodicity": 2,
+              "n_clusters": 10
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 0.7009026000159793,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 2.5938143572061336,
+              "alarm_points": 2,
+              "episodes": 2,
+              "events_detected": 0,
+              "events_total": 2,
+              "outside_alarm_points": 2,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.0012322858903265558,
+              "point_precision": 0.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 2.561353348209458,
+              "alarm_points": 10,
+              "episodes": 6,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 9,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.005545286506469501,
+              "point_precision": 0.1
+            },
+            {
+              "q": 0.01,
+              "threshold": 2.5418751995788407,
+              "alarm_points": 19,
+              "episodes": 7,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 17,
+              "outside_points_total": 1623,
+              "outside_alarm_rate": 0.010474430067775724,
+              "point_precision": 0.10526315789473684
+            }
+          ]
+        }
+      }
+    },
+    "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv": {
+      "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+      "sha256": "aa207fe87a529d0731d5197055e387e113035b445da99eb7ead217edd8985786",
+      "train": 1007,
+      "test": 3024,
+      "events_test": [
+        {
+          "start": 798,
+          "end": 1199,
+          "length": 402
+        }
+      ],
+      "candidates": {
+        "Sub_IForest": {
+          "ok": true,
+          "diag": {
+            "window": 100,
+            "official_hp": {
+              "periodicity": 1,
+              "n_estimators": 150
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.5041376000153832,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 0.0651109146811378,
+              "alarm_points": 4,
+              "episodes": 3,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 0.05359240086377861,
+              "alarm_points": 16,
+              "episodes": 13,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 0.04748318606059358,
+              "alarm_points": 31,
+              "episodes": 21,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            }
+          ]
+        },
+        "Sub_PCA": {
+          "ok": true,
+          "diag": {
+            "window": 100,
+            "official_hp": {
+              "periodicity": 1,
+              "n_components": null
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.2817091000033543,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 1.1455664289830407e+33,
+              "alarm_points": 4,
+              "episodes": 4,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 1.1455664289830396e+33,
+              "alarm_points": 17,
+              "episodes": 17,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 1.1436753711771185e+33,
+              "alarm_points": 31,
+              "episodes": 18,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            }
+          ]
+        },
+        "KMeansAD_U": {
+          "ok": true,
+          "diag": {
+            "window": 200,
+            "official_hp": {
+              "periodicity": 2,
+              "n_clusters": 10
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.2136477000021841,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 13.53302664891706,
+              "alarm_points": 4,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 2,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0007627765064836003,
+              "point_precision": 0.5
+            },
+            {
+              "q": 0.005,
+              "threshold": 13.50993454039892,
+              "alarm_points": 16,
+              "episodes": 3,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 2,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0007627765064836003,
+              "point_precision": 0.875
+            },
+            {
+              "q": 0.01,
+              "threshold": 13.490084849265935,
+              "alarm_points": 31,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 2,
+              "outside_points_total": 2622,
+              "outside_alarm_rate": 0.0007627765064836003,
+              "point_precision": 0.9354838709677419
+            }
+          ]
+        }
+      }
+    },
+    "025_NAB_id_25_WebService_tr_3958_1st_4614.csv": {
+      "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+      "sha256": "55cd543ef14386f8ad633ccde243d300b1fc4c59aa733a3565466915dc59903a",
+      "train": 3958,
+      "test": 11874,
+      "events_test": [
+        {
+          "start": 656,
+          "end": 1445,
+          "length": 790
+        },
+        {
+          "start": 5968,
+          "end": 6757,
+          "length": 790
+        }
+      ],
+      "candidates": {
+        "Sub_IForest": {
+          "ok": true,
+          "diag": {
+            "window": 17,
+            "official_hp": {
+              "periodicity": 1,
+              "n_estimators": 150
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 2.1343998000083957,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 0.3077631705660992,
+              "alarm_points": 12,
+              "episodes": 2,
+              "events_detected": 0,
+              "events_total": 2,
+              "outside_alarm_points": 12,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.0011657276083155237,
+              "point_precision": 0.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 0.22219446115540017,
+              "alarm_points": 60,
+              "episodes": 6,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 47,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.004565766465902467,
+              "point_precision": 0.21666666666666667
+            },
+            {
+              "q": 0.01,
+              "threshold": 0.17486662245835882,
+              "alarm_points": 119,
+              "episodes": 13,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 101,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.009811540703322325,
+              "point_precision": 0.15126050420168066
+            }
+          ]
+        },
+        "Sub_PCA": {
+          "ok": true,
+          "diag": {
+            "window": 17,
+            "official_hp": {
+              "periodicity": 1,
+              "n_components": null
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 0.08619010000256822,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 67800.18881904444,
+              "alarm_points": 12,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 2,
+              "outside_alarm_points": 0,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 19182.189225129943,
+              "alarm_points": 60,
+              "episodes": 4,
+              "events_detected": 2,
+              "events_total": 2,
+              "outside_alarm_points": 25,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.0024285991839906743,
+              "point_precision": 0.5833333333333334
+            },
+            {
+              "q": 0.01,
+              "threshold": 12030.165699326772,
+              "alarm_points": 119,
+              "episodes": 8,
+              "events_detected": 2,
+              "events_total": 2,
+              "outside_alarm_points": 82,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.007965805323489412,
+              "point_precision": 0.31092436974789917
+            }
+          ]
+        },
+        "KMeansAD_U": {
+          "ok": true,
+          "diag": {
+            "window": 24,
+            "official_hp": {
+              "periodicity": 2,
+              "n_clusters": 10
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 4.6923737000033725,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 4.857382994286912,
+              "alarm_points": 12,
+              "episodes": 1,
+              "events_detected": 0,
+              "events_total": 2,
+              "outside_alarm_points": 12,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.0011657276083155237,
+              "point_precision": 0.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 4.772830699000909,
+              "alarm_points": 60,
+              "episodes": 5,
+              "events_detected": 0,
+              "events_total": 2,
+              "outside_alarm_points": 60,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.005828638041577618,
+              "point_precision": 0.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 4.714706611165118,
+              "alarm_points": 119,
+              "episodes": 9,
+              "events_detected": 0,
+              "events_total": 2,
+              "outside_alarm_points": 119,
+              "outside_points_total": 10294,
+              "outside_alarm_rate": 0.01156013211579561,
+              "point_precision": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "026_NAB_id_26_Traffic_tr_624_1st_2261.csv": {
+      "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+      "sha256": "0de0b629a8dc0c7b7f086fce457c2f0f36c4e33e93b95030e11ba1eb8addf8ab",
+      "train": 624,
+      "test": 1875,
+      "events_test": [
+        {
+          "start": 1637,
+          "end": 1874,
+          "length": 238
+        }
+      ],
+      "candidates": {
+        "Sub_IForest": {
+          "ok": true,
+          "diag": {
+            "window": 125,
+            "official_hp": {
+              "periodicity": 1,
+              "n_estimators": 150
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.485271899990039,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 0.042603879209168645,
+              "alarm_points": 2,
+              "episodes": 1,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 0.029864584376566815,
+              "alarm_points": 10,
+              "episodes": 7,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 1,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.0006108735491753207,
+              "point_precision": 0.9
+            },
+            {
+              "q": 0.01,
+              "threshold": 0.025273380139049197,
+              "alarm_points": 19,
+              "episodes": 14,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 5,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.0030543677458766036,
+              "point_precision": 0.7368421052631579
+            }
+          ]
+        },
+        "Sub_PCA": {
+          "ok": true,
+          "diag": {
+            "window": 125,
+            "official_hp": {
+              "periodicity": 1,
+              "n_components": null
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.7935485999914818,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 386032.1642679509,
+              "alarm_points": 2,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 384478.23368976876,
+              "alarm_points": 10,
+              "episodes": 3,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 383353.95544548513,
+              "alarm_points": 19,
+              "episodes": 4,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            }
+          ]
+        },
+        "KMeansAD_U": {
+          "ok": true,
+          "diag": {
+            "window": 10,
+            "official_hp": {
+              "periodicity": 2,
+              "n_clusters": 10
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 0.6542931000003591,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 2.7906938352633173,
+              "alarm_points": 2,
+              "episodes": 1,
+              "events_detected": 0,
+              "events_total": 1,
+              "outside_alarm_points": 2,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.0012217470983506415,
+              "point_precision": 0.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 2.750159544314106,
+              "alarm_points": 10,
+              "episodes": 4,
+              "events_detected": 0,
+              "events_total": 1,
+              "outside_alarm_points": 10,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.006108735491753207,
+              "point_precision": 0.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 2.725518139324614,
+              "alarm_points": 19,
+              "episodes": 7,
+              "events_detected": 0,
+              "events_total": 1,
+              "outside_alarm_points": 19,
+              "outside_points_total": 1637,
+              "outside_alarm_rate": 0.011606597434331093,
+              "point_precision": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "027_NAB_id_27_Facility_tr_757_1st_2582.csv": {
+      "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+      "sha256": "5e9c42fc399ffce975cbb203d36ea4b9b701844f913aa6a7b307913c7722aa95",
+      "train": 757,
+      "test": 2274,
+      "events_test": [
+        {
+          "start": 1825,
+          "end": 2024,
+          "length": 200
+        }
+      ],
+      "candidates": {
+        "Sub_IForest": {
+          "ok": true,
+          "diag": {
+            "window": 19,
+            "official_hp": {
+              "periodicity": 1,
+              "n_estimators": 150
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 1.4533673000114504,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 0.11127466407795802,
+              "alarm_points": 3,
+              "episodes": 3,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 0.08257194750484508,
+              "alarm_points": 12,
+              "episodes": 7,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 5,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.0024108003857280617,
+              "point_precision": 0.5833333333333334
+            },
+            {
+              "q": 0.01,
+              "threshold": 0.0732042933315912,
+              "alarm_points": 23,
+              "episodes": 9,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 11,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.005303760848601736,
+              "point_precision": 0.5217391304347826
+            }
+          ]
+        },
+        "Sub_PCA": {
+          "ok": true,
+          "diag": {
+            "window": 19,
+            "official_hp": {
+              "periodicity": 1,
+              "n_components": null
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 0.030309599998872727,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 5460.928959713995,
+              "alarm_points": 3,
+              "episodes": 2,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 5323.708737439034,
+              "alarm_points": 12,
+              "episodes": 4,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 0,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.0,
+              "point_precision": 1.0
+            },
+            {
+              "q": 0.01,
+              "threshold": 3821.426145631362,
+              "alarm_points": 23,
+              "episodes": 5,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 4,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.0019286403085824494,
+              "point_precision": 0.8260869565217391
+            }
+          ]
+        },
+        "KMeansAD_U": {
+          "ok": true,
+          "diag": {
+            "window": 27,
+            "official_hp": {
+              "periodicity": 2,
+              "n_clusters": 10
+            },
+            "window_from": "train prefix"
+          },
+          "elapsed_s": 0.7231997000053525,
+          "curves": [
+            {
+              "q": 0.001,
+              "threshold": 5.036782227169553,
+              "alarm_points": 3,
+              "episodes": 2,
+              "events_detected": 0,
+              "events_total": 1,
+              "outside_alarm_points": 3,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.0014464802314368371,
+              "point_precision": 0.0
+            },
+            {
+              "q": 0.005,
+              "threshold": 5.026216745350962,
+              "alarm_points": 12,
+              "episodes": 4,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 9,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.004339440694310511,
+              "point_precision": 0.25
+            },
+            {
+              "q": 0.01,
+              "threshold": 5.0139978179429425,
+              "alarm_points": 23,
+              "episodes": 6,
+              "events_detected": 1,
+              "events_total": 1,
+              "outside_alarm_points": 18,
+              "outside_points_total": 2074,
+              "outside_alarm_rate": 0.008678881388621022,
+              "point_precision": 0.21739130434782608
+            }
+          ]
+        }
+      }
+    }
+  },
+  "pooled": {
+    "Sub_IForest": {
+      "0.001": {
+        "q": 0.001,
+        "events_detected": 6,
+        "events_total": 13,
+        "event_recall": 0.46153846153846156,
+        "alarm_points": 36,
+        "episodes": 16,
+        "outside_alarm_points": 12,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.0004163341775665267,
+        "point_precision": 0.6666666666666666,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 5,
+            "episodes": 2
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 8,
+            "episodes": 4
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 2,
+            "episodes": 1
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 4,
+            "episodes": 3
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.0011657276083155237,
+            "alarm_points": 12,
+            "episodes": 2
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 2,
+            "episodes": 1
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 3,
+            "episodes": 3
+          }
+        ]
+      },
+      "0.005": {
+        "q": 0.005,
+        "events_detected": 7,
+        "events_total": 13,
+        "event_recall": 0.5384615384615384,
+        "alarm_points": 170,
+        "episodes": 48,
+        "outside_alarm_points": 53,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.0018388092842521596,
+        "point_precision": 0.6882352941176471,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 23,
+            "episodes": 2
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 39,
+            "episodes": 9
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 10,
+            "episodes": 4
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 16,
+            "episodes": 13
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.004565766465902467,
+            "alarm_points": 60,
+            "episodes": 6
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0006108735491753207,
+            "alarm_points": 10,
+            "episodes": 7
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0024108003857280617,
+            "alarm_points": 12,
+            "episodes": 7
+          }
+        ]
+      },
+      "0.01": {
+        "q": 0.01,
+        "events_detected": 8,
+        "events_total": 13,
+        "event_recall": 0.6153846153846154,
+        "alarm_points": 334,
+        "episodes": 78,
+        "outside_alarm_points": 134,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.004649064982826215,
+        "point_precision": 0.5988023952095808,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.004400724825265338,
+            "alarm_points": 45,
+            "episodes": 6
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 78,
+            "episodes": 7
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 2,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 19,
+            "episodes": 8
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 31,
+            "episodes": 21
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.009811540703322325,
+            "alarm_points": 119,
+            "episodes": 13
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0030543677458766036,
+            "alarm_points": 19,
+            "episodes": 14
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.005303760848601736,
+            "alarm_points": 23,
+            "episodes": 9
+          }
+        ]
+      }
+    },
+    "Sub_PCA": {
+      "0.001": {
+        "q": 0.001,
+        "events_detected": 7,
+        "events_total": 13,
+        "event_recall": 0.5384615384615384,
+        "alarm_points": 36,
+        "episodes": 12,
+        "outside_alarm_points": 0,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.0,
+        "point_precision": 1.0,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 5,
+            "episodes": 1
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 8,
+            "episodes": 1
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 2,
+            "episodes": 1
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 4,
+            "episodes": 4
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 12,
+            "episodes": 1
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 2,
+            "episodes": 2
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 3,
+            "episodes": 2
+          }
+        ]
+      },
+      "0.005": {
+        "q": 0.005,
+        "events_detected": 8,
+        "events_total": 13,
+        "event_recall": 0.6153846153846154,
+        "alarm_points": 171,
+        "episodes": 33,
+        "outside_alarm_points": 25,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.000867362869930264,
+        "point_precision": 0.8538011695906432,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 23,
+            "episodes": 2
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 39,
+            "episodes": 2
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 10,
+            "episodes": 1
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 17,
+            "episodes": 17
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 2,
+            "outside_alarm_rate": 0.0024285991839906743,
+            "alarm_points": 60,
+            "episodes": 4
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 10,
+            "episodes": 3
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 12,
+            "episodes": 4
+          }
+        ]
+      },
+      "0.01": {
+        "q": 0.01,
+        "events_detected": 8,
+        "events_total": 13,
+        "event_recall": 0.6153846153846154,
+        "alarm_points": 334,
+        "episodes": 45,
+        "outside_alarm_points": 87,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.003018422787357319,
+        "point_precision": 0.7395209580838323,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0002588661661920787,
+            "alarm_points": 45,
+            "episodes": 6
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 78,
+            "episodes": 3
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 19,
+            "episodes": 1
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 31,
+            "episodes": 18
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 2,
+            "outside_alarm_rate": 0.007965805323489412,
+            "alarm_points": 119,
+            "episodes": 8
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 19,
+            "episodes": 4
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0019286403085824494,
+            "alarm_points": 23,
+            "episodes": 5
+          }
+        ]
+      }
+    },
+    "KMeansAD_U": {
+      "0.001": {
+        "q": 0.001,
+        "events_detected": 3,
+        "events_total": 13,
+        "event_recall": 0.23076923076923078,
+        "alarm_points": 36,
+        "episodes": 12,
+        "outside_alarm_points": 24,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.0008326683551330534,
+        "point_precision": 0.3333333333333333,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.000776598498576236,
+            "alarm_points": 5,
+            "episodes": 3
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 8,
+            "episodes": 1
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.0012322858903265558,
+            "alarm_points": 2,
+            "episodes": 2
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0007627765064836003,
+            "alarm_points": 4,
+            "episodes": 2
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.0011657276083155237,
+            "alarm_points": 12,
+            "episodes": 1
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.0012217470983506415,
+            "alarm_points": 2,
+            "episodes": 1
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.0014464802314368371,
+            "alarm_points": 3,
+            "episodes": 2
+          }
+        ]
+      },
+      "0.005": {
+        "q": 0.005,
+        "events_detected": 5,
+        "events_total": 13,
+        "event_recall": 0.38461538461538464,
+        "alarm_points": 170,
+        "episodes": 32,
+        "outside_alarm_points": 101,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.0035041459945182665,
+        "point_precision": 0.40588235294117647,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0028475278281128655,
+            "alarm_points": 23,
+            "episodes": 8
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 39,
+            "episodes": 2
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.005545286506469501,
+            "alarm_points": 10,
+            "episodes": 6
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0007627765064836003,
+            "alarm_points": 16,
+            "episodes": 3
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.005828638041577618,
+            "alarm_points": 60,
+            "episodes": 5
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.006108735491753207,
+            "alarm_points": 10,
+            "episodes": 4
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.004339440694310511,
+            "alarm_points": 12,
+            "episodes": 4
+          }
+        ]
+      },
+      "0.01": {
+        "q": 0.01,
+        "events_detected": 5,
+        "events_total": 13,
+        "event_recall": 0.38461538461538464,
+        "alarm_points": 334,
+        "episodes": 45,
+        "outside_alarm_points": 198,
+        "outside_points_total": 28823,
+        "outside_alarm_rate": 0.006869513929847691,
+        "point_precision": 0.40718562874251496,
+        "per_series": [
+          {
+            "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.00595392182241781,
+            "alarm_points": 45,
+            "episodes": 13
+          },
+          {
+            "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0,
+            "alarm_points": 78,
+            "episodes": 1
+          },
+          {
+            "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.010474430067775724,
+            "alarm_points": 19,
+            "episodes": 7
+          },
+          {
+            "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.0007627765064836003,
+            "alarm_points": 31,
+            "episodes": 2
+          },
+          {
+            "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.01156013211579561,
+            "alarm_points": 119,
+            "episodes": 9
+          },
+          {
+            "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+            "events_detected": 0,
+            "outside_alarm_rate": 0.011606597434331093,
+            "alarm_points": 19,
+            "episodes": 7
+          },
+          {
+            "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+            "events_detected": 1,
+            "outside_alarm_rate": 0.008678881388621022,
+            "alarm_points": 23,
+            "episodes": 6
+          }
+        ]
+      }
+    }
+  },
+  "timing": {
+    "elapsed_s": 31.353916099993512,
+    "budget_s": 600
+  }
+}

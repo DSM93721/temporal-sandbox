@@ -1,0 +1,47 @@
+{
+  "seed": 8101,
+  "wake_start": 16,
+  "state_packet": {
+    "current_period_t": 16,
+    "periods_remaining": 14,
+    "realized_total_demand_last_up_to_5": [
+      45.0,
+      33.0,
+      39.0,
+      36.0,
+      69.0
+    ],
+    "per_period_reward_last_up_to_5": [
+      1.24,
+      -20.98,
+      -23.56,
+      1.65,
+      116.88
+    ],
+    "cumulative_reward_so_far": 461.38,
+    "cumulative_unmet_demand_so_far": 238.59,
+    "on_hand_by_node_1to6": {
+      "1": 5.07,
+      "2": 182.59,
+      "3": 235.32,
+      "4": 16.84,
+      "5": 114.85,
+      "6": 16.83
+    },
+    "in_transit_by_link_0to10": [
+      143.37,
+      37.47,
+      84.89,
+      96.79,
+      110.55,
+      130.01,
+      137.26,
+      0.0,
+      3.09,
+      6.24,
+      0.0
+    ],
+    "unmet_last_period": 0.0
+  },
+  "prompt_path": "<workspace>\\research-temporal-sandbox\\experiments\\h68-invmgmt-wake-blind\\prompts\\seed8101.txt"
+}

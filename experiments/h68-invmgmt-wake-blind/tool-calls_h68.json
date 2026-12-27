@@ -1,0 +1,38 @@
+{
+  "Blind wake seed 8105": [
+    {
+      "name": "read",
+      "arguments": "{\"file_path\": \"<workspace>\\\\research-temporal-sandbox\\\\experiments\\\\h68-invmgmt-wake-blind\\\\prompts\\\\seed8105.txt\"}"
+    }
+  ],
+  "Blind wake seed 8101": [
+    {
+      "name": "read",
+      "arguments": "{\"file_path\": \"<workspace>\\\\research-temporal-sandbox\\\\experiments\\\\h68-invmgmt-wake-blind\\\\prompts\\\\seed8101.txt\"}"
+    }
+  ],
+  "Blind wake seed 8102": [
+    {
+      "name": "read",
+      "arguments": "{\"file_path\": \"<workspace>\\\\research-temporal-sandbox\\\\experiments\\\\h68-invmgmt-wake-blind\\\\prompts\\\\seed8102.txt\"}"
+    }
+  ],
+  "Blind wake seed 8104": [
+    {
+      "name": "read",
+      "arguments": "{\"file_path\": \"<workspace>\\\\research-temporal-sandbox\\\\experiments\\\\h68-invmgmt-wake-blind\\\\prompts\\\\seed8104.txt\"}"
+    }
+  ],
+  "Blind wake seed 8106": [
+    {
+      "name": "read",
+      "arguments": "{\"file_path\": \"<workspace>\\\\research-temporal-sandbox\\\\experiments\\\\h68-invmgmt-wake-blind\\\\prompts\\\\seed8106.txt\"}"
+    }
+  ],
+  "Blind wake seed 8103": [
+    {
+      "name": "read",
+      "arguments": "{\"file_path\": \"<workspace>\\\\research-temporal-sandbox\\\\experiments\\\\h68-invmgmt-wake-blind\\\\prompts\\\\seed8103.txt\"}"
+    }
+  ]
+}

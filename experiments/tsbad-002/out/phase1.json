@@ -1,0 +1,1359 @@
+{
+  "pilot": "H59-phase1-cheap-monitor-workload",
+  "generated_at_utc": "2026-12-26T13:59:50.494542+00:00",
+  "selection": {
+    "source": "TSB-AD-U.zip NAB-derived CSV entries",
+    "rules": "in TSB-AD-U-Eva.csv; no positive labels in train prefix; all values >=0; integer_frac >=0.9; max < 1e6",
+    "files": [
+      "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+      "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+      "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+      "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+      "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+      "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+      "027_NAB_id_27_Facility_tr_757_1st_2582.csv"
+    ],
+    "n_series": 7
+  },
+  "monitor": {
+    "model": "TSB_AD.models.IForest.IForest (official 1.5)",
+    "slidingWindow": 100,
+    "n_estimators": 200,
+    "max_features": 1.0,
+    "random_state": 0,
+    "fit_rows": "official filename tr_ prefix",
+    "score": "trained-prefix IForest with fit-time window column z-score",
+    "alarm_budget": "top-q score quantile on the test suffix; labels used only for evaluation",
+    "qs": [
+      0.001,
+      0.005,
+      0.01,
+      0.02
+    ]
+  },
+  "series": {
+    "002_NAB_id_2_WebService_tr_1500_1st_4106.csv": {
+      "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+      "sha256": "c7b3f7899e4d740bf3a8d726c1f776842e0ca9b83a41da1fb49cb2cb383f23d2",
+      "n": 6000,
+      "train": 1500,
+      "test": 4500,
+      "test_events": [
+        {
+          "start": 2606,
+          "end": 3242,
+          "length": 637
+        }
+      ],
+      "n_events": 1,
+      "test_positives": 637,
+      "elapsed_s": 1.5649673999869265,
+      "score_diagnostics": {
+        "fit": "official Iforest on prefix; score full series with training-window mean/std",
+        "training_score_std": 0.04452583909305731,
+        "full_score_std": 0.04455373338001524,
+        "finite": true
+      },
+      "curves": [
+        {
+          "q": 0.001,
+          "threshold": 0.13286968528677714,
+          "alarm_points": 5,
+          "alarm_actual_fraction": 0.0011111111111111111,
+          "episodes": 3,
+          "episode_lengths": [
+            1,
+            2,
+            2
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 3863,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.005,
+          "threshold": 0.12018867628039463,
+          "alarm_points": 23,
+          "alarm_actual_fraction": 0.005111111111111111,
+          "episodes": 17,
+          "episode_lengths": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            1,
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 3863,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.01,
+          "threshold": 0.1128697090176156,
+          "alarm_points": 45,
+          "alarm_actual_fraction": 0.01,
+          "episodes": 22,
+          "episode_lengths": [
+            11,
+            1,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            5,
+            1,
+            2,
+            1,
+            2,
+            2,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 3863,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.02,
+          "threshold": 0.07588414295765462,
+          "alarm_points": 90,
+          "alarm_actual_fraction": 0.02,
+          "episodes": 2,
+          "episode_lengths": [
+            89,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 3863,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        }
+      ],
+      "scores_test_minmax": [
+        -0.10984539659145148,
+        0.13966748354108227
+      ]
+    },
+    "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv": {
+      "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+      "sha256": "00438b9c44bef619489cbc26f8ecb5cf8e4a8e0be242c74a3f8d71b913cddfc6",
+      "n": 10319,
+      "train": 2579,
+      "test": 7740,
+      "test_events": [
+        {
+          "start": 3260,
+          "end": 3465,
+          "length": 206
+        },
+        {
+          "start": 4501,
+          "end": 4706,
+          "length": 206
+        },
+        {
+          "start": 5844,
+          "end": 6049,
+          "length": 206
+        },
+        {
+          "start": 6152,
+          "end": 6357,
+          "length": 206
+        },
+        {
+          "start": 7398,
+          "end": 7603,
+          "length": 206
+        }
+      ],
+      "n_events": 5,
+      "test_positives": 1030,
+      "elapsed_s": 2.1480515000002924,
+      "score_diagnostics": {
+        "fit": "official Iforest on prefix; score full series with training-window mean/std",
+        "training_score_std": 0.013381368989900212,
+        "full_score_std": 0.027096304881728362,
+        "finite": true
+      },
+      "curves": [
+        {
+          "q": 0.001,
+          "threshold": 0.1279786318540962,
+          "alarm_points": 8,
+          "alarm_actual_fraction": 0.0010335917312661498,
+          "episodes": 4,
+          "episode_lengths": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 5,
+          "event_detected": [
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 6710,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.005,
+          "threshold": 0.11318433278648256,
+          "alarm_points": 39,
+          "alarm_actual_fraction": 0.0050387596899224806,
+          "episodes": 3,
+          "episode_lengths": [
+            1,
+            37,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 5,
+          "event_detected": [
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 6710,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.01,
+          "threshold": 0.09242797304665899,
+          "alarm_points": 78,
+          "alarm_actual_fraction": 0.010077519379844961,
+          "episodes": 5,
+          "episode_lengths": [
+            1,
+            71,
+            1,
+            3,
+            2
+          ],
+          "events_detected": 1,
+          "events_total": 5,
+          "event_detected": [
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 6710,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.02,
+          "threshold": 0.06639591311962485,
+          "alarm_points": 155,
+          "alarm_actual_fraction": 0.020025839793281652,
+          "episodes": 20,
+          "episode_lengths": [
+            2,
+            8,
+            2,
+            3,
+            1,
+            3,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            1,
+            4,
+            1,
+            2,
+            2,
+            1,
+            111
+          ],
+          "events_detected": 3,
+          "events_total": 5,
+          "event_detected": [
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "outside_alarm_points": 7,
+          "outside_points_total": 6710,
+          "outside_alarm_rate": 0.0010432190760059613,
+          "point_precision": 0.9548387096774194
+        }
+      ],
+      "scores_test_minmax": [
+        -0.061061102320949745,
+        0.13362198154405797
+      ]
+    },
+    "013_NAB_id_13_Traffic_tr_623_1st_2084.csv": {
+      "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+      "sha256": "92d55d1a37735b363e7d4dd37c00c5d36723db77d0f665ae99931078b4c45948",
+      "n": 2494,
+      "train": 623,
+      "test": 1871,
+      "test_events": [
+        {
+          "start": 1461,
+          "end": 1584,
+          "length": 124
+        },
+        {
+          "start": 1712,
+          "end": 1835,
+          "length": 124
+        }
+      ],
+      "n_events": 2,
+      "test_positives": 248,
+      "elapsed_s": 1.5274995000218041,
+      "score_diagnostics": {
+        "fit": "official Iforest on prefix; score full series with training-window mean/std",
+        "training_score_std": 0.031358004904093156,
+        "full_score_std": 0.03262204553193222,
+        "finite": true
+      },
+      "curves": [
+        {
+          "q": 0.001,
+          "threshold": 0.04508715229472904,
+          "alarm_points": 2,
+          "alarm_actual_fraction": 0.0010689470871191875,
+          "episodes": 2,
+          "episode_lengths": [
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 2,
+          "event_detected": [
+            false,
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 1623,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.005,
+          "threshold": 0.034376065134494246,
+          "alarm_points": 10,
+          "alarm_actual_fraction": 0.005344735435595938,
+          "episodes": 7,
+          "episode_lengths": [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "events_detected": 2,
+          "events_total": 2,
+          "event_detected": [
+            true,
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 1623,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.01,
+          "threshold": 0.02938468857765214,
+          "alarm_points": 19,
+          "alarm_actual_fraction": 0.010154997327632281,
+          "episodes": 8,
+          "episode_lengths": [
+            1,
+            3,
+            2,
+            4,
+            2,
+            1,
+            4,
+            2
+          ],
+          "events_detected": 2,
+          "events_total": 2,
+          "event_detected": [
+            true,
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 1623,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.02,
+          "threshold": 0.024953957212396086,
+          "alarm_points": 38,
+          "alarm_actual_fraction": 0.020309994655264563,
+          "episodes": 22,
+          "episode_lengths": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            7,
+            1,
+            1,
+            5,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "events_detected": 2,
+          "events_total": 2,
+          "event_detected": [
+            true,
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 1623,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        }
+      ],
+      "scores_test_minmax": [
+        -0.10895759799638849,
+        0.0521572225825499
+      ]
+    },
+    "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv": {
+      "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+      "sha256": "aa207fe87a529d0731d5197055e387e113035b445da99eb7ead217edd8985786",
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "test_events": [
+        {
+          "start": 798,
+          "end": 1199,
+          "length": 402
+        }
+      ],
+      "n_events": 1,
+      "test_positives": 402,
+      "elapsed_s": 1.7908301999850664,
+      "score_diagnostics": {
+        "fit": "official Iforest on prefix; score full series with training-window mean/std",
+        "training_score_std": 0.0070518104059926,
+        "full_score_std": 0.010910952062648588,
+        "finite": true
+      },
+      "curves": [
+        {
+          "q": 0.001,
+          "threshold": 0.06518165007603632,
+          "alarm_points": 4,
+          "alarm_actual_fraction": 0.0013227513227513227,
+          "episodes": 3,
+          "episode_lengths": [
+            1,
+            2,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 2622,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.005,
+          "threshold": 0.05605688068627798,
+          "alarm_points": 16,
+          "alarm_actual_fraction": 0.005291005291005291,
+          "episodes": 13,
+          "episode_lengths": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 2622,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.01,
+          "threshold": 0.048975714174374164,
+          "alarm_points": 31,
+          "alarm_actual_fraction": 0.01025132275132275,
+          "episodes": 17,
+          "episode_lengths": [
+            2,
+            4,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 2622,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.02,
+          "threshold": 0.04215320292462226,
+          "alarm_points": 61,
+          "alarm_actual_fraction": 0.02017195767195767,
+          "episodes": 21,
+          "episode_lengths": [
+            1,
+            1,
+            2,
+            1,
+            4,
+            4,
+            1,
+            1,
+            1,
+            1,
+            1,
+            15,
+            1,
+            3,
+            8,
+            5,
+            2,
+            1,
+            3,
+            4,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 2622,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        }
+      ],
+      "scores_test_minmax": [
+        -0.02722734752345457,
+        0.07192616266621821
+      ]
+    },
+    "025_NAB_id_25_WebService_tr_3958_1st_4614.csv": {
+      "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+      "sha256": "55cd543ef14386f8ad633ccde243d300b1fc4c59aa733a3565466915dc59903a",
+      "n": 15832,
+      "train": 3958,
+      "test": 11874,
+      "test_events": [
+        {
+          "start": 656,
+          "end": 1445,
+          "length": 790
+        },
+        {
+          "start": 5968,
+          "end": 6757,
+          "length": 790
+        }
+      ],
+      "n_events": 2,
+      "test_positives": 1580,
+      "elapsed_s": 2.857373799983179,
+      "score_diagnostics": {
+        "fit": "official Iforest on prefix; score full series with training-window mean/std",
+        "training_score_std": 0.05944830139976129,
+        "full_score_std": 0.05197299341944737,
+        "finite": true
+      },
+      "curves": [
+        {
+          "q": 0.001,
+          "threshold": 0.20057348511839126,
+          "alarm_points": 12,
+          "alarm_actual_fraction": 0.001010611419909045,
+          "episodes": 8,
+          "episode_lengths": [
+            3,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            1
+          ],
+          "events_detected": 0,
+          "events_total": 2,
+          "event_detected": [
+            false,
+            false
+          ],
+          "outside_alarm_points": 12,
+          "outside_points_total": 10294,
+          "outside_alarm_rate": 0.0011657276083155237,
+          "point_precision": 0.0
+        },
+        {
+          "q": 0.005,
+          "threshold": 0.19819625054936152,
+          "alarm_points": 68,
+          "alarm_actual_fraction": 0.005726798046151255,
+          "episodes": 11,
+          "episode_lengths": [
+            1,
+            3,
+            2,
+            4,
+            2,
+            1,
+            1,
+            2,
+            1,
+            1,
+            50
+          ],
+          "events_detected": 0,
+          "events_total": 2,
+          "event_detected": [
+            false,
+            false
+          ],
+          "outside_alarm_points": 68,
+          "outside_points_total": 10294,
+          "outside_alarm_rate": 0.006605789780454634,
+          "point_precision": 0.0
+        },
+        {
+          "q": 0.01,
+          "threshold": 0.17837953160923795,
+          "alarm_points": 119,
+          "alarm_actual_fraction": 0.010021896580764696,
+          "episodes": 12,
+          "episode_lengths": [
+            2,
+            2,
+            2,
+            54,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            52
+          ],
+          "events_detected": 0,
+          "events_total": 2,
+          "event_detected": [
+            false,
+            false
+          ],
+          "outside_alarm_points": 119,
+          "outside_points_total": 10294,
+          "outside_alarm_rate": 0.01156013211579561,
+          "point_precision": 0.0
+        },
+        {
+          "q": 0.02,
+          "threshold": 0.12735248546679115,
+          "alarm_points": 238,
+          "alarm_actual_fraction": 0.02004379316152939,
+          "episodes": 11,
+          "episode_lengths": [
+            1,
+            1,
+            3,
+            2,
+            92,
+            3,
+            1,
+            69,
+            2,
+            3,
+            61
+          ],
+          "events_detected": 1,
+          "events_total": 2,
+          "event_detected": [
+            true,
+            false
+          ],
+          "outside_alarm_points": 233,
+          "outside_points_total": 10294,
+          "outside_alarm_rate": 0.022634544394793083,
+          "point_precision": 0.02100840336134454
+        }
+      ],
+      "scores_test_minmax": [
+        -0.08292330408369103,
+        0.21344581739755564
+      ]
+    },
+    "026_NAB_id_26_Traffic_tr_624_1st_2261.csv": {
+      "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+      "sha256": "0de0b629a8dc0c7b7f086fce457c2f0f36c4e33e93b95030e11ba1eb8addf8ab",
+      "n": 2499,
+      "train": 624,
+      "test": 1875,
+      "test_events": [
+        {
+          "start": 1637,
+          "end": 1874,
+          "length": 238
+        }
+      ],
+      "n_events": 1,
+      "test_positives": 238,
+      "elapsed_s": 1.3711803000187501,
+      "score_diagnostics": {
+        "fit": "official Iforest on prefix; score full series with training-window mean/std",
+        "training_score_std": 0.01626694422242403,
+        "full_score_std": 0.02087345638205054,
+        "finite": true
+      },
+      "curves": [
+        {
+          "q": 0.001,
+          "threshold": 0.04536690393540904,
+          "alarm_points": 2,
+          "alarm_actual_fraction": 0.0010666666666666667,
+          "episodes": 1,
+          "episode_lengths": [
+            2
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 1637,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.005,
+          "threshold": 0.03814790583246972,
+          "alarm_points": 10,
+          "alarm_actual_fraction": 0.005333333333333333,
+          "episodes": 5,
+          "episode_lengths": [
+            2,
+            1,
+            5,
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 0,
+          "outside_points_total": 1637,
+          "outside_alarm_rate": 0.0,
+          "point_precision": 1.0
+        },
+        {
+          "q": 0.01,
+          "threshold": 0.034828821621572345,
+          "alarm_points": 19,
+          "alarm_actual_fraction": 0.010133333333333333,
+          "episodes": 13,
+          "episode_lengths": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            5,
+            1,
+            1,
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 2,
+          "outside_points_total": 1637,
+          "outside_alarm_rate": 0.0012217470983506415,
+          "point_precision": 0.8947368421052632
+        },
+        {
+          "q": 0.02,
+          "threshold": 0.028742415375143545,
+          "alarm_points": 38,
+          "alarm_actual_fraction": 0.020266666666666665,
+          "episodes": 17,
+          "episode_lengths": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            5,
+            1,
+            4,
+            1,
+            8,
+            2,
+            1,
+            1,
+            4,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 7,
+          "outside_points_total": 1637,
+          "outside_alarm_rate": 0.004276114844227245,
+          "point_precision": 0.8157894736842105
+        }
+      ],
+      "scores_test_minmax": [
+        -0.06119848077765827,
+        0.047384348837379964
+      ]
+    },
+    "027_NAB_id_27_Facility_tr_757_1st_2582.csv": {
+      "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+      "sha256": "5e9c42fc399ffce975cbb203d36ea4b9b701844f913aa6a7b307913c7722aa95",
+      "n": 3031,
+      "train": 757,
+      "test": 2274,
+      "test_events": [
+        {
+          "start": 1825,
+          "end": 2024,
+          "length": 200
+        }
+      ],
+      "n_events": 1,
+      "test_positives": 200,
+      "elapsed_s": 1.786147599981632,
+      "score_diagnostics": {
+        "fit": "official Iforest on prefix; score full series with training-window mean/std",
+        "training_score_std": 0.02474796075548953,
+        "full_score_std": 0.027805381118748293,
+        "finite": true
+      },
+      "curves": [
+        {
+          "q": 0.001,
+          "threshold": 0.044432121677368354,
+          "alarm_points": 3,
+          "alarm_actual_fraction": 0.0013192612137203166,
+          "episodes": 3,
+          "episode_lengths": [
+            1,
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 1,
+          "outside_points_total": 2074,
+          "outside_alarm_rate": 0.00048216007714561236,
+          "point_precision": 0.6666666666666666
+        },
+        {
+          "q": 0.005,
+          "threshold": 0.036984182942081265,
+          "alarm_points": 12,
+          "alarm_actual_fraction": 0.005277044854881266,
+          "episodes": 11,
+          "episode_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 2,
+          "outside_points_total": 2074,
+          "outside_alarm_rate": 0.0009643201542912247,
+          "point_precision": 0.8333333333333334
+        },
+        {
+          "q": 0.01,
+          "threshold": 0.031899321884431654,
+          "alarm_points": 23,
+          "alarm_actual_fraction": 0.010114335971855761,
+          "episodes": 16,
+          "episode_lengths": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            5,
+            1,
+            1,
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 7,
+          "outside_points_total": 2074,
+          "outside_alarm_rate": 0.0033751205400192863,
+          "point_precision": 0.6956521739130435
+        },
+        {
+          "q": 0.02,
+          "threshold": 0.025093376954599806,
+          "alarm_points": 46,
+          "alarm_actual_fraction": 0.020228671943711522,
+          "episodes": 23,
+          "episode_lengths": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            3,
+            1,
+            1,
+            1,
+            8,
+            3,
+            1,
+            5,
+            1,
+            1,
+            3,
+            2,
+            2,
+            1,
+            1
+          ],
+          "events_detected": 1,
+          "events_total": 1,
+          "event_detected": [
+            true
+          ],
+          "outside_alarm_points": 16,
+          "outside_points_total": 2074,
+          "outside_alarm_rate": 0.007714561234329798,
+          "point_precision": 0.6521739130434783
+        }
+      ],
+      "scores_test_minmax": [
+        -0.09645820865053883,
+        0.05499965645387178
+      ]
+    }
+  },
+  "pooled": {
+    "0.001": {
+      "q": 0.001,
+      "events_detected": 6,
+      "events_total": 13,
+      "event_recall": 0.46153846153846156,
+      "alarm_points": 36,
+      "episodes": 24,
+      "outside_alarm_points": 13,
+      "outside_points_total": 28823,
+      "outside_alarm_rate": 0.00045102869236373727,
+      "point_precision": 0.6388888888888888,
+      "per_series": [
+        {
+          "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+          "alarm_points": 5,
+          "episodes": 3,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+          "alarm_points": 8,
+          "episodes": 4,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+          "alarm_points": 2,
+          "episodes": 2,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+          "alarm_points": 4,
+          "episodes": 3,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+          "alarm_points": 12,
+          "episodes": 8,
+          "events_detected": 0,
+          "outside_alarm_rate": 0.0011657276083155237
+        },
+        {
+          "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+          "alarm_points": 2,
+          "episodes": 1,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+          "alarm_points": 3,
+          "episodes": 3,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.00048216007714561236
+        }
+      ],
+      "episode_upper_bound": 24
+    },
+    "0.005": {
+      "q": 0.005,
+      "events_detected": 7,
+      "events_total": 13,
+      "event_recall": 0.5384615384615384,
+      "alarm_points": 178,
+      "episodes": 67,
+      "outside_alarm_points": 70,
+      "outside_points_total": 28823,
+      "outside_alarm_rate": 0.002428616035804739,
+      "point_precision": 0.6067415730337079,
+      "per_series": [
+        {
+          "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+          "alarm_points": 23,
+          "episodes": 17,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+          "alarm_points": 39,
+          "episodes": 3,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+          "alarm_points": 10,
+          "episodes": 7,
+          "events_detected": 2,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+          "alarm_points": 16,
+          "episodes": 13,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+          "alarm_points": 68,
+          "episodes": 11,
+          "events_detected": 0,
+          "outside_alarm_rate": 0.006605789780454634
+        },
+        {
+          "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+          "alarm_points": 10,
+          "episodes": 5,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+          "alarm_points": 12,
+          "episodes": 11,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0009643201542912247
+        }
+      ],
+      "episode_upper_bound": 67
+    },
+    "0.01": {
+      "q": 0.01,
+      "events_detected": 7,
+      "events_total": 13,
+      "event_recall": 0.5384615384615384,
+      "alarm_points": 334,
+      "episodes": 93,
+      "outside_alarm_points": 128,
+      "outside_points_total": 28823,
+      "outside_alarm_rate": 0.004440897894042952,
+      "point_precision": 0.6167664670658682,
+      "per_series": [
+        {
+          "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+          "alarm_points": 45,
+          "episodes": 22,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+          "alarm_points": 78,
+          "episodes": 5,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+          "alarm_points": 19,
+          "episodes": 8,
+          "events_detected": 2,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+          "alarm_points": 31,
+          "episodes": 17,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+          "alarm_points": 119,
+          "episodes": 12,
+          "events_detected": 0,
+          "outside_alarm_rate": 0.01156013211579561
+        },
+        {
+          "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+          "alarm_points": 19,
+          "episodes": 13,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0012217470983506415
+        },
+        {
+          "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+          "alarm_points": 23,
+          "episodes": 16,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0033751205400192863
+        }
+      ],
+      "episode_upper_bound": 93
+    },
+    "0.02": {
+      "q": 0.02,
+      "events_detected": 10,
+      "events_total": 13,
+      "event_recall": 0.7692307692307693,
+      "alarm_points": 666,
+      "episodes": 116,
+      "outside_alarm_points": 263,
+      "outside_points_total": 28823,
+      "outside_alarm_rate": 0.009124657391666378,
+      "point_precision": 0.6051051051051051,
+      "per_series": [
+        {
+          "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+          "alarm_points": 90,
+          "episodes": 2,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+          "alarm_points": 155,
+          "episodes": 20,
+          "events_detected": 3,
+          "outside_alarm_rate": 0.0010432190760059613
+        },
+        {
+          "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+          "alarm_points": 38,
+          "episodes": 22,
+          "events_detected": 2,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+          "alarm_points": 61,
+          "episodes": 21,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.0
+        },
+        {
+          "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+          "alarm_points": 238,
+          "episodes": 11,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.022634544394793083
+        },
+        {
+          "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+          "alarm_points": 38,
+          "episodes": 17,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.004276114844227245
+        },
+        {
+          "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+          "alarm_points": 46,
+          "episodes": 23,
+          "events_detected": 1,
+          "outside_alarm_rate": 0.007714561234329798
+        }
+      ],
+      "episode_upper_bound": 116
+    }
+  },
+  "timing": {
+    "elapsed_s": 13.353000600007363,
+    "budget_s": 600
+  }
+}

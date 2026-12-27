@@ -1,0 +1,271 @@
+{
+  "experiment": "H71",
+  "scopeNote": "All H71-labeled subagent sessions (label prefix 'H71 '): prereg builder (implementation + offline tests), coordinator (blind run), every fresh reader, verifier, plus any unclassified H71 label. Not the root parent; root increment is reported separately via rel_metrics. Cumulative tokens only, not USD and not net savings.",
+  "generatedAt": "2026-12-27T03:26:08.012Z",
+  "sessionRoot": "<workspace>",
+  "scan": {
+    "decodedSessions": 224,
+    "skippedSessions": 0,
+    "nonSubagentSessionsIgnored": 13,
+    "h71Sessions": 8
+  },
+  "roleClassification": "builder: /^H71 prereg builder|^H71 builder/; coordinator: /^H71 (blind )?coordinator/; readers: /^H71 reader/; verifier: /^H71 verifier/; everything else under 'H71 ' is unclassified",
+  "targets": {
+    "builderTokens": 250000,
+    "coordinatorTokens": 900000,
+    "readersTokens": 1000000,
+    "verifierTokens": 350000,
+    "rootIncrementTokens": 1500000,
+    "totalGateTokens": 6100000,
+    "rootStartTokens": 4327967
+  },
+  "c1Formula": "(root terminal rel_metrics totalTokens - 4327967) + totals.totalTokens <= 6100000; root must be measured separately by the parent after all H71 work; children over target or missing usage must be reported as-is",
+  "rows": [
+    {
+      "label": "H71 prereg builder",
+      "role": "builder",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798340966471,
+      "lastEvent": 1798341538285,
+      "spanMs": 571814,
+      "assistants": 37,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 42379,
+        "outputTokens": 119108,
+        "cacheReadTokens": 3480192,
+        "cacheWriteTokens": 0,
+        "totalTokens": 3641679
+      }
+    },
+    {
+      "label": "H71 blind coordinator",
+      "role": "coordinator",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798341558443,
+      "lastEvent": 1798341917399,
+      "spanMs": 358956,
+      "assistants": 30,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 22874,
+        "outputTokens": 25354,
+        "cacheReadTokens": 1202944,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1251172
+      }
+    },
+    {
+      "label": "H71 reader seed8401 s16",
+      "role": "readers",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798341588133,
+      "lastEvent": 1798341745620,
+      "spanMs": 157487,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4069,
+        "outputTokens": 25148,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 72481
+      }
+    },
+    {
+      "label": "H71 reader seed8402 s16",
+      "role": "readers",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798341588135,
+      "lastEvent": 1798341730600,
+      "spanMs": 142465,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4078,
+        "outputTokens": 22718,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 70060
+      }
+    },
+    {
+      "label": "H71 reader seed8403 s16",
+      "role": "readers",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798341588138,
+      "lastEvent": 1798341601847,
+      "spanMs": 13709,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4176,
+        "outputTokens": 2083,
+        "cacheReadTokens": 43136,
+        "cacheWriteTokens": 0,
+        "totalTokens": 49395
+      }
+    },
+    {
+      "label": "H71 reader seed8404 s16",
+      "role": "readers",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798341588141,
+      "lastEvent": 1798341758031,
+      "spanMs": 169890,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4205,
+        "outputTokens": 27934,
+        "cacheReadTokens": 43136,
+        "cacheWriteTokens": 0,
+        "totalTokens": 75275
+      }
+    },
+    {
+      "label": "H71 reader seed8405 s16",
+      "role": "readers",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798341588146,
+      "lastEvent": 1798341611346,
+      "spanMs": 23200,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4048,
+        "outputTokens": 3182,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 50494
+      }
+    },
+    {
+      "label": "H71 reader seed8406 s16",
+      "role": "readers",
+      "sessionId": "<redacted-session>",
+      "parentSession": "<redacted-session>",
+      "createdAt": 1798341588190,
+      "lastEvent": 1798341774056,
+      "spanMs": 185866,
+      "assistants": 2,
+      "missingUsage": 0,
+      "usage": {
+        "inputTokens": 4073,
+        "outputTokens": 35048,
+        "cacheReadTokens": 43264,
+        "cacheWriteTokens": 0,
+        "totalTokens": 82385
+      }
+    }
+  ],
+  "roles": {
+    "builder": {
+      "nSessions": 1,
+      "inputTokens": 42379,
+      "outputTokens": 119108,
+      "cacheReadTokens": 3480192,
+      "cacheWriteTokens": 0,
+      "totalTokens": 3641679,
+      "assistants": 37,
+      "missingUsage": 0,
+      "duplicateLabels": [],
+      "sessionIds": [
+        "<session-id>"
+      ],
+      "targetTokens": 250000,
+      "hasSessions": true,
+      "overTarget": true,
+      "withinTarget": false
+    },
+    "coordinator": {
+      "nSessions": 1,
+      "inputTokens": 22874,
+      "outputTokens": 25354,
+      "cacheReadTokens": 1202944,
+      "cacheWriteTokens": 0,
+      "totalTokens": 1251172,
+      "assistants": 30,
+      "missingUsage": 0,
+      "duplicateLabels": [],
+      "sessionIds": [
+        "<session-id>"
+      ],
+      "targetTokens": 900000,
+      "hasSessions": true,
+      "overTarget": true,
+      "withinTarget": false
+    },
+    "readers": {
+      "nSessions": 6,
+      "inputTokens": 24649,
+      "outputTokens": 116113,
+      "cacheReadTokens": 259328,
+      "cacheWriteTokens": 0,
+      "totalTokens": 400090,
+      "assistants": 12,
+      "missingUsage": 0,
+      "duplicateLabels": [],
+      "sessionIds": [
+        "<session-id>",
+        "<session-id>",
+        "<session-id>",
+        "<session-id>",
+        "<session-id>",
+        "<session-id>"
+      ],
+      "targetTokens": 1000000,
+      "hasSessions": true,
+      "overTarget": false,
+      "withinTarget": true
+    },
+    "verifier": {
+      "nSessions": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 0,
+      "assistants": 0,
+      "missingUsage": 0,
+      "duplicateLabels": [],
+      "sessionIds": [],
+      "targetTokens": 350000,
+      "hasSessions": false,
+      "overTarget": false,
+      "withinTarget": true
+    },
+    "unclassified": {
+      "nSessions": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 0,
+      "assistants": 0,
+      "missingUsage": 0,
+      "duplicateLabels": [],
+      "sessionIds": []
+    }
+  },
+  "totals": {
+    "nSessions": 8,
+    "inputTokens": 89902,
+    "outputTokens": 260575,
+    "cacheReadTokens": 4942464,
+    "cacheWriteTokens": 0,
+    "totalTokens": 5292941,
+    "assistants": 79,
+    "missingUsage": 0,
+    "duplicateLabels": [],
+    "duplicateSessionIds": [],
+    "unclassifiedSessions": 0
+  }
+}

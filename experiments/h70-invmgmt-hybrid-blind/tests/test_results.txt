@@ -1,0 +1,28 @@
+H70 offline verification (no gym import, reset, rollout, reader, or LLM call)
+
+Python 3.12 (bundled):
+  python -m py_compile hybrid_h70.py blind_run.py blind_finalize.py test_logic.py
+  -> PASS (exit 0)
+
+  python test_logic.py
+  -> Ran 22 tests, OK (0.056s, exit 0)
+  All passing:
+    AnswerTests (5): strict valid answer; inclusive bounds/OOB counts;
+                     wrong shapes; NaN/Infinity/bool/string/overflow;
+                     sole-key/strict JSON/no embedded repair/duplicate keys.
+    ScoringTests (6): +1.0% exactly with 4 beats PASS; below +1.0% FAIL
+                      (including display rounding to 1.0); 3 beats FAIL;
+                      ties are not beats; missing answer cannot be
+                      renormalized; Q3 event/scheduled/early audit.
+    TriggerTests (11): OLS extrapolation; flat no-alarm; silent watchdog;
+                       early events t=8/9/14; event at t=15; event after
+                       watchdog remains one scheduled wake; D floor and
+                       no-ratio filter; z=2.0 inclusive and just-below;
+                       sigma floor/warm-up; four expanding residuals with
+                       m-1 denominator; invalid demand rejected.
+
+Node syntax only:
+  node --check extract_cost_h70.mjs
+  -> PASS (exit 0; session logs not opened)
+
+No blind seed rollout, no CoreEnv.reset, no reader/LLM invocation.

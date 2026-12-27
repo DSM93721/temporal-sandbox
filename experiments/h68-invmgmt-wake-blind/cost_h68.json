@@ -1,0 +1,140 @@
+{
+  "Blind wake seed 8105": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798338284264,
+    "lastEvent": 1798338390963,
+    "spanMs": 106699,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4186,
+      "outputTokens": 17216,
+      "cacheReadTokens": 43008,
+      "cacheWriteTokens": 0,
+      "totalTokens": 64410
+    },
+    "toolEventTypes": [
+      "tool/call",
+      "tool/result"
+    ],
+    "toolSample": [
+      "{\"turn\":1,\"step\":1,\"callId\":\"call_00_ET_ogg19nWptXlHmJKlFMKJ3163\",\"name\":\"read\",\"arguments\":\"{\\\"file_path\\\": \\\"<workspace>\\\\\\\\research-temporal-sandbox\\\\\\\\experiments\\\\\\\\h68-invmgmt-wake-blind\\\\\\\\prompts\\\\\\\\seed8105.txt\\\"}\"}",
+      "{\"turn\":1,\"step\":1,\"message\":{\"role\":\"tool\",\"source\":{\"kind\":\"tool\",\"callId\":\"call_00_ET_ogg19nWptXlHmJKlFMKJ3163\"},\"toolCallId\":\"call_00_ET_ogg19nWptXlHmJKlFMKJ3163\",\"content\":[{\"type\":\"text\",\"text\":\"<path><workspace>\\\\research-temporal-sandbox\\\\"
+    ]
+  },
+  "Blind wake seed 8101": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798338284227,
+    "lastEvent": 1798338485427,
+    "spanMs": 201200,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4186,
+      "outputTokens": 36318,
+      "cacheReadTokens": 43008,
+      "cacheWriteTokens": 0,
+      "totalTokens": 83512
+    },
+    "toolEventTypes": [
+      "tool/call",
+      "tool/result"
+    ],
+    "toolSample": [
+      "{\"turn\":1,\"step\":1,\"callId\":\"call_00_ET_VJ3gx8yTRiHR763jhZdB0020\",\"name\":\"read\",\"arguments\":\"{\\\"file_path\\\": \\\"<workspace>\\\\\\\\research-temporal-sandbox\\\\\\\\experiments\\\\\\\\h68-invmgmt-wake-blind\\\\\\\\prompts\\\\\\\\seed8101.txt\\\"}\"}",
+      "{\"turn\":1,\"step\":1,\"message\":{\"role\":\"tool\",\"source\":{\"kind\":\"tool\",\"callId\":\"call_00_ET_VJ3gx8yTRiHR763jhZdB0020\"},\"toolCallId\":\"call_00_ET_VJ3gx8yTRiHR763jhZdB0020\",\"content\":[{\"type\":\"text\",\"text\":\"<path><workspace>\\\\research-temporal-sandbox\\\\"
+    ]
+  },
+  "Blind wake seed 8102": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798338284231,
+    "lastEvent": 1798338483715,
+    "spanMs": 199484,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4186,
+      "outputTokens": 34884,
+      "cacheReadTokens": 43008,
+      "cacheWriteTokens": 0,
+      "totalTokens": 82078
+    },
+    "toolEventTypes": [
+      "tool/call",
+      "tool/result"
+    ],
+    "toolSample": [
+      "{\"turn\":1,\"step\":1,\"callId\":\"call_00_ET_rdob1YJhS6a5LL9dS0Ju7168\",\"name\":\"read\",\"arguments\":\"{\\\"file_path\\\": \\\"<workspace>\\\\\\\\research-temporal-sandbox\\\\\\\\experiments\\\\\\\\h68-invmgmt-wake-blind\\\\\\\\prompts\\\\\\\\seed8102.txt\\\"}\"}",
+      "{\"turn\":1,\"step\":1,\"message\":{\"role\":\"tool\",\"source\":{\"kind\":\"tool\",\"callId\":\"call_00_ET_rdob1YJhS6a5LL9dS0Ju7168\"},\"toolCallId\":\"call_00_ET_rdob1YJhS6a5LL9dS0Ju7168\",\"content\":[{\"type\":\"text\",\"text\":\"<path><workspace>\\\\research-temporal-sandbox\\\\"
+    ]
+  },
+  "Blind wake seed 8104": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798338284237,
+    "lastEvent": 1798338398339,
+    "spanMs": 114102,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4186,
+      "outputTokens": 19310,
+      "cacheReadTokens": 43008,
+      "cacheWriteTokens": 0,
+      "totalTokens": 66504
+    },
+    "toolEventTypes": [
+      "tool/call",
+      "tool/result"
+    ],
+    "toolSample": [
+      "{\"turn\":1,\"step\":1,\"callId\":\"call_00_ET_il7OkUYiNsxG9v2vCjU81874\",\"name\":\"read\",\"arguments\":\"{\\\"file_path\\\": \\\"<workspace>\\\\\\\\research-temporal-sandbox\\\\\\\\experiments\\\\\\\\h68-invmgmt-wake-blind\\\\\\\\prompts\\\\\\\\seed8104.txt\\\"}\"}",
+      "{\"turn\":1,\"step\":1,\"message\":{\"role\":\"tool\",\"source\":{\"kind\":\"tool\",\"callId\":\"call_00_ET_il7OkUYiNsxG9v2vCjU81874\"},\"toolCallId\":\"call_00_ET_il7OkUYiNsxG9v2vCjU81874\",\"content\":[{\"type\":\"text\",\"text\":\"<path><workspace>\\\\research-temporal-sandbox\\\\"
+    ]
+  },
+  "Blind wake seed 8106": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798338284325,
+    "lastEvent": 1798338566349,
+    "spanMs": 282024,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4216,
+      "outputTokens": 50079,
+      "cacheReadTokens": 43008,
+      "cacheWriteTokens": 0,
+      "totalTokens": 97303
+    },
+    "toolEventTypes": [
+      "tool/call",
+      "tool/result"
+    ],
+    "toolSample": [
+      "{\"turn\":1,\"step\":1,\"callId\":\"call_00_pq3ahr2U3Zu5RuENhngF2752\",\"name\":\"read\",\"arguments\":\"{\\\"file_path\\\": \\\"<workspace>\\\\\\\\research-temporal-sandbox\\\\\\\\experiments\\\\\\\\h68-invmgmt-wake-blind\\\\\\\\prompts\\\\\\\\seed8106.txt\\\"}\"}",
+      "{\"turn\":1,\"step\":1,\"message\":{\"role\":\"tool\",\"source\":{\"kind\":\"tool\",\"callId\":\"call_00_pq3ahr2U3Zu5RuENhngF2752\"},\"toolCallId\":\"call_00_pq3ahr2U3Zu5RuENhngF2752\",\"content\":[{\"type\":\"text\",\"text\":\"<path><workspace>\\\\research-temporal-sandbox\\\\experi"
+    ]
+  },
+  "Blind wake seed 8103": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798338284234,
+    "lastEvent": 1798338393238,
+    "spanMs": 109004,
+    "assistantCount": 2,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 4314,
+      "outputTokens": 18921,
+      "cacheReadTokens": 42880,
+      "cacheWriteTokens": 0,
+      "totalTokens": 66115
+    },
+    "toolEventTypes": [
+      "tool/call",
+      "tool/result"
+    ],
+    "toolSample": [
+      "{\"turn\":1,\"step\":1,\"callId\":\"call_00_ET_UsLVgCXV7TDQC34fC0mo3243\",\"name\":\"read\",\"arguments\":\"{\\\"file_path\\\": \\\"<workspace>\\\\\\\\research-temporal-sandbox\\\\\\\\experiments\\\\\\\\h68-invmgmt-wake-blind\\\\\\\\prompts\\\\\\\\seed8103.txt\\\"}\"}",
+      "{\"turn\":1,\"step\":1,\"message\":{\"role\":\"tool\",\"source\":{\"kind\":\"tool\",\"callId\":\"call_00_ET_UsLVgCXV7TDQC34fC0mo3243\"},\"toolCallId\":\"call_00_ET_UsLVgCXV7TDQC34fC0mo3243\",\"content\":[{\"type\":\"text\",\"text\":\"<path><workspace>\\\\research-temporal-sandbox\\\\"
+    ]
+  }
+}

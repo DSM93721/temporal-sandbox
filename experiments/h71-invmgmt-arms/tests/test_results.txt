@@ -1,0 +1,78 @@
+H71 prereg builder offline verification (synthetic only; no blind seed touched)
+
+Python: 3.12.14 (bundled runtime)
+Working dir: research-temporal-sandbox/experiments/h71-invmgmt-arms
+
+py_compile: PASS (exit 0)
+  files: h71_arms.py, blind_run.py, blind_finalize.py, test_h71.py, seed_audit.py, tests/run_offline_checks.py
+
+node --check extract_cost_h71_all.mjs: PASS (exit 0; script not executed, no session log opened)
+
+unittest test_h71.py: Ran 46 tests in 0.863s, OK (failures=0, errors=0, skipped=0)
+  ParityWithH70 (2):
+    - test_event_scan_parity_with_h70_on_synthetic_series
+    - test_static_kw_default_are_identical_to_h70
+  TriggerTests (11):
+    - test_derive_arms_rejects_bad_scan_window
+    - test_flat_series_has_no_alarm
+    - test_hybrid_never_later_than_16
+    - test_invalid_demand_rejected
+    - test_multi_event_first_actionable_and_late_recording
+    - test_no_mean_ratio_filter
+    - test_ols_extrapolation
+    - test_sigma_floor_and_expanding_residual_formula
+    - test_t_boundaries_8_9_14_15_16_24_25_29
+    - test_z_boundary_exactly_2_with_D_45_alarms_and_just_below_does_not
+    - test_z_ge_2_alone_is_not_enough_D_must_reach_45_inclusive
+  SharingTests (4):
+    - test_max_unique_states_is_12
+    - test_no_wake_event_only_is_gain_zero_not_beat
+    - test_schedule_sources_boundaries
+    - test_six_seed_state_sharing_relationships
+  AnswerTests (6):
+    - test_bounds_reject_out_of_range_never_clip
+    - test_cell_type_and_finite_rejections
+    - test_no_markdown_extraction_or_repair
+    - test_top_level_and_shape_rejections
+    - test_valid_answer_accepted_inclusive_bounds
+    - test_validation_does_not_mutate_answer_text_or_rows
+  ScoringTests (9):
+    - test_arm_summary_does_not_mutate_entries
+    - test_event_only_untouched_zeros_count_in_mean_but_not_beats
+    - test_median_and_rounding
+    - test_q2_four_beats_exact_mean_plus_one_percent_passes
+    - test_q2_just_below_fails_even_when_display_rounds_to_1_0
+    - test_q2_requires_six_valid_entries
+    - test_q2_three_beats_fails_despite_high_mean
+    - test_step_count_and_fallback_gates
+    - test_ties_are_not_beats
+  Q3Tests (9):
+    - test_delta_normalized_by_each_seed_Bstar
+    - test_early_definition_is_strictly_t_lt_15
+    - test_early_seed_with_invalid_arm_blocks_signal
+    - test_exact_zero_mean_is_not_positive
+    - test_no_early_events_never_positive
+    - test_one_early_seed_is_insufficient
+    - test_positive_mean_with_one_negative_seed_still_positive
+    - test_summarize_h71_structure_and_identity_when_no_early
+    - test_two_early_seeds_positive_mean_gives_signal
+  ScriptSafetyTests (5):
+    - test_extract_cost_script_static_contract
+    - test_no_blind_run_artifacts_exist_yet
+    - test_replay_rejects_bad_inputs_before_loading_env
+    - test_scripts_import_without_gym_or_blind_execution
+    - test_seed_audit_is_clean_and_machine_readable
+
+seed audit (seed_audit.py -> seed_audit.json): verdict=clean
+  files scanned=596, skipped non-text=270, parse warnings=0, conflicts=0
+  literal occurrences=14: seed_context=0, range_context_hits=0, plain_integer_needs_review=0, other_numeric=14
+  per-seed seed_context_hits: {"8401": 0, "8402": 0, "8403": 0, "8404": 0, "8405": 0, "8406": 0}
+  occurrence files: tsbad-001/out/p54-taxi-test-scores.csv, tsbad-001/out/p54-taxi.json
+  classification: series_index row ordinals in TSB-AD taxi test scores (p54), and mu=8402.143477167638; not seeds/D/answers
+  prior experiment seed sets found: H68 8101-8106, H69 8201-8206, H70 8301-8306, H63 canonical [42,123,456,789,1011,2022,3033,4044,5055,6066] + range(10000,...); none touches 8401-8406
+
+blind artifacts absent: {"cost_h71_all.json": true, "plan.json": true, "results_h71.json": true} dirs empty/absent: {"answers": true, "prompts": true, "states": true}
+gym_invmgmt/agents/gymnasium imported by these checks: NO
+No 8401-8406 rollout, no CoreEnv.reset, no reader/LLM call, no blind script main() executed.
+
+RESULT: PASS

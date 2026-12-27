@@ -1,0 +1,290 @@
+{
+  "Seed123 block t=25-29": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798333273769,
+    "lastEvent": 1798333327082,
+    "spanMs": 53313,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 8600,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 31692
+    },
+    "toolEvents": 0
+  },
+  "Seed456 block t=0-4": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798333344306,
+    "lastEvent": 1798333561244,
+    "spanMs": 216938,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 1807,
+      "outputTokens": 38720,
+      "cacheReadTokens": 21248,
+      "cacheWriteTokens": 0,
+      "totalTokens": 61775
+    },
+    "toolEvents": 0
+  },
+  "Seed789 block t=15-19": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798334892385,
+    "lastEvent": 1798335022438,
+    "spanMs": 130053,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 21683,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 44775
+    },
+    "toolEvents": 0
+  },
+  "Seed789 block t=5-9": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798334517057,
+    "lastEvent": 1798334699932,
+    "spanMs": 182875,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 33972,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 57064
+    },
+    "toolEvents": 0
+  },
+  "Seed123 block t=0-4": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798332262801,
+    "lastEvent": 1798332451044,
+    "spanMs": 188243,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 1807,
+      "outputTokens": 39713,
+      "cacheReadTokens": 21248,
+      "cacheWriteTokens": 0,
+      "totalTokens": 62768
+    },
+    "toolEvents": 0
+  },
+  "Seed789 block t=0-4": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798334306375,
+    "lastEvent": 1798334499729,
+    "spanMs": 193354,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 1807,
+      "outputTokens": 35194,
+      "cacheReadTokens": 21248,
+      "cacheWriteTokens": 0,
+      "totalTokens": 58249
+    },
+    "toolEvents": 0
+  },
+  "Seed456 block t=10-14": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798333726115,
+    "lastEvent": 1798333871969,
+    "spanMs": 145854,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2867,
+      "outputTokens": 27500,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 50591
+    },
+    "toolEvents": 0
+  },
+  "Seed456 block t=25-29": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798334237175,
+    "lastEvent": 1798334289145,
+    "spanMs": 51970,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 9001,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 32093
+    },
+    "toolEvents": 0
+  },
+  "Seed123 block t=5-9": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798332468899,
+    "lastEvent": 1798332771646,
+    "spanMs": 302747,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2867,
+      "outputTokens": 58989,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 82080
+    },
+    "toolEvents": 0
+  },
+  "Seed789 block t=10-14": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798334717404,
+    "lastEvent": 1798334873660,
+    "spanMs": 156256,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2867,
+      "outputTokens": 26877,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 49968
+    },
+    "toolEvents": 0
+  },
+  "Seed456 block t=20-24": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798334019551,
+    "lastEvent": 1798334219583,
+    "spanMs": 200032,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2867,
+      "outputTokens": 37303,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 60394
+    },
+    "toolEvents": 0
+  },
+  "Seed123 block t=15-19": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798332998075,
+    "lastEvent": 1798333101692,
+    "spanMs": 103617,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 18753,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 41845
+    },
+    "toolEvents": 0
+  },
+  "Seed456 block t=15-19": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798333889575,
+    "lastEvent": 1798334002203,
+    "spanMs": 112628,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 20611,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 43703
+    },
+    "toolEvents": 0
+  },
+  "Seed789 block t=25-29": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798335228136,
+    "lastEvent": 1798335244852,
+    "spanMs": 16716,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 2241,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 25333
+    },
+    "toolEvents": 0
+  },
+  "Seed123 block t=20-24": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798333117969,
+    "lastEvent": 1798333257974,
+    "spanMs": 140005,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2867,
+      "outputTokens": 25688,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 48779
+    },
+    "toolEvents": 0
+  },
+  "Seed789 block t=20-24": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798335039976,
+    "lastEvent": 1798335210395,
+    "spanMs": 170419,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2867,
+      "outputTokens": 28671,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 51762
+    },
+    "toolEvents": 0
+  },
+  "Seed456 block t=5-9": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798333577812,
+    "lastEvent": 1798333708725,
+    "spanMs": 130913,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2868,
+      "outputTokens": 24732,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 47824
+    },
+    "toolEvents": 0
+  },
+  "Seed123 block t=10-14": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798332789597,
+    "lastEvent": 1798332977984,
+    "spanMs": 188387,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 2867,
+      "outputTokens": 34543,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 57634
+    },
+    "toolEvents": 0
+  }
+}

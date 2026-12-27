@@ -1,0 +1,26 @@
+{
+  "sid": "S-1-4-977465860-830438856",
+  "tsid": "S-1-4-402978172-915034163-1",
+  "ws": "<workspace>\\research-temporal-sandbox\\experiments\\h60-isolation\\aclws",
+  "temp": "<workspace>\\research-temporal-sandbox\\experiments\\h60-isolation\\acltemp",
+  "canary": "<workspace>\\research-temporal-sandbox\\experiments\\h60-isolation\\aclcanary\\secret.txt",
+  "deny": {
+    "status": 1332,
+    "stdout": "�ѳɹ����� 0 ���ļ�; ���� 1 ���ļ�ʱʧ��\r\n",
+    "stderr": "*S-1-4-977465860-830438856: �˻����밲ȫ��ʶ�����κ�ӳ����ɡ�\r\n"
+  },
+  "aclAfter": "<workspace>\\research-temporal-sandbox\\experiments\\h60-isolation\\aclcanary\\secret.txt S-1-15-2-1785169090-1524311801-3316532621-1873530337-1224915003-1600463149-661383091:(R)\n                                                                                                                                     S-1-4-316307976-560472704:(I)(W,D,DC)\n                                                                                                                                     NT AUTHORITY\\SYSTEM:(I)(F)\n                                                                                                                                     BUILTIN\\Administrators:(I)(F)\n                                                                                                                                     MSI\\msi local:(I)(F)\n                                                                                                                                     Mandatory Label\\Low Mandatory Level:(I)(NW)\n\n�ѳɹ����� 1 ���ļ�; ���� 0 ���ļ�ʱʧ��\r\n",
+  "spawn": {
+    "stdout": {
+      "type": "Buffer",
+      "data": []
+    },
+    "stderr": {
+      "type": "Buffer",
+      "data": []
+    },
+    "exitCode": 0
+  },
+  "error": null,
+  "childResult": "appcontainer=0 restricted_token=1 canary_read_ok=0 canary_read_error=5 control_read_ok=1 control_read_error=0 canary_write_ok=0 canary_write_error=5\n"
+}

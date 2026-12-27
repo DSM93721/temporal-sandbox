@@ -1,0 +1,179 @@
+{
+  "8301": {
+    "seed": 8301,
+    "Bstar": 1494.6034525256412,
+    "event_alarms": [
+      21,
+      25
+    ],
+    "first_event_alarm": 21,
+    "trigger": 15,
+    "trigger_kind": "scheduled",
+    "wake_start": 16,
+    "profit": 1578.519467727206,
+    "gain_pct": 5.615,
+    "beat_Bstar": true,
+    "q1": true,
+    "fallback": false,
+    "error": null,
+    "out_of_bounds": 0,
+    "min": 0.0,
+    "max": 104.0,
+    "sum_orders": 400.0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 436.967
+  },
+  "8302": {
+    "seed": 8302,
+    "Bstar": 1437.1403841751153,
+    "event_alarms": [],
+    "first_event_alarm": null,
+    "trigger": 15,
+    "trigger_kind": "scheduled",
+    "wake_start": 16,
+    "profit": 1629.87698356278,
+    "gain_pct": 13.411,
+    "beat_Bstar": true,
+    "q1": true,
+    "fallback": false,
+    "error": null,
+    "out_of_bounds": 0,
+    "min": 0.0,
+    "max": 105.0,
+    "sum_orders": 790.0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 402.639
+  },
+  "8303": {
+    "seed": 8303,
+    "Bstar": 1532.4173753103569,
+    "event_alarms": [
+      15
+    ],
+    "first_event_alarm": 15,
+    "trigger": 15,
+    "trigger_kind": "event",
+    "wake_start": 16,
+    "profit": 1676.022701692856,
+    "gain_pct": 9.371,
+    "beat_Bstar": true,
+    "q1": true,
+    "fallback": false,
+    "error": null,
+    "out_of_bounds": 0,
+    "min": 0.0,
+    "max": 85.0,
+    "sum_orders": 715.0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 451.779
+  },
+  "8304": {
+    "seed": 8304,
+    "Bstar": 1626.6159581940915,
+    "event_alarms": [
+      15
+    ],
+    "first_event_alarm": 15,
+    "trigger": 15,
+    "trigger_kind": "event",
+    "wake_start": 16,
+    "profit": 1721.6774237081504,
+    "gain_pct": 5.844,
+    "beat_Bstar": true,
+    "q1": true,
+    "fallback": false,
+    "error": null,
+    "out_of_bounds": 0,
+    "min": 0.0,
+    "max": 70.0,
+    "sum_orders": 500.0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 467.945
+  },
+  "8305": {
+    "seed": 8305,
+    "Bstar": 1527.4518242771078,
+    "event_alarms": [
+      15
+    ],
+    "first_event_alarm": 15,
+    "trigger": 15,
+    "trigger_kind": "event",
+    "wake_start": 16,
+    "profit": 1673.507698140155,
+    "gain_pct": 9.562,
+    "beat_Bstar": true,
+    "q1": true,
+    "fallback": false,
+    "error": null,
+    "out_of_bounds": 0,
+    "min": 0.0,
+    "max": 120.0,
+    "sum_orders": 820.0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 473.015
+  },
+  "8306": {
+    "seed": 8306,
+    "Bstar": 1560.110813327625,
+    "event_alarms": [],
+    "first_event_alarm": null,
+    "trigger": 15,
+    "trigger_kind": "scheduled",
+    "wake_start": 16,
+    "profit": 1644.4870652419797,
+    "gain_pct": 5.408,
+    "beat_Bstar": true,
+    "q1": true,
+    "fallback": false,
+    "error": null,
+    "out_of_bounds": 0,
+    "min": 0.0,
+    "max": 135.0,
+    "sum_orders": 685.0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 476.328
+  },
+  "overall": {
+    "n_valid": 6,
+    "n_beat": 6,
+    "n_seeds": 6,
+    "mean_gain_pct": 8.202,
+    "median_gain_pct": 7.608,
+    "Q1_pass": true,
+    "Q2_pass": true,
+    "Q3_audit": {
+      "trigger_kind_counts": {
+        "event": 3,
+        "scheduled": 3
+      },
+      "first_event_alarm_by_seed": {
+        "8301": 21,
+        "8302": null,
+        "8303": 15,
+        "8304": 15,
+        "8305": 15,
+        "8306": null
+      },
+      "early_event_seed_t_lt_15": [],
+      "has_early_event_t_lt_15": false,
+      "event_at_t_15_seeds": [
+        8303,
+        8304,
+        8305
+      ],
+      "first_event_only_after_t_15_seeds": [
+        8301
+      ],
+      "all_event_alarm_count": 5,
+      "note": "Mechanism audit only. H70 is hybrid and is not anomaly-only: the silent watchdog wakes every seed without an event by t=15. A good Q2 does not make this a purity pass."
+    },
+    "C1": "not measured here; root parent rel_metrics and cost_h70.json"
+  }
+}

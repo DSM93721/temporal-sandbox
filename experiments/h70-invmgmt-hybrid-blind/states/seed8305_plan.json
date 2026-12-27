@@ -1,0 +1,53 @@
+{
+  "seed": 8305,
+  "trigger": 15,
+  "trigger_kind": "event",
+  "wake_start": 16,
+  "event_alarms": [
+    15
+  ],
+  "first_event_alarm": 15,
+  "state_packet": {
+    "current_period_t": 16,
+    "periods_remaining": 14,
+    "realized_total_demand_last_up_to_5": [
+      41.0,
+      39.0,
+      37.0,
+      36.0,
+      68.0
+    ],
+    "per_period_reward_last_up_to_5": [
+      -10.01,
+      -22.72,
+      -22.56,
+      2.35,
+      115.89
+    ],
+    "cumulative_reward_so_far": 466.45,
+    "cumulative_unmet_demand_so_far": 223.59,
+    "on_hand_by_node_1to6": {
+      "1": 22.0,
+      "2": 201.59,
+      "3": 222.55,
+      "4": 14.39,
+      "5": 116.39,
+      "6": 14.35
+    },
+    "in_transit_by_link_0to10": [
+      125.81,
+      37.35,
+      74.36,
+      97.01,
+      101.09,
+      110.47,
+      142.89,
+      0.0,
+      0.0,
+      1.77,
+      0.0
+    ],
+    "unmet_last_period": 0.0
+  },
+  "prompt_path": "<workspace>\\research-temporal-sandbox\\experiments\\h70-invmgmt-hybrid-blind\\prompts\\seed8305.txt"
+}

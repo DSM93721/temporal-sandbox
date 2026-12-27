@@ -1,0 +1,1153 @@
+{
+  "audit": "H71 fresh blind seed reservation audit 8401-8406",
+  "generatedAt": "2026-12-27T03:12:50.989665+00:00",
+  "root": "research-temporal-sandbox/experiments",
+  "excluded": [
+    "h71-invmgmt-arms (this experiment directory)"
+  ],
+  "targets": [
+    8401,
+    8402,
+    8403,
+    8404,
+    8405,
+    8406
+  ],
+  "verdict": "clean",
+  "method": {
+    "literalRegex": "(?<![0-9])(8401|8402|8403|8404|8405|8406)(?![0-9])",
+    "python": "ast: seed-named assignments/annotations, Dict fields, keyword args, calls, for-targets, function defaults; list/tuple constants and range(...) membership; also plain-text line/block scan of every text file",
+    "json": "recursive parse: keys containing 'seed' (ints/strings), per-seed mapping keys whose value is dict/list; also plain-text scan",
+    "otherText": "line/block scan: seed-named list blocks, seed token on same line, quoted numeric keys; range(...) coverage on seed lines",
+    "nonPythonOrJsonStructured": "not AST-parsed; regex line/block scan only",
+    "textExtensionsScanned": [
+      ".bat",
+      ".cfg",
+      ".cjs",
+      ".cmd",
+      ".csv",
+      ".html",
+      ".ini",
+      ".js",
+      ".json",
+      ".jsonl",
+      ".log",
+      ".md",
+      ".mjs",
+      ".ps1",
+      ".py",
+      ".sh",
+      ".toml",
+      ".ts",
+      ".tsv",
+      ".txt",
+      ".yaml",
+      ".yml"
+    ],
+    "maxBytes": 8388608
+  },
+  "scope": {
+    "filesScanned": 596,
+    "skippedNonTextFiles": 270,
+    "skippedNote": "binary/wheel/cache files are not parsed; their path names were still checked for the target literals",
+    "parseWarnings": []
+  },
+  "summary": {
+    "perSeed": {
+      "8401": {
+        "seed_context_hits": 0,
+        "other_numeric_occurrences": 2
+      },
+      "8402": {
+        "seed_context_hits": 0,
+        "other_numeric_occurrences": 4
+      },
+      "8403": {
+        "seed_context_hits": 0,
+        "other_numeric_occurrences": 2
+      },
+      "8404": {
+        "seed_context_hits": 0,
+        "other_numeric_occurrences": 2
+      },
+      "8405": {
+        "seed_context_hits": 0,
+        "other_numeric_occurrences": 2
+      },
+      "8406": {
+        "seed_context_hits": 0,
+        "other_numeric_occurrences": 2
+      }
+    },
+    "totalLiteralOccurrences": 14,
+    "seedContextOccurrences": 0,
+    "rangeContextHits": 0,
+    "plainIntegerNeedsReview": 0
+  },
+  "conflicts": [],
+  "rangeContextHits": [],
+  "occurrences": [
+    {
+      "seed": 8402,
+      "file": "tsbad-001/out/p54-taxi-test-scores.csv",
+      "line": 3471,
+      "snippet": "3469,6048,2014-11-04 00:30:00,8479,0,8402.143477167638,119.85700886921066,0.09943668231541009,0.44870833617793077,0.3480358619970227,0,",
+      "token": "8402.143477167638",
+      "classification": "numeric_other",
+      "reason": "float/scientific value, no seed context"
+    },
+    {
+      "seed": 8401,
+      "file": "tsbad-001/out/p54-taxi-test-scores.csv",
+      "line": 5824,
+      "snippet": "5822,8401,2014-12-23 01:00:00,7343,0,6864.267896514589,256,1.0956384258413556,0.1375909120138434,0.8614102506396296,0,",
+      "token": "8401",
+      "classification": "numeric_other",
+      "reason": "series_index column of a TSB-AD test-score CSV (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8402,
+      "file": "tsbad-001/out/p54-taxi-test-scores.csv",
+      "line": 5825,
+      "snippet": "5823,8402,2014-12-23 01:30:00,5818,0,5735.814728806199,256,0.2243041091343495,0.4041079525162485,0.3935026029106299,0,",
+      "token": "8402",
+      "classification": "numeric_other",
+      "reason": "series_index column of a TSB-AD test-score CSV (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8403,
+      "file": "tsbad-001/out/p54-taxi-test-scores.csv",
+      "line": 5826,
+      "snippet": "5824,8403,2014-12-23 02:00:00,4395,0,4702.506385207592,256,-1.0189056849627842,0.15417347061120104,0.8119903510476638,0,",
+      "token": "8403",
+      "classification": "numeric_other",
+      "reason": "series_index column of a TSB-AD test-score CSV (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8404,
+      "file": "tsbad-001/out/p54-taxi-test-scores.csv",
+      "line": 5827,
+      "snippet": "5825,8404,2014-12-23 02:30:00,3238,0,3481.730395206155,256,-1.081006038167377,0.13938575611609336,0.8557816046902882,0,",
+      "token": "8404",
+      "classification": "numeric_other",
+      "reason": "series_index column of a TSB-AD test-score CSV (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8405,
+      "file": "tsbad-001/out/p54-taxi-test-scores.csv",
+      "line": 5828,
+      "snippet": "5826,8405,2014-12-23 03:00:00,2837,0,2649.356455520208,256,1.0821406265932432,0.14082468848856522,0.8513212007732209,0,",
+      "token": "8405",
+      "classification": "numeric_other",
+      "reason": "series_index column of a TSB-AD test-score CSV (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8406,
+      "file": "tsbad-001/out/p54-taxi-test-scores.csv",
+      "line": 5829,
+      "snippet": "5827,8406,2014-12-23 03:30:00,2628,0,2439.1686189225056,256,1.1783661801899745,0.12133323264158188,0.9160202314817892,0,",
+      "token": "8406",
+      "classification": "numeric_other",
+      "reason": "series_index column of a TSB-AD test-score CSV (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8402,
+      "file": "tsbad-001/out/p54-taxi.json",
+      "line": 48742,
+      "snippet": "\"mu\": 8402.143477167638,",
+      "token": "8402.143477167638",
+      "classification": "numeric_other",
+      "reason": "float/scientific value, no seed context"
+    },
+    {
+      "seed": 8401,
+      "file": "tsbad-001/out/p54-taxi.json",
+      "line": 81680,
+      "snippet": "\"series_index\": 8401,",
+      "token": "8401",
+      "classification": "numeric_other",
+      "reason": "series_index field of a TSB-AD test-score JSON record (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8402,
+      "file": "tsbad-001/out/p54-taxi.json",
+      "line": 81694,
+      "snippet": "\"series_index\": 8402,",
+      "token": "8402",
+      "classification": "numeric_other",
+      "reason": "series_index field of a TSB-AD test-score JSON record (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8403,
+      "file": "tsbad-001/out/p54-taxi.json",
+      "line": 81708,
+      "snippet": "\"series_index\": 8403,",
+      "token": "8403",
+      "classification": "numeric_other",
+      "reason": "series_index field of a TSB-AD test-score JSON record (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8404,
+      "file": "tsbad-001/out/p54-taxi.json",
+      "line": 81722,
+      "snippet": "\"series_index\": 8404,",
+      "token": "8404",
+      "classification": "numeric_other",
+      "reason": "series_index field of a TSB-AD test-score JSON record (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8405,
+      "file": "tsbad-001/out/p54-taxi.json",
+      "line": 81736,
+      "snippet": "\"series_index\": 8405,",
+      "token": "8405",
+      "classification": "numeric_other",
+      "reason": "series_index field of a TSB-AD test-score JSON record (row ordinal, not a seed)"
+    },
+    {
+      "seed": 8406,
+      "file": "tsbad-001/out/p54-taxi.json",
+      "line": 81750,
+      "snippet": "\"series_index\": 8406,",
+      "token": "8406",
+      "classification": "numeric_other",
+      "reason": "series_index field of a TSB-AD test-score JSON record (row ordinal, not a seed)"
+    }
+  ],
+  "priorSeedValuesFoundInSeedContexts": [
+    1011,
+    1234,
+    1807,
+    2022,
+    2024,
+    2241,
+    2867,
+    2868,
+    2971,
+    2979,
+    2987,
+    2996,
+    3033,
+    3362,
+    3363,
+    3866,
+    3874,
+    3875,
+    4044,
+    4186,
+    4216,
+    4314,
+    5055,
+    6066,
+    8101,
+    8102,
+    8103,
+    8104,
+    8105,
+    8106,
+    8201,
+    8202,
+    8203,
+    8204,
+    8205,
+    8206,
+    8301,
+    8302,
+    8303,
+    8304,
+    8305,
+    8306,
+    8600,
+    9001,
+    14922,
+    16716,
+    17216,
+    18587,
+    18753,
+    18921,
+    19310,
+    19968,
+    20096,
+    20224,
+    20480,
+    20611,
+    21248,
+    21683,
+    24732,
+    25333,
+    25600,
+    25688,
+    26877,
+    27141,
+    27500,
+    28671,
+    29350,
+    31692,
+    32093,
+    32978,
+    33948,
+    33972,
+    34543,
+    34884,
+    35194,
+    35484,
+    35559,
+    36033,
+    36318,
+    37303,
+    37317,
+    38720,
+    38764,
+    39713,
+    41679,
+    41845,
+    42626,
+    42880,
+    43008,
+    43703,
+    44775,
+    46726,
+    47824,
+    48779,
+    49442,
+    49968,
+    50079,
+    50216,
+    50591,
+    51762,
+    51970,
+    52433,
+    53313,
+    56821,
+    57040,
+    57064,
+    57634,
+    58249,
+    58551,
+    58989,
+    59125,
+    59393,
+    60394,
+    60409,
+    61775,
+    62768,
+    64410,
+    66115,
+    66468,
+    66504,
+    70569,
+    82078,
+    82080,
+    83512,
+    88440,
+    97303,
+    103617,
+    106699,
+    109004,
+    112202,
+    112628,
+    114102,
+    130053,
+    130913,
+    140005,
+    142852,
+    145854,
+    150595,
+    156256,
+    170419,
+    175569,
+    182875,
+    188042,
+    188243,
+    188387,
+    193354,
+    199484,
+    200032,
+    201128,
+    201200,
+    206010,
+    208620,
+    212677,
+    216938,
+    222199,
+    235621,
+    278055,
+    282024,
+    302747
+  ],
+  "priorSeedProvenanceNearBand8000to8700": [
+    {
+      "value": 8600,
+      "file": "h65-invmgmt-multiseed/cost_h65.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "Seed123 block t=25-29"
+    },
+    {
+      "value": 8101,
+      "file": "h68-invmgmt-wake-blind/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8102,
+      "file": "h68-invmgmt-wake-blind/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8103,
+      "file": "h68-invmgmt-wake-blind/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8104,
+      "file": "h68-invmgmt-wake-blind/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8105,
+      "file": "h68-invmgmt-wake-blind/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8106,
+      "file": "h68-invmgmt-wake-blind/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8101,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8102,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8103,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8104,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8105,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8106,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8101,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8102,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8103,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8104,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8105,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8106,
+      "file": "h68-invmgmt-wake-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8101,
+      "file": "h68-invmgmt-wake-blind/results_h68.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8102,
+      "file": "h68-invmgmt-wake-blind/results_h68.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8103,
+      "file": "h68-invmgmt-wake-blind/results_h68.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8104,
+      "file": "h68-invmgmt-wake-blind/results_h68.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8105,
+      "file": "h68-invmgmt-wake-blind/results_h68.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8106,
+      "file": "h68-invmgmt-wake-blind/results_h68.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8101,
+      "file": "h68-invmgmt-wake-blind/states/seed8101_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8102,
+      "file": "h68-invmgmt-wake-blind/states/seed8102_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8103,
+      "file": "h68-invmgmt-wake-blind/states/seed8103_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8104,
+      "file": "h68-invmgmt-wake-blind/states/seed8104_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8105,
+      "file": "h68-invmgmt-wake-blind/states/seed8105_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8106,
+      "file": "h68-invmgmt-wake-blind/states/seed8106_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8201,
+      "file": "h69-invmgmt-wake-blind2/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8202,
+      "file": "h69-invmgmt-wake-blind2/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8203,
+      "file": "h69-invmgmt-wake-blind2/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8204,
+      "file": "h69-invmgmt-wake-blind2/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8205,
+      "file": "h69-invmgmt-wake-blind2/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8206,
+      "file": "h69-invmgmt-wake-blind2/blind_run.py",
+      "line": 17,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8201,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8202,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8203,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8204,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8205,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8206,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8201,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8202,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8203,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8204,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8205,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8206,
+      "file": "h69-invmgmt-wake-blind2/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8201,
+      "file": "h69-invmgmt-wake-blind2/results_h69.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8202,
+      "file": "h69-invmgmt-wake-blind2/results_h69.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8203,
+      "file": "h69-invmgmt-wake-blind2/results_h69.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8204,
+      "file": "h69-invmgmt-wake-blind2/results_h69.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8205,
+      "file": "h69-invmgmt-wake-blind2/results_h69.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8206,
+      "file": "h69-invmgmt-wake-blind2/results_h69.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8201,
+      "file": "h69-invmgmt-wake-blind2/states/seed8201_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8202,
+      "file": "h69-invmgmt-wake-blind2/states/seed8202_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8205,
+      "file": "h69-invmgmt-wake-blind2/states/seed8205_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8302,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8306,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8302,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8306,
+      "file": "h70-invmgmt-hybrid-blind/cost_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/hybrid_h70.py",
+      "line": 14,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8302,
+      "file": "h70-invmgmt-hybrid-blind/hybrid_h70.py",
+      "line": 14,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/hybrid_h70.py",
+      "line": 14,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/hybrid_h70.py",
+      "line": 14,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/hybrid_h70.py",
+      "line": 14,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8306,
+      "file": "h70-invmgmt-hybrid-blind/hybrid_h70.py",
+      "line": 14,
+      "kind": "python_seed_assignment",
+      "detail": "SEEDS"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8302,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8306,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seeds"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8302,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8306,
+      "file": "h70-invmgmt-hybrid-blind/plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8302,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8306,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "first_event_alarm_by_seed"
+    },
+    {
+      "value": 8302,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "first_event_alarm_by_seed"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "first_event_alarm_by_seed"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "first_event_alarm_by_seed"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "first_event_alarm_by_seed"
+    },
+    {
+      "value": 8306,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "first_event_alarm_by_seed"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "event_at_t_15_seeds"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "event_at_t_15_seeds"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "event_at_t_15_seeds"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/results_h70.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "first_event_only_after_t_15_seeds"
+    },
+    {
+      "value": 8301,
+      "file": "h70-invmgmt-hybrid-blind/states/seed8301_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8302,
+      "file": "h70-invmgmt-hybrid-blind/states/seed8302_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8303,
+      "file": "h70-invmgmt-hybrid-blind/states/seed8303_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8304,
+      "file": "h70-invmgmt-hybrid-blind/states/seed8304_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8305,
+      "file": "h70-invmgmt-hybrid-blind/states/seed8305_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    },
+    {
+      "value": 8306,
+      "file": "h70-invmgmt-hybrid-blind/states/seed8306_plan.json",
+      "line": null,
+      "kind": "json_seed_field",
+      "detail": "seed"
+    }
+  ],
+  "priorSeedRangesNearBand8000to8700": [],
+  "structuredHits": [],
+  "manualReview": []
+}

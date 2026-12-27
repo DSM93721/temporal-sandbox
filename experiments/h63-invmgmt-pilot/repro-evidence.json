@@ -1,0 +1,90 @@
+[
+  {
+    "scenario": "A_Core|base|trend+seasonal+shock|GW:False|BL:False|MARL:False",
+    "policy": "sS",
+    "seed": 42,
+    "profit": 1466.6098828529919,
+    "steps": 30,
+    "plan_sec": 0.0062,
+    "replay_sec": 0.1052,
+    "published": 1466.609882852992,
+    "abs_diff": 2.2737367544323206e-13
+  },
+  {
+    "scenario": "A_Core|base|trend+seasonal+shock|GW:False|BL:False|MARL:False",
+    "policy": "sS",
+    "seed": 123,
+    "profit": 1380.3979564117435,
+    "steps": 30,
+    "plan_sec": 0.001,
+    "replay_sec": 0.0906,
+    "published": null,
+    "abs_diff": null
+  },
+  {
+    "scenario": "A_Core|base|trend+seasonal+shock|GW:False|BL:False|MARL:False",
+    "policy": "Newsvendor",
+    "seed": 42,
+    "profit": 1431.510873824372,
+    "steps": 30,
+    "plan_sec": 0.0002,
+    "replay_sec": 0.1548,
+    "published": 1431.510873824372,
+    "abs_diff": 0.0
+  },
+  {
+    "scenario": "A_Core|base|trend+seasonal+shock|GW:False|BL:False|MARL:False",
+    "policy": "Newsvendor",
+    "seed": 123,
+    "profit": 1349.3639838759152,
+    "steps": 30,
+    "plan_sec": 0.0002,
+    "replay_sec": 0.1751,
+    "published": null,
+    "abs_diff": null
+  },
+  {
+    "scenario": "B_PaperReplication|base|stationary|GW:False|BL:False|MARL:False",
+    "policy": "sS",
+    "seed": 42,
+    "profit": 757.5132070651588,
+    "steps": 30,
+    "plan_sec": 0.0009,
+    "replay_sec": 0.0971,
+    "published": 757.5132070651588,
+    "abs_diff": 0.0
+  },
+  {
+    "scenario": "B_PaperReplication|base|stationary|GW:False|BL:False|MARL:False",
+    "policy": "sS",
+    "seed": 123,
+    "profit": 743.5874162200968,
+    "steps": 30,
+    "plan_sec": 0.001,
+    "replay_sec": 0.1593,
+    "published": null,
+    "abs_diff": null
+  },
+  {
+    "scenario": "B_PaperReplication|base|stationary|GW:False|BL:False|MARL:False",
+    "policy": "Newsvendor",
+    "seed": 42,
+    "profit": 778.6162198709312,
+    "steps": 30,
+    "plan_sec": 0.0004,
+    "replay_sec": 0.2356,
+    "published": 778.6162198709312,
+    "abs_diff": 0.0
+  },
+  {
+    "scenario": "B_PaperReplication|base|stationary|GW:False|BL:False|MARL:False",
+    "policy": "Newsvendor",
+    "seed": 123,
+    "profit": 767.6403672778713,
+    "steps": 30,
+    "plan_sec": 0.0003,
+    "replay_sec": 0.2173,
+    "published": null,
+    "abs_diff": null
+  }
+]

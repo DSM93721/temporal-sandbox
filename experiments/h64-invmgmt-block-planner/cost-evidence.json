@@ -1,0 +1,180 @@
+{
+  "Block planner t=0-4": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798300867500,
+    "lastEvent": 1798331349002,
+    "spanMs": 30481502,
+    "assistantCount": 2,
+    "usageSum": {
+      "inputTokens": 856,
+      "outputTokens": 605,
+      "cacheReadTokens": 49152,
+      "cacheWriteTokens": 0,
+      "totalTokens": 50613
+    },
+    "perAssistant": [
+      {
+        "time": 1798301013723,
+        "text": ""
+      },
+      {
+        "time": 1798331348987,
+        "usage": {
+          "inputTokens": 856,
+          "outputTokens": 605,
+          "cacheReadTokens": 49152,
+          "cacheWriteTokens": 0,
+          "totalTokens": 50613
+        },
+        "text": "{\"orders\":[[110,80,55,40,30,0,0,30,30,0,0],[0,0,0,20,32,0,0,30,30,0,0],[0,0,0,22,34,0,0,30,30,0,0],[0,0,0,24,36,0,0,30,30,0,0],[0,0,0,26,38,0,0,30,30,0,0]]}"
+      }
+    ],
+    "toolEventTypes": [],
+    "nLines": 38
+  },
+  "Block planner t=5-9": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798331375865,
+    "lastEvent": 1798331510696,
+    "spanMs": 134831,
+    "assistantCount": 1,
+    "usageSum": {
+      "inputTokens": 2995,
+      "outputTokens": 26144,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 49235
+    },
+    "perAssistant": [
+      {
+        "time": 1798331510614,
+        "usage": {
+          "inputTokens": 2995,
+          "outputTokens": 26144,
+          "cacheReadTokens": 20096,
+          "cacheWriteTokens": 0,
+          "totalTokens": 49235
+        },
+        "text": "{\"orders\":[[65,25,11,18,34,5,12,20,30,0,10],[52,23,12,19,37,6,13,20,35,0,11],[45,20,13,21,41,6,14,20,38,0,12],[40,17,14,23,44,7,15,20,40,0,12],[42,18,13,21,40,7"
+      }
+    ],
+    "toolEventTypes": [],
+    "nLines": 22
+  },
+  "Block planner t=10-14": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798331527296,
+    "lastEvent": 1798331703257,
+    "spanMs": 175961,
+    "assistantCount": 1,
+    "usageSum": {
+      "inputTokens": 2995,
+      "outputTokens": 36041,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 59132
+    },
+    "perAssistant": [
+      {
+        "time": 1798331703121,
+        "usage": {
+          "inputTokens": 2995,
+          "outputTokens": 36041,
+          "cacheReadTokens": 20096,
+          "cacheWriteTokens": 0,
+          "totalTokens": 59132
+        },
+        "text": "{\"orders\":[[100,80,58,67,40,20,45,0,0,0,0],[100,80,36,44,40,25,34,0,0,0,0],[100,80,25,30,55,25,45,0,0,0,0],[100,80,14,16,70,20,58,0,0,0,0],[100,80,6,7,60,0,20,0"
+      }
+    ],
+    "toolEventTypes": [],
+    "nLines": 22
+  },
+  "Block planner t=15-19": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798331718858,
+    "lastEvent": 1798331800125,
+    "spanMs": 81267,
+    "assistantCount": 1,
+    "usageSum": {
+      "inputTokens": 2996,
+      "outputTokens": 15655,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 38747
+    },
+    "perAssistant": [
+      {
+        "time": 1798331800083,
+        "usage": {
+          "inputTokens": 2996,
+          "outputTokens": 15655,
+          "cacheReadTokens": 20096,
+          "cacheWriteTokens": 0,
+          "totalTokens": 38747
+        },
+        "text": "{\"orders\":[[32,16,0,0,0,0,0,0,0,0,0],[28,14,0,0,0,0,0,0,0,0,0],[26,13,0,0,0,0,0,0,0,0,0],[25,13,0,0,0,0,0,0,0,0,0],[25,13,0,0,0,0,0,0,0,0,0]]}"
+      }
+    ],
+    "toolEventTypes": [],
+    "nLines": 22
+  },
+  "Block planner t=20-24": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798331817269,
+    "lastEvent": 1798331950289,
+    "spanMs": 133020,
+    "assistantCount": 1,
+    "usageSum": {
+      "inputTokens": 2995,
+      "outputTokens": 27787,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 50878
+    },
+    "perAssistant": [
+      {
+        "time": 1798331950221,
+        "usage": {
+          "inputTokens": 2995,
+          "outputTokens": 27787,
+          "cacheReadTokens": 20096,
+          "cacheWriteTokens": 0,
+          "totalTokens": 50878
+        },
+        "text": "{\"orders\":[[70,90,0,0,0,0,0,0,0,0,0],[55,10,0,0,0,0,0,0,0,0,0],[50,20,0,0,0,0,0,0,0,0,0],[40,20,0,0,0,0,0,0,0,0,0],[35,20,0,0,0,0,0,0,0,0,0]]}"
+      }
+    ],
+    "toolEventTypes": [],
+    "nLines": 22
+  },
+  "Block planner t=25-29": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798331965811,
+    "lastEvent": 1798331997059,
+    "spanMs": 31248,
+    "assistantCount": 1,
+    "usageSum": {
+      "inputTokens": 2996,
+      "outputTokens": 5685,
+      "cacheReadTokens": 20096,
+      "cacheWriteTokens": 0,
+      "totalTokens": 28777
+    },
+    "perAssistant": [
+      {
+        "time": 1798331997040,
+        "usage": {
+          "inputTokens": 2996,
+          "outputTokens": 5685,
+          "cacheReadTokens": 20096,
+          "cacheWriteTokens": 0,
+          "totalTokens": 28777
+        },
+        "text": "{\"orders\":[[0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0]]}"
+      }
+    ],
+    "toolEventTypes": [],
+    "nLines": 22
+  }
+}

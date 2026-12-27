@@ -1,0 +1,55 @@
+{
+  "experiment": "H71",
+  "state_key": "8405_16",
+  "seed": 8405,
+  "wake_start": 16,
+  "used_by": [
+    "scheduled_only",
+    "event_only",
+    "hybrid"
+  ],
+  "state_packet": {
+    "current_period_t": 16,
+    "periods_remaining": 14,
+    "realized_total_demand_last_up_to_5": [
+      45.0,
+      36.0,
+      54.0,
+      35.0,
+      78.0
+    ],
+    "per_period_reward_last_up_to_5": [
+      17.01,
+      -21.43,
+      -23.93,
+      0.67,
+      126.02
+    ],
+    "cumulative_reward_so_far": 475.41,
+    "cumulative_unmet_demand_so_far": 237.52,
+    "on_hand_by_node_1to6": {
+      "1": 0.0,
+      "2": 162.59,
+      "3": 208.92,
+      "4": 17.7,
+      "5": 94.98,
+      "6": 17.83
+    },
+    "in_transit_by_link_0to10": [
+      153.39,
+      47.01,
+      92.23,
+      94.91,
+      133.56,
+      135.84,
+      125.3,
+      0.0,
+      9.58,
+      11.84,
+      0.0
+    ],
+    "unmet_last_period": 3.93
+  },
+  "prompt_path": "prompts/seed8405_s16.txt",
+  "answer_path": "answers/seed8405_s16.txt"
+}

@@ -1,0 +1,959 @@
+{
+  "n_series": 28,
+  "series": [
+    {
+      "file": "001_NAB_id_1_Facility_tr_1007_1st_2014.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 343,
+      "positive_train": 0,
+      "positive_test": 343,
+      "events_all": [
+        {
+          "start": 2014,
+          "end": 2147,
+          "len": 134
+        },
+        {
+          "start": 3328,
+          "end": 3461,
+          "len": 134
+        },
+        {
+          "start": 3956,
+          "end": 4030,
+          "len": 75
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1007,
+          "end": 1140,
+          "len": 134
+        },
+        {
+          "start": 2321,
+          "end": 2454,
+          "len": 134
+        },
+        {
+          "start": 2949,
+          "end": 3023,
+          "len": 75
+        }
+      ],
+      "min": 22.864,
+      "max": 99.248,
+      "nonnegative": true,
+      "integer_frac": 0.0034730836020838503
+    },
+    {
+      "file": "002_NAB_id_2_WebService_tr_1500_1st_4106.csv",
+      "in_official_eva": true,
+      "n": 6000,
+      "train": 1500,
+      "test": 4500,
+      "positive": 637,
+      "positive_train": 0,
+      "positive_test": 637,
+      "events_all": [
+        {
+          "start": 4106,
+          "end": 4742,
+          "len": 637
+        }
+      ],
+      "events_test": [
+        {
+          "start": 2606,
+          "end": 3242,
+          "len": 637
+        }
+      ],
+      "min": 0.0,
+      "max": 452.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "003_NAB_id_3_WebService_tr_1362_1st_1462.csv",
+      "in_official_eva": false,
+      "n": 15852,
+      "train": 1362,
+      "test": 14490,
+      "positive": 1523,
+      "positive_train": 0,
+      "positive_test": 1523,
+      "events_all": [
+        {
+          "start": 1462,
+          "end": 2192,
+          "len": 731
+        },
+        {
+          "start": 7775,
+          "end": 8170,
+          "len": 396
+        },
+        {
+          "start": 13349,
+          "end": 13744,
+          "len": 396
+        }
+      ],
+      "events_test": [
+        {
+          "start": 100,
+          "end": 830,
+          "len": 731
+        },
+        {
+          "start": 6413,
+          "end": 6808,
+          "len": 396
+        },
+        {
+          "start": 11987,
+          "end": 12382,
+          "len": 396
+        }
+      ],
+      "min": 0.0,
+      "max": 50.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "004_NAB_id_4_Facility_tr_1007_1st_1437.csv",
+      "in_official_eva": false,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 402,
+      "positive_train": 0,
+      "positive_test": 402,
+      "events_all": [
+        {
+          "start": 1437,
+          "end": 1838,
+          "len": 402
+        }
+      ],
+      "events_test": [
+        {
+          "start": 430,
+          "end": 831,
+          "len": 402
+        }
+      ],
+      "min": 38516.6,
+      "max": 245126000.0,
+      "nonnegative": true,
+      "integer_frac": 0.9997519225998511
+    },
+    {
+      "file": "005_NAB_id_5_Traffic_tr_594_1st_1645.csv",
+      "in_official_eva": true,
+      "n": 2379,
+      "train": 594,
+      "test": 1785,
+      "positive": 238,
+      "positive_train": 0,
+      "positive_test": 238,
+      "events_all": [
+        {
+          "start": 1645,
+          "end": 1882,
+          "len": 238
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1051,
+          "end": 1288,
+          "len": 238
+        }
+      ],
+      "min": 0.0,
+      "max": 22.28,
+      "nonnegative": true,
+      "integer_frac": 0.06389239176124423
+    },
+    {
+      "file": "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv",
+      "in_official_eva": true,
+      "n": 10319,
+      "train": 2579,
+      "test": 7740,
+      "positive": 1030,
+      "positive_train": 0,
+      "positive_test": 1030,
+      "events_all": [
+        {
+          "start": 5839,
+          "end": 6044,
+          "len": 206
+        },
+        {
+          "start": 7080,
+          "end": 7285,
+          "len": 206
+        },
+        {
+          "start": 8423,
+          "end": 8628,
+          "len": 206
+        },
+        {
+          "start": 8731,
+          "end": 8936,
+          "len": 206
+        },
+        {
+          "start": 9977,
+          "end": 10182,
+          "len": 206
+        }
+      ],
+      "events_test": [
+        {
+          "start": 3260,
+          "end": 3465,
+          "len": 206
+        },
+        {
+          "start": 4501,
+          "end": 4706,
+          "len": 206
+        },
+        {
+          "start": 5844,
+          "end": 6049,
+          "len": 206
+        },
+        {
+          "start": 6152,
+          "end": 6357,
+          "len": 206
+        },
+        {
+          "start": 7398,
+          "end": 7603,
+          "len": 206
+        }
+      ],
+      "min": 8.0,
+      "max": 39197.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "007_NAB_id_7_Traffic_tr_624_1st_2087.csv",
+      "in_official_eva": false,
+      "n": 2499,
+      "train": 624,
+      "test": 1875,
+      "positive": 248,
+      "positive_train": 0,
+      "positive_test": 248,
+      "events_all": [
+        {
+          "start": 2087,
+          "end": 2210,
+          "len": 124
+        },
+        {
+          "start": 2335,
+          "end": 2458,
+          "len": 124
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1463,
+          "end": 1586,
+          "len": 124
+        },
+        {
+          "start": 1711,
+          "end": 1834,
+          "len": 124
+        }
+      ],
+      "min": 0.0,
+      "max": 43.06,
+      "nonnegative": true,
+      "integer_frac": 0.05162064825930372
+    },
+    {
+      "file": "008_NAB_id_8_Synthetic_tr_1007_1st_2734.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 402,
+      "positive_train": 0,
+      "positive_test": 402,
+      "events_all": [
+        {
+          "start": 2734,
+          "end": 3135,
+          "len": 402
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1727,
+          "end": 2128,
+          "len": 402
+        }
+      ],
+      "min": 0.0,
+      "max": 3.2248149307000005,
+      "nonnegative": true,
+      "integer_frac": 0.8871247829322749
+    },
+    {
+      "file": "009_NAB_id_9_Traffic_tr_500_1st_438.csv",
+      "in_official_eva": true,
+      "n": 2161,
+      "train": 500,
+      "test": 1661,
+      "positive": 216,
+      "positive_train": 62,
+      "positive_test": 154,
+      "events_all": [
+        {
+          "start": 438,
+          "end": 653,
+          "len": 216
+        }
+      ],
+      "events_test": [
+        {
+          "start": 0,
+          "end": 153,
+          "len": 154
+        }
+      ],
+      "min": 22.0,
+      "max": 5578.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "010_NAB_id_10_WebService_tr_500_1st_271.csv",
+      "in_official_eva": true,
+      "n": 1000,
+      "train": 500,
+      "test": 500,
+      "positive": 148,
+      "positive_train": 100,
+      "positive_test": 48,
+      "events_all": [
+        {
+          "start": 271,
+          "end": 320,
+          "len": 50
+        },
+        {
+          "start": 413,
+          "end": 462,
+          "len": 50
+        },
+        {
+          "start": 952,
+          "end": 999,
+          "len": 48
+        }
+      ],
+      "events_test": [
+        {
+          "start": 452,
+          "end": 499,
+          "len": 48
+        }
+      ],
+      "min": 0.0388988476312,
+      "max": 1.034,
+      "nonnegative": true,
+      "integer_frac": 0.0
+    },
+    {
+      "file": "011_NAB_id_11_Facility_tr_1007_1st_1526.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 474,
+      "positive_train": 0,
+      "positive_test": 474,
+      "events_all": [
+        {
+          "start": 1526,
+          "end": 1999,
+          "len": 474
+        }
+      ],
+      "events_test": [
+        {
+          "start": 519,
+          "end": 992,
+          "len": 474
+        }
+      ],
+      "min": 18.7225,
+      "max": 99.118,
+      "nonnegative": true,
+      "integer_frac": 0.028032746216819646
+    },
+    {
+      "file": "012_NAB_id_12_Synthetic_tr_1007_1st_2787.csv",
+      "in_official_eva": false,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 513,
+      "positive_train": 0,
+      "positive_test": 513,
+      "events_all": [
+        {
+          "start": 2787,
+          "end": 3299,
+          "len": 513
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1780,
+          "end": 2292,
+          "len": 513
+        }
+      ],
+      "min": 18.000500555,
+      "max": 87.97331352819998,
+      "nonnegative": true,
+      "integer_frac": 0.0009923096005953857
+    },
+    {
+      "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+      "in_official_eva": true,
+      "n": 2494,
+      "train": 623,
+      "test": 1871,
+      "positive": 248,
+      "positive_train": 0,
+      "positive_test": 248,
+      "events_all": [
+        {
+          "start": 2084,
+          "end": 2207,
+          "len": 124
+        },
+        {
+          "start": 2335,
+          "end": 2458,
+          "len": 124
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1461,
+          "end": 1584,
+          "len": 124
+        },
+        {
+          "start": 1712,
+          "end": 1835,
+          "len": 124
+        }
+      ],
+      "min": 11.0,
+      "max": 77.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "014_NAB_id_14_WebService_tr_500_1st_1045.csv",
+      "in_official_eva": true,
+      "n": 1537,
+      "train": 500,
+      "test": 1037,
+      "positive": 152,
+      "positive_train": 0,
+      "positive_test": 152,
+      "events_all": [
+        {
+          "start": 1045,
+          "end": 1196,
+          "len": 152
+        }
+      ],
+      "events_test": [
+        {
+          "start": 545,
+          "end": 696,
+          "len": 152
+        }
+      ],
+      "min": 0.320650020989,
+      "max": 5.49754000266,
+      "nonnegative": true,
+      "integer_frac": 0.0
+    },
+    {
+      "file": "015_NAB_id_15_Synthetic_tr_1007_1st_2787.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 513,
+      "positive_train": 0,
+      "positive_test": 513,
+      "events_all": [
+        {
+          "start": 2787,
+          "end": 3299,
+          "len": 513
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1780,
+          "end": 2292,
+          "len": 513
+        }
+      ],
+      "min": 18.0020399561,
+      "max": 87.99838184079998,
+      "nonnegative": true,
+      "integer_frac": 0.0019846192011907715
+    },
+    {
+      "file": "016_NAB_id_16_Environment_tr_1816_1st_3540.csv",
+      "in_official_eva": true,
+      "n": 7266,
+      "train": 1816,
+      "test": 5450,
+      "positive": 724,
+      "positive_train": 0,
+      "positive_test": 724,
+      "events_all": [
+        {
+          "start": 3540,
+          "end": 3901,
+          "len": 362
+        },
+        {
+          "start": 5999,
+          "end": 6360,
+          "len": 362
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1724,
+          "end": 2085,
+          "len": 362
+        },
+        {
+          "start": 4183,
+          "end": 4544,
+          "len": 362
+        }
+      ],
+      "min": 57.458405590000005,
+      "max": 86.22321261,
+      "nonnegative": true,
+      "integer_frac": 0.0016515276630883566
+    },
+    {
+      "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 402,
+      "positive_train": 0,
+      "positive_test": 402,
+      "events_all": [
+        {
+          "start": 1805,
+          "end": 2206,
+          "len": 402
+        }
+      ],
+      "events_test": [
+        {
+          "start": 798,
+          "end": 1199,
+          "len": 402
+        }
+      ],
+      "min": 0.0,
+      "max": 20.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "018_NAB_id_18_Facility_tr_500_1st_669.csv",
+      "in_official_eva": true,
+      "n": 1881,
+      "train": 500,
+      "test": 1381,
+      "positive": 188,
+      "positive_train": 0,
+      "positive_test": 188,
+      "events_all": [
+        {
+          "start": 669,
+          "end": 762,
+          "len": 94
+        },
+        {
+          "start": 1240,
+          "end": 1333,
+          "len": 94
+        }
+      ],
+      "events_test": [
+        {
+          "start": 169,
+          "end": 262,
+          "len": 94
+        },
+        {
+          "start": 740,
+          "end": 833,
+          "len": 94
+        }
+      ],
+      "min": 0.0,
+      "max": 0.8950121529999998,
+      "nonnegative": true,
+      "integer_frac": 0.519404572036151
+    },
+    {
+      "file": "019_NAB_id_19_Facility_tr_1007_1st_1171.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 400,
+      "positive_train": 0,
+      "positive_test": 400,
+      "events_all": [
+        {
+          "start": 1171,
+          "end": 1370,
+          "len": 200
+        },
+        {
+          "start": 2830,
+          "end": 3029,
+          "len": 200
+        }
+      ],
+      "events_test": [
+        {
+          "start": 164,
+          "end": 363,
+          "len": 200
+        },
+        {
+          "start": 1823,
+          "end": 2022,
+          "len": 200
+        }
+      ],
+      "min": 34.766,
+      "max": 68.092,
+      "nonnegative": true,
+      "integer_frac": 0.0017365418010419251
+    },
+    {
+      "file": "020_NAB_id_20_Synthetic_tr_1007_1st_2679.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 621,
+      "positive_train": 0,
+      "positive_test": 621,
+      "events_all": [
+        {
+          "start": 2679,
+          "end": 3299,
+          "len": 621
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1672,
+          "end": 2292,
+          "len": 621
+        }
+      ],
+      "min": -21.998788838600007,
+      "max": 87.95834812769998,
+      "nonnegative": false,
+      "integer_frac": 0.07194244604316546
+    },
+    {
+      "file": "021_NAB_id_21_WebService_tr_500_1st_565.csv",
+      "in_official_eva": false,
+      "n": 1623,
+      "train": 500,
+      "test": 1123,
+      "positive": 160,
+      "positive_train": 0,
+      "positive_test": 160,
+      "events_all": [
+        {
+          "start": 565,
+          "end": 644,
+          "len": 80
+        },
+        {
+          "start": 934,
+          "end": 1013,
+          "len": 80
+        }
+      ],
+      "events_test": [
+        {
+          "start": 65,
+          "end": 144,
+          "len": 80
+        },
+        {
+          "start": 434,
+          "end": 513,
+          "len": 80
+        }
+      ],
+      "min": 0.000385004945833,
+      "max": 1.0514424748,
+      "nonnegative": true,
+      "integer_frac": 0.0
+    },
+    {
+      "file": "022_NAB_id_22_Facility_tr_1007_1st_2980.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 520,
+      "positive_train": 0,
+      "positive_test": 520,
+      "events_all": [
+        {
+          "start": 2980,
+          "end": 3299,
+          "len": 320
+        },
+        {
+          "start": 3479,
+          "end": 3678,
+          "len": 200
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1973,
+          "end": 2292,
+          "len": 320
+        },
+        {
+          "start": 2472,
+          "end": 2671,
+          "len": 200
+        }
+      ],
+      "min": 5.19,
+      "max": 25.1033,
+      "nonnegative": true,
+      "integer_frac": 0.03349044902009427
+    },
+    {
+      "file": "023_NAB_id_23_Facility_tr_4512_1st_16551.csv",
+      "in_official_eva": true,
+      "n": 18049,
+      "train": 4512,
+      "test": 13537,
+      "positive": 1498,
+      "positive_train": 0,
+      "positive_test": 1498,
+      "events_all": [
+        {
+          "start": 16551,
+          "end": 18048,
+          "len": 1498
+        }
+      ],
+      "events_test": [
+        {
+          "start": 12039,
+          "end": 13536,
+          "len": 1498
+        }
+      ],
+      "min": 11.529,
+      "max": 100.0,
+      "nonnegative": true,
+      "integer_frac": 0.039337359410493655
+    },
+    {
+      "file": "024_NAB_id_24_Synthetic_tr_1007_1st_2787.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 513,
+      "positive_train": 0,
+      "positive_test": 513,
+      "events_all": [
+        {
+          "start": 2787,
+          "end": 3299,
+          "len": 513
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1780,
+          "end": 2292,
+          "len": 513
+        }
+      ],
+      "min": 18.001009818,
+      "max": 164.94748051299996,
+      "nonnegative": true,
+      "integer_frac": 0.0004961548002976929
+    },
+    {
+      "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+      "in_official_eva": true,
+      "n": 15832,
+      "train": 3958,
+      "test": 11874,
+      "positive": 1580,
+      "positive_train": 0,
+      "positive_test": 1580,
+      "events_all": [
+        {
+          "start": 4614,
+          "end": 5403,
+          "len": 790
+        },
+        {
+          "start": 9926,
+          "end": 10715,
+          "len": 790
+        }
+      ],
+      "events_test": [
+        {
+          "start": 656,
+          "end": 1445,
+          "len": 790
+        },
+        {
+          "start": 5968,
+          "end": 6757,
+          "len": 790
+        }
+      ],
+      "min": 0.0,
+      "max": 1258.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+      "in_official_eva": true,
+      "n": 2499,
+      "train": 624,
+      "test": 1875,
+      "positive": 238,
+      "positive_train": 0,
+      "positive_test": 238,
+      "events_all": [
+        {
+          "start": 2261,
+          "end": 2498,
+          "len": 238
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1637,
+          "end": 1874,
+          "len": 238
+        }
+      ],
+      "min": 20.0,
+      "max": 109.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+      "in_official_eva": true,
+      "n": 3031,
+      "train": 757,
+      "test": 2274,
+      "positive": 200,
+      "positive_train": 0,
+      "positive_test": 200,
+      "events_all": [
+        {
+          "start": 2582,
+          "end": 2781,
+          "len": 200
+        }
+      ],
+      "events_test": [
+        {
+          "start": 1825,
+          "end": 2024,
+          "len": 200
+        }
+      ],
+      "min": 1.0,
+      "max": 656.0,
+      "nonnegative": true,
+      "integer_frac": 1.0
+    },
+    {
+      "file": "028_NAB_id_28_Facility_tr_1007_1st_3447.csv",
+      "in_official_eva": true,
+      "n": 4031,
+      "train": 1007,
+      "test": 3024,
+      "positive": 430,
+      "positive_train": 0,
+      "positive_test": 430,
+      "events_all": [
+        {
+          "start": 3447,
+          "end": 3876,
+          "len": 430
+        }
+      ],
+      "events_test": [
+        {
+          "start": 2440,
+          "end": 2869,
+          "len": 430
+        }
+      ],
+      "min": 0.066,
+      "max": 2.344,
+      "nonnegative": true,
+      "integer_frac": 0.0
+    }
+  ]
+}

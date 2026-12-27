@@ -1,0 +1,38 @@
+{
+  "block0": {
+    "sessionId": "<redacted-session>",
+    "finalTextChars": 156,
+    "sameJsonAsSaved": true,
+    "toolEventCount": 0
+  },
+  "block1": {
+    "sessionId": "<redacted-session>",
+    "finalTextChars": 177,
+    "sameJsonAsSaved": true,
+    "toolEventCount": 0
+  },
+  "block2": {
+    "sessionId": "<redacted-session>",
+    "finalTextChars": 169,
+    "sameJsonAsSaved": true,
+    "toolEventCount": 0
+  },
+  "block3": {
+    "sessionId": "<redacted-session>",
+    "finalTextChars": 142,
+    "sameJsonAsSaved": true,
+    "toolEventCount": 0
+  },
+  "block4": {
+    "sessionId": "<redacted-session>",
+    "finalTextChars": 142,
+    "sameJsonAsSaved": true,
+    "toolEventCount": 0
+  },
+  "block5": {
+    "sessionId": "<redacted-session>",
+    "finalTextChars": 132,
+    "sameJsonAsSaved": true,
+    "toolEventCount": 0
+  }
+}

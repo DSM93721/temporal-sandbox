@@ -1,0 +1,98 @@
+{
+  "Seed3033 wake plan t=16-20": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798337673174,
+    "lastEvent": 1798337861216,
+    "spanMs": 188042,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 3363,
+      "outputTokens": 32978,
+      "cacheReadTokens": 20480,
+      "cacheWriteTokens": 0,
+      "totalTokens": 56821
+    },
+    "toolEvents": 0
+  },
+  "Seed6066 wake plan t=4-8": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798337673302,
+    "lastEvent": 1798337879312,
+    "spanMs": 206010,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 3866,
+      "outputTokens": 35559,
+      "cacheReadTokens": 19968,
+      "cacheWriteTokens": 0,
+      "totalTokens": 59393
+    },
+    "toolEvents": 0
+  },
+  "Seed4044 wake plan t=16-20": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798337673178,
+    "lastEvent": 1798337951233,
+    "spanMs": 278055,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 3875,
+      "outputTokens": 46726,
+      "cacheReadTokens": 19968,
+      "cacheWriteTokens": 0,
+      "totalTokens": 70569
+    },
+    "toolEvents": 0
+  },
+  "Seed2022 wake plan t=5-9": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798337673170,
+    "lastEvent": 1798337761610,
+    "spanMs": 88440,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 3874,
+      "outputTokens": 14922,
+      "cacheReadTokens": 19968,
+      "cacheWriteTokens": 0,
+      "totalTokens": 38764
+    },
+    "toolEvents": 0
+  },
+  "Seed1011 wake plan t=16-20": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798337673166,
+    "lastEvent": 1798337816018,
+    "spanMs": 142852,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 3874,
+      "outputTokens": 25600,
+      "cacheReadTokens": 19968,
+      "cacheWriteTokens": 0,
+      "totalTokens": 49442
+    },
+    "toolEvents": 0
+  },
+  "Seed5055 wake plan t=8-12": {
+    "sessionId": "<redacted-session>",
+    "createdAt": 1798337673222,
+    "lastEvent": 1798337908843,
+    "spanMs": 235621,
+    "assistantCount": 1,
+    "noUsageAssistants": 0,
+    "usageSum": {
+      "inputTokens": 3362,
+      "outputTokens": 42626,
+      "cacheReadTokens": 20480,
+      "cacheWriteTokens": 0,
+      "totalTokens": 66468
+    },
+    "toolEvents": 0
+  }
+}

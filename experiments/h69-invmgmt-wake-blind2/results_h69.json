@@ -1,0 +1,108 @@
+{
+  "8201": {
+    "seed": 8201,
+    "Bstar": 1499.6599306327162,
+    "first_alarm": 27,
+    "wake_start": 28,
+    "alarms": [
+      27
+    ],
+    "profit": 1519.759408343438,
+    "gain_pct": 1.34,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 2,
+    "n_baseline_steps": 28,
+    "block_subtotal": 187.97,
+    "min": 0.0,
+    "max": 0.0,
+    "sum_orders": 0.0
+  },
+  "8202": {
+    "seed": 8202,
+    "Bstar": 1425.833491446325,
+    "first_alarm": 15,
+    "wake_start": 16,
+    "alarms": [
+      15,
+      26
+    ],
+    "profit": 1630.9123751439033,
+    "gain_pct": 14.383,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 402.345,
+    "min": 0.0,
+    "max": 95.0,
+    "sum_orders": 700.0
+  },
+  "8203": {
+    "seed": 8203,
+    "Bstar": 1570.0178628016556,
+    "first_alarm": null,
+    "wake_start": null,
+    "alarms": [],
+    "profit": 1570.0178628016556,
+    "gain_pct": 0.0,
+    "beat_Bstar": false,
+    "q1": true,
+    "note": "no alarm; W=B*"
+  },
+  "8204": {
+    "seed": 8204,
+    "Bstar": 1550.3386623330807,
+    "first_alarm": null,
+    "wake_start": null,
+    "alarms": [],
+    "profit": 1550.3386623330807,
+    "gain_pct": 0.0,
+    "beat_Bstar": false,
+    "q1": true,
+    "note": "no alarm; W=B*"
+  },
+  "8205": {
+    "seed": 8205,
+    "Bstar": 1662.9638221848504,
+    "first_alarm": 15,
+    "wake_start": 16,
+    "alarms": [
+      15
+    ],
+    "profit": 1765.3897319171597,
+    "gain_pct": 6.159,
+    "beat_Bstar": true,
+    "q1": true,
+    "out_of_bounds": 0,
+    "n_llm_steps": 5,
+    "n_baseline_steps": 25,
+    "block_subtotal": 482.413,
+    "min": 0.0,
+    "max": 80.0,
+    "sum_orders": 565.0
+  },
+  "8206": {
+    "seed": 8206,
+    "Bstar": 1408.0744816724311,
+    "first_alarm": null,
+    "wake_start": null,
+    "alarms": [],
+    "profit": 1408.0744816724311,
+    "gain_pct": 0.0,
+    "beat_Bstar": false,
+    "q1": true,
+    "note": "no alarm; W=B*"
+  },
+  "overall": {
+    "n_valid": 6,
+    "n_beat": 3,
+    "n_seeds": 6,
+    "mean_gain_pct": 3.647,
+    "median_gain_pct": 0.67,
+    "Q1_pass": true,
+    "Q2_pass": false
+  }
+}
